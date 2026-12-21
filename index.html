@@ -412,6 +412,66 @@ body.night #dim{opacity:.12}
 .sched-head h2{white-space:nowrap}
 .nn .nm,.nn .tm{white-space:normal;overflow-wrap:anywhere}
 .nn .nm,.nn .tm{overflow-wrap:break-word}
+
+/* ===================== US Sports bar ===================== */
+#stage{grid-template-rows:auto minmax(0,1fr) auto;gap:16px}
+#stage.has-announce{grid-template-rows:auto auto minmax(0,1fr) auto}
+.sports{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:1.1vw;
+  height:7.4vh;padding:0 1.2vw;border-radius:16px;overflow:hidden}
+.sports[hidden]{display:none}
+.sp-head{display:flex;align-items:center;gap:.6vw;padding-right:1.1vw;border-right:1px solid var(--line);height:60%}
+.sp-ico{font-size:2.3vh;line-height:1}
+.sp-title{font-size:1.55vh;font-weight:800;letter-spacing:.3vh;color:var(--teal2);white-space:nowrap}
+.sp-live{display:inline-flex;align-items:center;gap:.3vw;font-size:1.25vh;font-weight:800;letter-spacing:.2vh;color:#ff6b6b}
+.sp-live[hidden]{display:none}
+.sp-live i{width:.9vh;height:.9vh;border-radius:50%;background:#ff5252;animation:sppulse 1.6s infinite}
+@keyframes sppulse{0%{box-shadow:0 0 0 0 rgba(255,82,82,.65)}70%{box-shadow:0 0 0 .8vh rgba(255,82,82,0)}100%{box-shadow:0 0 0 0 rgba(255,82,82,0)}}
+.sp-view{position:relative;min-width:0;height:100%;overflow:hidden}
+.sp-page{position:absolute;inset:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7vw;align-items:center;
+  opacity:0;transform:translateY(.6vh);transition:opacity .6s ease, transform .6s ease;pointer-events:none}
+.sp-page.on{opacity:1;transform:none}
+.sp-game{display:flex;align-items:center;gap:.55vw;min-width:0;height:5.2vh;padding:0 .7vw;border-radius:12px;
+  background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08);white-space:nowrap;overflow:hidden}
+html[data-theme="light"] .sp-game{background:rgba(15,23,42,.035);border-color:rgba(15,23,42,.08)}
+.sp-game.live{border-color:rgba(255,82,82,.38);background:linear-gradient(90deg,rgba(255,82,82,.10),rgba(255,255,255,.04))}
+.sp-lg{flex:none;font-size:1.2vh;font-weight:800;letter-spacing:.12vh;padding:.25vh .42vw;border-radius:6px;
+  background:rgba(96,165,250,.16);color:#93c5fd;border:1px solid rgba(96,165,250,.32)}
+.sp-lg.NFL{background:rgba(45,212,191,.14);color:var(--teal2);border-color:rgba(45,212,191,.35)}
+.sp-lg.NHL{background:rgba(148,163,184,.16);color:#cbd5e1;border-color:rgba(148,163,184,.32)}
+.sp-lg.MLB{background:rgba(251,191,36,.14);color:var(--gold2);border-color:rgba(251,191,36,.35)}
+html[data-theme="light"] .sp-lg{color:#1d4ed8}
+html[data-theme="light"] .sp-lg.NHL{color:#475569}
+.sp-t{display:inline-flex;align-items:baseline;gap:.3vw;font-size:2.05vh;font-weight:600;color:var(--soft);min-width:0}
+.sp-t b{font-weight:700;letter-spacing:.02vh}
+.sp-t .sc{font-weight:600;font-variant-numeric:tabular-nums}
+.sp-game.final .sp-t{color:var(--muted)}
+.sp-game.final .sp-t.win{color:var(--text)}
+.sp-game.final .sp-t.win .sc{font-weight:800}
+.sp-game.live .sp-t{color:var(--text)}
+.sp-game.live .sp-t .sc{font-weight:800}
+.sp-sep{color:var(--muted);font-weight:500;font-size:1.8vh;opacity:.8}
+.sp-st{margin-left:auto;flex:none;font-size:1.45vh;font-weight:700;letter-spacing:.06vh;color:var(--muted);padding-left:.3vw}
+.sp-st.up{color:var(--gold2);font-weight:600;letter-spacing:0}
+.sp-st.lv{color:#ff7b7b;display:inline-flex;align-items:center;gap:.3vw}
+.sp-st.lv i{width:.8vh;height:.8vh;border-radius:50%;background:#ff5252;animation:sppulse 1.6s infinite}
+.sp-st.fn{color:var(--soft)}
+.sp-dots{display:flex;align-items:center;gap:.35vw;min-width:2vw;justify-content:flex-end}
+.sp-dots i{width:.7vh;height:.7vh;border-radius:50%;background:rgba(255,255,255,.18);transition:background .4s, width .4s}
+.sp-dots i.on{background:var(--teal);width:1.8vh;border-radius:1vh}
+html[data-theme="light"] .sp-dots i{background:rgba(15,23,42,.18)}
+html[data-theme="light"] .sp-dots i.on{background:var(--teal)}
+#plusBtn{bottom:.5vh;left:.35vw}
+@media (max-width: 980px), (max-aspect-ratio: 1/1) {
+  .sports{height:auto;grid-template-columns:1fr;padding:12px;gap:10px}
+  .sp-head{border-right:0;padding:0;height:auto}
+  .sp-view{height:auto}
+  .sp-page{position:static;display:none;grid-template-columns:1fr 1fr;gap:8px}
+  .sp-page.on{display:grid}
+  .sp-game{height:42px;padding:0 10px;gap:8px}
+  .sp-title,.sp-lg{font-size:11px}.sp-t{font-size:16px}.sp-st{font-size:12px}.sp-ico{font-size:18px}
+  .sp-dots{justify-content:center}
+}
+@media (max-width:560px){ .sp-page{grid-template-columns:1fr} }
 </style>
 </head>
 <body>
@@ -489,6 +549,11 @@ body.night #dim{opacity:.12}
       <div class="rows" id="rows"></div>
     </aside>
   </main>
+  <section class="card sports" id="sportsBar" aria-label="US sports scores and upcoming games" hidden>
+    <div class="sp-head"><span class="sp-ico">&#127942;</span><span class="sp-title">US SPORTS</span><span class="sp-live" id="spLive" hidden><i></i>LIVE</span></div>
+    <div class="sp-view" id="spView"></div>
+    <div class="sp-dots" id="spDots"></div>
+  </section>
 </div>
 <div id="dim"></div>
 <button id="plusBtn" title="Announcements &amp; positive quotes" aria-label="Open announcements and positive quotes">+</button>
@@ -726,6 +791,14 @@ var lastMinute = -1, lastDayKey = "";
 /* ---------- Quotes ---------- */
 var QUOTES = [], order = [], qi = 0, qStart = 0, ROTATE = 60000;
 function shuffle(a){ for (var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var x=a[i]; a[i]=a[j]; a[j]=x; } return a; }
+/* Keep the quote clear of the "Positive Quotes" kicker (matters when the card is short, e.g. with the sports bar + announcement) */
+function quoteHitsKicker(){
+  var body = document.getElementById("qbody"), kick = document.querySelector("#quoteCard .kicker");
+  if (!body || !kick || !body.getClientRects().length) return false;
+  var b = body.getBoundingClientRect(), k = kick.getBoundingClientRect();
+  if (!k.height) return false;
+  return b.top < k.bottom + Math.max(6, window.innerHeight * 0.012);
+}
 function fitQuote(){
   var el = document.getElementById("qtext"), card = document.getElementById("quoteCard");
   var vh = window.innerHeight / 100, vw = window.innerWidth / 100;
@@ -737,7 +810,7 @@ function fitQuote(){
   el.style.fontSize = size + "px";
   // shrink until it fits
   var guard = 0;
-  while (guard++ < 30 && (el.scrollHeight > card.clientHeight - 9*vh || el.scrollWidth > el.clientWidth)) {
+  while (guard++ < 30 && (el.scrollHeight > card.clientHeight - 9*vh || el.scrollWidth > el.clientWidth || quoteHitsKicker())) {
     size *= 0.95; el.style.fontSize = size + "px";
   }
 }
@@ -1014,6 +1087,263 @@ setInterval(function(){
 
 tick();
 setInterval(tick, 1000);
+
+/* ---------- US Sports: live scores, recent finals & upcoming games (ESPN public scoreboard) ---------- */
+(function(){
+  var SPORTS_KEY = "lcfr_sports_v1";
+  var LEAGUES = [
+    {id:"NFL", path:"football/nfl"},
+    {id:"NBA", path:"basketball/nba"},
+    {id:"NHL", path:"hockey/nhl"},
+    {id:"MLB", path:"baseball/mlb"}
+  ];
+  var ABBR = {
+    NBA:{NY:"NYK", GS:"GSW", SA:"SAS", NO:"NOP", UTAH:"UTA", WSH:"WAS"},
+    NHL:{NJ:"NJD", TB:"TBL", LA:"LAK", SJ:"SJS"},
+    MLB:{}
+  };
+  var PER_PAGE = 4, PAGE_MS = 9000;
+  var bar = document.getElementById("sportsBar"), view = document.getElementById("spView"),
+      dots = document.getElementById("spDots"), liveTag = document.getElementById("spLive");
+  var barWasHidden = true;
+  var games = [], pages = [], pageIdx = 0, pageTimer = null, lastSig = "", fetchedAt = 0, anyLive = false, loading = false, refreshTimer = null;
+
+  var ymdFmt = new Intl.DateTimeFormat("en-CA",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"});
+  var timeFmt = new Intl.DateTimeFormat("en-US",{timeZone:TZ,hour:"numeric",minute:"2-digit",hour12:true});
+  var wdFmt = new Intl.DateTimeFormat("en-US",{timeZone:TZ,weekday:"short"});
+  function etYmd(d){ return ymdFmt.format(d).replace(/-/g,""); }
+  function etDayNum(d){ var s = ymdFmt.format(d); return Date.UTC(+s.slice(0,4), +s.slice(5,7)-1, +s.slice(8,10)) / 86400000; }
+
+  function abbr(lg, a){ a = String(a || ""); return (ABBR[lg] && ABBR[lg][a]) || a; }
+
+  function ordPeriod(lg, p){
+    if (lg === "NBA" || lg === "NFL") return p <= 4 ? "Q" + p : (p === 5 ? "OT" : (p - 4) + "OT");
+    if (lg === "NHL") return p === 1 ? "1ST" : p === 2 ? "2ND" : p === 3 ? "3RD" : (p === 4 ? "OT" : "SO");
+    return "P" + p;
+  }
+  function liveLabel(lg, comp){
+    var st = comp.status || {}, t = st.type || {}, name = t.name || "";
+    if (/HALFTIME/.test(name)) return "HALF";
+    if (/END_OF_PERIOD/.test(name)) return "END " + ordPeriod(lg, st.period || 0);
+    if (/DELAY/.test(name)) return "DELAYED";
+    if (lg === "MLB") {
+      var sd = String(t.shortDetail || "").replace(/\s+/g, " ").trim();
+      return sd ? sd.toUpperCase() : "LIVE";
+    }
+    var per = ordPeriod(lg, st.period || 0), clk = String(st.displayClock || "").trim();
+    if (lg === "NHL" && /SHOOTOUT/i.test(t.detail || "")) return "SO";
+    return per + (clk && clk !== "0:00" ? " " + clk : (clk === "0:00" ? " END" : ""));
+  }
+  function finalLabel(comp){
+    var t = (comp.status || {}).type || {}, sd = String(t.shortDetail || t.detail || "");
+    var m = sd.match(/\/\s*(OT|SO|\d+\s*OT)/i);
+    if (m) return "FINAL/" + m[1].replace(/\s+/g, "").toUpperCase();
+    if (/shootout/i.test(sd)) return "FINAL/SO";
+    return "FINAL";
+  }
+  function upcomingLabel(iso){
+    var d = new Date(iso), now = new Date();
+    var tm = timeFmt.format(d).replace(/\s+/g, " ");
+    var diff = etDayNum(d) - etDayNum(now);
+    if (diff === 0) return tm + " ET";
+    if (diff === 1) return "Tmrw " + tm;
+    return wdFmt.format(d) + " " + tm;
+  }
+
+  function parseEvent(lg, e){
+    try {
+      var comp = (e.competitions || [])[0]; if (!comp) return null;
+      var st = comp.status || e.status || {}, t = st.type || {};
+      var name = t.name || "";
+      if (/POSTPONED|CANCELED|CANCELLED|SUSPENDED/.test(name)) return null;
+      var cs = comp.competitors || []; if (cs.length < 2) return null;
+      var home = cs.filter(function(x){ return x.homeAway === "home"; })[0] || cs[0];
+      var away = cs.filter(function(x){ return x.homeAway === "away"; })[0] || cs[1];
+      var state = t.state === "in" ? "live" : (t.state === "post" && t.completed !== false ? "final" : (t.state === "pre" ? "up" : null));
+      if (!state) return null;
+      var neutral = !!comp.neutralSite;
+      var g = {
+        id: lg + ":" + e.id, lg: lg, state: state, ts: Date.parse(e.date),
+        a: abbr(lg, away.team && away.team.abbreviation), h: abbr(lg, home.team && home.team.abbreviation),
+        as: away.score != null ? String(away.score) : "", hs: home.score != null ? String(home.score) : "",
+        aw: !!away.winner, hw: !!home.winner, sep: neutral ? "vs" : "@"
+      };
+      if (state === "final") {
+        if (!g.aw && !g.hw && g.as !== "" && g.hs !== "") { g.aw = +g.as > +g.hs; g.hw = +g.hs > +g.as; }
+        g.label = finalLabel(comp);
+      } else if (state === "live") {
+        g.label = liveLabel(lg, comp);
+      } else {
+        if (t.timeValid === false || /TBD/i.test(t.shortDetail || "")) g.tbd = true;
+        g.label = g.tbd ? "TBD" : upcomingLabel(e.date);
+      }
+      return isFinite(g.ts) ? g : null;
+    } catch (err) { return null; }
+  }
+
+  /* Pick a balanced mix: live first, then recent finals + upcoming, round-robin across leagues */
+  function selectGames(all){
+    var now = Date.now();
+    var seen = {}, list = [];
+    all.forEach(function(g){ if (!seen[g.id]) { seen[g.id] = 1; list.push(g); } });
+    function byLeague(arr, cmp){
+      var buckets = LEAGUES.map(function(l){ return arr.filter(function(g){ return g.lg === l.id; }).sort(cmp); });
+      var out = [], added = true;
+      while (added) { added = false; buckets.forEach(function(b){ if (b.length) { out.push(b.shift()); added = true; } }); }
+      return out;
+    }
+    var live = list.filter(function(g){ return g.state === "live"; }).sort(function(a,b){ return a.ts - b.ts; });
+    var finals = byLeague(list.filter(function(g){ return g.state === "final" && now - g.ts < 4*86400000; }), function(a,b){ return b.ts - a.ts; }).slice(0, 10);
+    var ups = byLeague(list.filter(function(g){ return g.state === "up" && g.ts > now - 15*60000 && g.ts < now + 4*86400000; }), function(a,b){ return a.ts - b.ts; }).slice(0, 10);
+    var out = live.slice(0, 8), i = 0;
+    while ((i < finals.length || i < ups.length) && out.length < 24) {
+      if (i < finals.length) out.push(finals[i]);
+      if (i < ups.length && out.length < 24) out.push(ups[i]);
+      i++;
+    }
+    return out;
+  }
+
+  function gameHtml(g){
+    var cls = "sp-game " + g.state, h = '<div class="' + cls + '">';
+    h += '<span class="sp-lg ' + g.lg + '">' + g.lg + '</span>';
+    if (g.state === "up") {
+      h += '<span class="sp-t"><b>' + esc(g.a) + '</b></span><span class="sp-sep">' + g.sep + '</span><span class="sp-t"><b>' + esc(g.h) + '</b></span>';
+      h += '<span class="sp-st up">' + esc(g.label) + '</span>';
+    } else {
+      h += '<span class="sp-t' + (g.aw ? " win" : "") + '"><b>' + esc(g.a) + '</b><span class="sc">' + esc(g.as) + '</span></span>';
+      h += '<span class="sp-sep">&ndash;</span>';
+      h += '<span class="sp-t' + (g.hw ? " win" : "") + '"><span class="sc">' + esc(g.hs) + '</span><b>' + esc(g.h) + '</b></span>';
+      h += g.state === "live" ? '<span class="sp-st lv"><i></i>' + esc(g.label) + '</span>' : '<span class="sp-st fn">' + esc(g.label) + '</span>';
+    }
+    return h + '</div>';
+  }
+
+  function perPage(){
+    if (window.innerWidth <= 980 || window.innerHeight > window.innerWidth) return window.innerWidth <= 560 ? 2 : 4;
+    return window.innerWidth < 1500 ? 3 : 4;
+  }
+
+  function buildPages(){
+    var n = perPage(); pages = [];
+    // keep pages balanced (avoid a lone game on the last page)
+    var count = Math.ceil(games.length / n) || 0;
+    var base = count ? Math.floor(games.length / count) : 0, extra = count ? games.length % count : 0, k = 0;
+    for (var p = 0; p < count; p++) { var size = base + (p < extra ? 1 : 0); pages.push(games.slice(k, k + size)); k += size; }
+    if (pageIdx >= pages.length) pageIdx = 0;
+  }
+
+  function renderDots(){
+    if (pages.length <= 1) { dots.innerHTML = ""; return; }
+    var h = ""; for (var i = 0; i < pages.length; i++) h += '<i class="' + (i === pageIdx ? "on" : "") + '"></i>';
+    dots.innerHTML = h;
+  }
+
+  function showPage(idx, animate){
+    pageIdx = idx;
+    var olds = Array.prototype.slice.call(view.querySelectorAll(".sp-page.on"));
+    var el = document.createElement("div");
+    el.className = "sp-page";
+    var pg = pages[idx] || [];
+    el.style.gridTemplateColumns = "repeat(" + Math.max(pg.length, 1) + ",minmax(0,1fr))";
+    el.innerHTML = pg.map(gameHtml).join("");
+    view.appendChild(el);
+    void el.offsetWidth;
+    el.classList.add("on");
+    olds.forEach(function(o){
+      o.classList.remove("on");
+      if (!animate) { o.remove(); return; }
+      setTimeout(function(){ if (o.parentNode) o.parentNode.removeChild(o); }, 700);
+    });
+    // safety: never leave stray pages behind
+    Array.prototype.slice.call(view.querySelectorAll(".sp-page")).forEach(function(p){ if (p !== el && olds.indexOf(p) < 0) p.remove(); });
+    renderDots();
+  }
+
+  function startPaging(){
+    clearInterval(pageTimer);
+    if (pages.length > 1) pageTimer = setInterval(function(){ if (document.hidden) return; showPage((pageIdx + 1) % pages.length, true); }, PAGE_MS);
+  }
+
+  function render(list){
+    var sig = JSON.stringify(list.map(function(g){ return [g.id, g.state, g.as, g.hs, g.aw, g.hw, g.label]; })) + "|" + perPage();
+    games = list;
+    anyLive = games.some(function(g){ return g.state === "live"; });
+    liveTag.hidden = !anyLive;
+    if (!games.length) { if (!bar.hidden) { bar.hidden = true; document.body.classList.remove("has-sports"); barWasHidden = true; setTimeout(fitQuote, 30); } return; }
+    bar.hidden = false; document.body.classList.add("has-sports");
+    if (barWasHidden) { barWasHidden = false; setTimeout(fitQuote, 30); }
+    if (sig === lastSig) return;
+    // remember which game was first on the current page so a refresh doesn't jump the rotation
+    var curFirst = pages[pageIdx] && pages[pageIdx][0] ? pages[pageIdx][0].id : null;
+    lastSig = sig;
+    buildPages();
+    if (curFirst) { for (var i = 0; i < pages.length; i++) { if (pages[i].some(function(g){ return g.id === curFirst; })) { pageIdx = i; break; } } }
+    showPage(pageIdx, true);
+    startPaging();
+  }
+
+  function scheduleNext(){
+    clearTimeout(refreshTimer);
+    refreshTimer = setTimeout(loadSports, anyLive ? 2*60*1000 : 5*60*1000);
+  }
+
+  function loadSports(){
+    if (loading) return; loading = true;
+    var now = new Date(), dates = [];
+    for (var off = -3; off <= 3; off++) dates.push(etYmd(new Date(now.getTime() + off*86400000)));
+    var reqs = [];
+    LEAGUES.forEach(function(l){
+      dates.forEach(function(d){
+        reqs.push(fetch("https://site.api.espn.com/apis/site/v2/sports/" + l.path + "/scoreboard?dates=" + d, {cache:"no-store"})
+          .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+          .then(function(j){ return {lg:l.id, ok:true, events:j.events || []}; })
+          .catch(function(){ return {lg:l.id, ok:false, events:[]}; }));
+      });
+    });
+    Promise.all(reqs).then(function(res){
+      loading = false;
+      var okCount = res.filter(function(r){ return r.ok; }).length;
+      if (!okCount) { scheduleNext(); return; } // offline: keep showing cached snapshot
+      var all = [];
+      res.forEach(function(r){ r.events.forEach(function(e){ var g = parseEvent(r.lg, e); if (g) all.push(g); }); });
+      var sel = selectGames(all);
+      fetchedAt = Date.now();
+      lsSet(SPORTS_KEY, {at: fetchedAt, games: sel});
+      render(sel);
+      scheduleNext();
+    }).catch(function(){ loading = false; scheduleNext(); });
+  }
+
+  // Restore last snapshot instantly (works offline); re-derive upcoming labels on load
+  (function restore(){
+    var c = lsGet(SPORTS_KEY, null);
+    if (c && c.games && c.games.length) {
+      c.games.forEach(function(g){ if (g.state === "up" && !g.tbd) g.label = upcomingLabel(new Date(g.ts).toISOString()); });
+      fetchedAt = c.at || 0;
+      render(c.games.filter(function(g){ return g.state !== "up" || g.ts > Date.now() - 4*3600000; }));
+    }
+  })();
+  loadSports();
+  // Re-check the refresh cadence every minute in case timers were throttled
+  setInterval(function(){ if (Date.now() - fetchedAt > (anyLive ? 2 : 5)*60*1000 + 30000) loadSports(); }, 60*1000);
+  // Keep upcoming labels ("7:30 PM ET" vs "Tmrw") and live clocks fresh; also roll off stale items
+  setInterval(function(){
+    if (!games.length) return;
+    games.forEach(function(g){ if (g.state === "up" && !g.tbd) g.label = upcomingLabel(new Date(g.ts).toISOString()); });
+    var before = lastSig; lastSig = ""; render(games.slice());
+    if (lastSig === "") lastSig = before;
+  }, 5*60*1000);
+  document.addEventListener("visibilitychange", function(){
+    if (document.visibilityState === "visible" && Date.now() - fetchedAt > 2*60*1000) loadSports();
+  });
+  var rz = null, lastPP = perPage();
+  window.addEventListener("resize", function(){
+    clearTimeout(rz);
+    rz = setTimeout(function(){ if (perPage() !== lastPP) { lastPP = perPage(); lastSig = ""; render(games.slice()); } }, 250);
+  });
+  window.__lcfrSports = { reload: loadSports, next: function(){ if (pages.length > 1) showPage((pageIdx + 1) % pages.length, true); }, games: function(){ return games; } };
+})();
 })();
 </script>
 </body>
