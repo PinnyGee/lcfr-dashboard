@@ -472,6 +472,33 @@ html[data-theme="light"] .sp-dots i.on{background:var(--teal)}
   .sp-dots{justify-content:center}
 }
 @media (max-width:560px){ .sp-page{grid-template-columns:1fr} }
+/* ===================== Word of the Day strip ===================== */
+.left{grid-template-rows:minmax(0,1fr) auto auto auto}
+.wotd{display:flex;align-items:center;gap:.75vw;padding:.75vh 1.1vw;min-width:0;overflow:hidden;white-space:nowrap;
+  background:linear-gradient(90deg,rgba(63,193,176,.10),rgba(255,255,255,.04) 45%,rgba(226,185,106,.06))}
+html[data-theme="light"] .wotd{background:linear-gradient(90deg,rgba(15,138,123,.10),rgba(255,255,255,.7) 45%,rgba(168,116,26,.06))}
+.wotd .wl{display:inline-flex;align-items:center;gap:.4vw;flex:none;font-size:1.35vh;font-weight:800;letter-spacing:.28vh;color:var(--gold);text-transform:uppercase}
+.wotd .wl .wi{font-size:1.9vh;line-height:1;letter-spacing:0}
+.wotd .ww{flex:none;font-family:Georgia,"Times New Roman",serif;font-size:2.5vh;font-weight:700;color:var(--teal2);letter-spacing:.02vh;text-transform:capitalize}
+.wotd .wp{flex:none;font-size:1.7vh;font-style:italic;color:var(--muted)}
+.wotd .wsep{flex:none;width:1px;height:2.4vh;background:var(--line);margin:0 .15vw}
+.wotd .wd{flex:1 1 auto;min-width:0;font-size:1.85vh;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width: 980px), (max-aspect-ratio: 1/1) {
+  .wotd{flex-wrap:wrap;white-space:normal;gap:6px 10px;padding:10px 14px}
+  .wotd .wl{font-size:11px}.wotd .ww{font-size:20px}.wotd .wp{font-size:13px}
+  .wotd .wd{font-size:14px;flex-basis:100%;white-space:normal}
+  .wotd .wsep{display:none}
+}
+/* Short TV screens (e.g. 1280x720): tighten spacing so the quote card keeps its room */
+@media (max-height: 800px) and (min-width: 981px) and (min-aspect-ratio: 1/1) {
+  #stage{gap:10px;padding:14px 22px 12px}
+  .left{gap:10px}
+  .weather{padding:1vh 1.2vw}
+  .weekend{padding:.9vh 1vw}
+  .wotd{padding:.45vh 1vw}
+  .sports{height:6.8vh}
+  .sched{gap:.8vh;padding:1.2vh 1.3vw 1vh}
+}
 </style>
 </head>
 <body>
@@ -536,6 +563,14 @@ html[data-theme="light"] .sp-dots i.on{background:var(--teal)}
         <div class="it"><span class="ic">&#128222;</span><span><b>Weekend Phones:</b> Sat &amp; Sun <span class="t">12:00 PM &ndash; 4:00 PM</span></span></div>
         <div class="sep"></div>
         <div class="it"><span class="ic">&#129309;</span><span><b>Weekend Visits:</b> Sat &amp; Sun <span class="t">1:00 PM &ndash; 4:00 PM</span></span></div>
+      </div>
+
+      <div class="card wotd" id="wotd" aria-label="Word of the day">
+        <span class="wl"><span class="wi">&#128214;</span>Word of the Day</span>
+        <span class="ww" id="wotdWord">&nbsp;</span>
+        <span class="wp" id="wotdPos"></span>
+        <span class="wsep" id="wotdSep" hidden></span>
+        <span class="wd" id="wotdDef"></span>
       </div>
     </section>
 
@@ -790,6 +825,13 @@ var lastMinute = -1, lastDayKey = "";
 
 /* ---------- Quotes ---------- */
 var QUOTES = [], order = [], qi = 0, qStart = 0, ROTATE = 60000;
+/* Start a new cycle; make sure the first quote of the new cycle isn't the one just shown */
+function reshuffleDeck(){
+  var last = order.length ? order[order.length - 1] : -1;
+  order = shuffle(order.slice());
+  if (order.length > 1 && order[0] === last) { var t = order[0]; order[0] = order[1]; order[1] = t; }
+  qi = 0;
+}
 function shuffle(a){ for (var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var x=a[i]; a[i]=a[j]; a[j]=x; } return a; }
 /* Keep the quote clear of the "Positive Quotes" kicker (matters when the card is short, e.g. with the sports bar + announcement) */
 function quoteHitsKicker(){
@@ -821,7 +863,8 @@ function showQuote(animate){
   if (isCustom) { cqi = ((cqi % custom.length) + custom.length) % custom.length; q = [custom[cqi].text, custom[cqi].by || ""]; }
   else {
     if (!QUOTES.length) return;
-    if (qi >= order.length) { order = shuffle(order.slice()); qi = 0; }
+    if (!order.length) { order = shuffle(QUOTES.map(function(_, i){ return i; })); qi = 0; }
+    if (qi >= order.length) { reshuffleDeck(); }
     q = QUOTES[order[qi]];
   }
   shownCustom = isCustom;
@@ -841,15 +884,49 @@ function quoteTick(){
   var el = Date.now() - qStart;
   var custom = getCustom();
   if ((custom.length > 0) !== shownCustom && (QUOTES.length || custom.length)) { cqi = 0; showQuote(true); el = 0; }
-  else if (el >= ROTATE && (QUOTES.length || custom.length)) { if (custom.length) cqi++; else qi++; showQuote(true); el = 0; }
+  else if (el >= ROTATE && (QUOTES.length || custom.length)) {
+    if (custom.length) cqi++;
+    else { qi++; if (qi >= order.length) { reshuffleDeck(); } saveDeck(); }
+    showQuote(true); el = 0;
+  }
   document.getElementById("hair").style.width = Math.min(100, el / ROTATE * 100) + "%";
 }
+/* Shuffled deck that persists across reloads (localStorage) and cycles through EVERY quote
+   before any quote repeats. Quotes are tracked by normalized text so library updates keep progress. */
+var DECK_KEY = "lcfr_quote_deck";
+function qkey(q){ return String(q[0] || "").toLowerCase().replace(/[^a-z0-9]+/g, ""); }
+function saveDeck(){
+  lsSetSafe(DECK_KEY, { order: order.map(function(i){ return qkey(QUOTES[i]); }), pos: qi, n: QUOTES.length });
+}
+function lsSetSafe(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+function lsGetSafe(k){ try { return JSON.parse(localStorage.getItem(k) || "null"); } catch (e) { return null; } }
+function buildDeck(){
+  var keys = QUOTES.map(qkey), idx = {};
+  keys.forEach(function(k, i){ if (!(k in idx)) idx[k] = i; });
+  var saved = lsGetSafe(DECK_KEY), fresh = shuffle(QUOTES.map(function(_, i){ return i; }));
+  if (saved && Array.isArray(saved.order) && saved.order.length) {
+    var used = {}, restored = [];
+    saved.order.forEach(function(k){ if (k in idx && !used[k]) { used[k] = 1; restored.push(idx[k]); } });
+    // newly added quotes are shuffled into the not-yet-shown part of the deck
+    var pos = Math.max(0, Math.min(parseInt(saved.pos, 10) || 0, restored.length));
+    var added = fresh.filter(function(i){ return !used[keys[i]]; });
+    if (restored.length) {
+      var tail = shuffle(restored.slice(pos).concat(added));
+      order = restored.slice(0, pos).concat(tail);
+      qi = pos;
+      if (qi >= order.length) { order = shuffle(order.slice()); qi = 0; }
+      return;
+    }
+  }
+  order = fresh; qi = 0;
+}
 fetch("quotes.json", {cache:"no-cache"}).then(function(r){ return r.json(); }).then(function(d){
-  QUOTES = d;
-  order = shuffle(QUOTES.map(function(_,i){ return i; }));
+  QUOTES = (Array.isArray(d) ? d : []).filter(function(q){ return q && q[0]; });
+  buildDeck();
   showQuote(false);
+  saveDeck();
 }).catch(function(){
-  QUOTES = [["One day at a time.","Daily reminder"]]; order = [0]; showQuote(false);
+  QUOTES = [["Start where you are. Use what you have. Do what you can.", "Arthur Ashe"]]; order = [0]; qi = 0; showQuote(false);
 });
 window.addEventListener("resize", fitQuote);
 
@@ -1466,6 +1543,136 @@ setInterval(tick, 1000);
   });
   window.__lcfrSports = { reload: loadSports, next: function(){ if (pages.length > 1) showPage((pageIdx + 1) % pages.length, true); }, games: function(){ return games; } };
 })();
+
+/* ---------- Word of the Day (changes daily at midnight Eastern) ----------
+   Live source: Merriam-Webster's official Word of the Day RSS
+   (https://www.merriam-webster.com/wotd/feed/rss2), read through rss2json because the
+   MW feed itself sends no CORS headers. Secondary live source: Wordsmith.org "A Word a Day" RSS.
+   Offline fallback: wotd-fallback.json (366 curated words keyed by Eastern day-of-year).
+   Cached in localStorage under the Eastern date (YYYY-MM-DD). */
+(function(){
+  var WOTD_KEY = "lcfr_wotd";
+  var MW_FEED = "https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent("https://www.merriam-webster.com/wotd/feed/rss2");
+  var WS_FEED = "https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent("https://wordsmith.org/awad/rss1.xml");
+  var fallback = null, shownDate = "", shownLive = false, busy = false, retryAt = 0;
+
+  function dayOfYear(iso){
+    var y = +iso.slice(0,4), m = +iso.slice(5,7), d = +iso.slice(8,10);
+    return Math.round((Date.UTC(y, m-1, d) - Date.UTC(y, 0, 1)) / 86400000) + 1;
+  }
+  function clean(s){
+    var el = document.createElement("div");
+    el.innerHTML = String(s || "");
+    return (el.textContent || "").replace(/[\u0095\u2027\u00b7]/g, "\u2022").replace(/[\u00a0\u0096\u0097]/g, " ").replace(/\s+/g, " ").trim();
+  }
+  function shorten(def){
+    def = def.replace(/\s+/g, " ").trim();
+    // keep the first sentence when the definition runs long
+    if (def.length > 150) {
+      var m = def.match(/^(.{40,150}?[.!?])(\s|$)/);
+      if (m) def = m[1];
+    }
+    if (def.length > 190) def = def.slice(0, 187).replace(/\s+\S*$/, "") + "\u2026";
+    return def;
+  }
+  function render(w){
+    if (!w || !w.word) return;
+    document.getElementById("wotdWord").textContent = w.word;
+    document.getElementById("wotdPos").textContent = w.pos ? "(" + w.pos + ")" : "";
+    var d = document.getElementById("wotdDef");
+    d.textContent = w.def || "";
+    d.title = w.def || "";
+    document.getElementById("wotdSep").hidden = !w.def;
+    fitWotd();
+  }
+  function fitWotd(){
+    var d = document.getElementById("wotdDef"), vh = window.innerHeight / 100;
+    var size = 1.85 * vh; d.style.fontSize = size + "px";
+    var g = 0;
+    while (g++ < 12 && d.scrollWidth > d.clientWidth && size > 1.35 * vh) { size *= 0.95; d.style.fontSize = size + "px"; }
+  }
+  window.addEventListener("resize", fitWotd);
+
+  // Merriam-Webster item: "... Word of the Day for December 21, 2026 is: propitiate \u2022 \\pron\\ \u2022 verb Definition... // example"
+  function parseMW(item, today){
+    var link = String(item.link || "");
+    var dm = link.match(/(\d{4}-\d{2}-\d{2})$/);
+    if (!dm || dm[1] !== today) return null;
+    var word = clean(item.title);
+    var txt = clean(item.description || item.content);
+    var re = /\u2022\s*([^\u2022]*?)\s*\u2022\s*((?:noun|verb|adjective|adverb|pronoun|preposition|conjunction|interjection|combining form|prefix|suffix|phrase)(?:\s+(?:phrase|or|noun|verb|adjective|adverb))*)\s+/i;
+    var m = txt.match(re), pos = "", def = "";
+    if (m) { pos = m[2].trim(); def = txt.slice(m.index + m[0].length); }
+    else {
+      var k = txt.toLowerCase().indexOf(" is: ");
+      def = k >= 0 ? txt.slice(k + 5) : txt;
+    }
+    def = def.split(" // ")[0].split(" See the entry")[0].trim();
+    if (!word || !def) return null;
+    return { date: today, word: word, pos: pos.toLowerCase(), def: shorten(def), src: "merriam-webster", live: true };
+  }
+  function parseWS(item, today){
+    var pd = new Date(String(item.pubDate || "").replace(" ", "T") + "Z");
+    if (isNaN(pd.getTime())) return null;
+    var p = {};
+    new Intl.DateTimeFormat("en-US",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(pd).forEach(function(x){p[x.type]=x.value;});
+    if (p.year + "-" + p.month + "-" + p.day !== today) return null;
+    var word = clean(item.title), txt = clean(item.description || item.content);
+    var m = txt.match(/^([a-z]+(?:\s+(?:tr|intr|&|or)\.?)*(?:\s+[a-z]+\.)?)\s*:\s*(.+)$/i);
+    var pos = m ? m[1].replace(/\b(tr|intr)\.?/gi, "").replace(/\s+/g, " ").trim() : "";
+    var def = m ? m[2] : txt;
+    def = def.replace(/^\d+\.\s*/, "").split(/\s+\d+\.\s+/)[0];
+    if (!word || !def) return null;
+    return { date: today, word: word, pos: pos.toLowerCase(), def: shorten(def), src: "wordsmith", live: true };
+  }
+  function fetchFeed(url, parser, today){
+    return fetch(url, {cache:"no-store"}).then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function(j){
+        if (!j || j.status !== "ok" || !Array.isArray(j.items)) throw new Error("bad feed");
+        for (var i = 0; i < j.items.length; i++) { var w = parser(j.items[i], today); if (w) return w; }
+        throw new Error("no item for today");
+      });
+  }
+  function useFallback(today){
+    var apply = function(fb){
+      if (!fb || shownLive && shownDate === today) return;
+      var w = fb[String(dayOfYear(today))] || fb["365"];
+      if (w) { shownDate = today; shownLive = false; render({ word: w.word, pos: w.pos, def: w.def }); }
+    };
+    if (fallback) { apply(fallback); return; }
+    fetch("wotd-fallback.json", {cache:"no-cache"}).then(function(r){ return r.json(); }).then(function(fb){ fallback = fb; apply(fb); }).catch(function(){});
+  }
+  function loadWotd(force){
+    var today = etDateISO();
+    if (busy) return;
+    var c = lsGetSafe(WOTD_KEY);
+    if (c && c.date === today && c.word) {
+      if (shownDate !== today || (!shownLive && c.live)) { shownDate = today; shownLive = !!c.live; render(c); }
+      if (c.live || (!force && Date.now() < retryAt)) return;
+    } else if (shownDate !== today) {
+      useFallback(today);
+    }
+    busy = true;
+    fetchFeed(MW_FEED, parseMW, today).catch(function(){ return fetchFeed(WS_FEED, parseWS, today); })
+      .then(function(w){
+        busy = false;
+        if (w.date !== etDateISO()) return;
+        lsSetSafe(WOTD_KEY, w);
+        shownDate = w.date; shownLive = true; render(w);
+      })
+      .catch(function(){
+        busy = false;
+        retryAt = Date.now() + 15*60*1000; // try the live feed again later
+        if (!(c && c.date === today && c.word)) useFallback(today);
+      });
+  }
+  loadWotd(true);
+  // roll over at midnight Eastern (checked every 30 s) and refresh on wake
+  setInterval(function(){ if (etDateISO() !== shownDate || !shownLive) loadWotd(false); }, 30*1000);
+  document.addEventListener("visibilitychange", function(){ if (document.visibilityState === "visible") loadWotd(false); });
+  window.__lcfrWotd = { reload: function(){ loadWotd(true); }, state: function(){ return { shownDate: shownDate, live: shownLive, cache: lsGetSafe(WOTD_KEY) }; } };
+})();
+
 })();
 </script>
 </body>

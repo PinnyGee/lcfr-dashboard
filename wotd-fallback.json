@@ -1,0 +1,1832 @@
+{
+"1": {
+"word": "serenity",
+"pos": "noun",
+"def": "A state of calm, peace, and untroubled ease."
+},
+"2": {
+"word": "gratitude",
+"pos": "noun",
+"def": "The quality of being thankful and ready to show appreciation."
+},
+"3": {
+"word": "resilience",
+"pos": "noun",
+"def": "The ability to recover quickly from difficulties; toughness."
+},
+"4": {
+"word": "hope",
+"pos": "noun",
+"def": "A feeling of expectation and desire for a good outcome."
+},
+"5": {
+"word": "courage",
+"pos": "noun",
+"def": "The ability to face difficulty, fear, or pain with bravery."
+},
+"6": {
+"word": "kindness",
+"pos": "noun",
+"def": "The quality of being friendly, generous, and considerate."
+},
+"7": {
+"word": "patience",
+"pos": "noun",
+"def": "The capacity to accept delay or difficulty without getting upset."
+},
+"8": {
+"word": "wisdom",
+"pos": "noun",
+"def": "The quality of having experience, knowledge, and good judgment."
+},
+"9": {
+"word": "compassion",
+"pos": "noun",
+"def": "Sympathetic concern for the sufferings of others, with a wish to help."
+},
+"10": {
+"word": "tenacity",
+"pos": "noun",
+"def": "The quality of holding firmly to a purpose; persistence."
+},
+"11": {
+"word": "optimism",
+"pos": "noun",
+"def": "Hopefulness and confidence about the future."
+},
+"12": {
+"word": "clarity",
+"pos": "noun",
+"def": "The quality of being clear, easy to understand, or free of doubt."
+},
+"13": {
+"word": "balance",
+"pos": "noun",
+"def": "A condition in which different elements are equal or in the right proportions."
+},
+"14": {
+"word": "harmony",
+"pos": "noun",
+"def": "Agreement or concord; a pleasing combination of parts."
+},
+"15": {
+"word": "joy",
+"pos": "noun",
+"def": "A feeling of great pleasure and happiness."
+},
+"16": {
+"word": "peace",
+"pos": "noun",
+"def": "Freedom from disturbance; calm and quiet."
+},
+"17": {
+"word": "faith",
+"pos": "noun",
+"def": "Complete trust or confidence in someone or something."
+},
+"18": {
+"word": "trust",
+"pos": "noun",
+"def": "Firm belief in the reliability, truth, or strength of someone or something."
+},
+"19": {
+"word": "strength",
+"pos": "noun",
+"def": "The quality of being strong, in body, mind, or character."
+},
+"20": {
+"word": "purpose",
+"pos": "noun",
+"def": "The reason for which something is done or for which something exists."
+},
+"21": {
+"word": "growth",
+"pos": "noun",
+"def": "The process of developing or maturing, physically or personally."
+},
+"22": {
+"word": "renewal",
+"pos": "noun",
+"def": "The act of making something new, fresh, or strong again."
+},
+"23": {
+"word": "healing",
+"pos": "noun",
+"def": "The process of becoming healthy again, in body or mind."
+},
+"24": {
+"word": "forgiveness",
+"pos": "noun",
+"def": "The act of pardoning an offense or letting go of resentment."
+},
+"25": {
+"word": "humility",
+"pos": "noun",
+"def": "The quality of being modest and free from pride."
+},
+"26": {
+"word": "generosity",
+"pos": "noun",
+"def": "The quality of being kind and willing to give."
+},
+"27": {
+"word": "integrity",
+"pos": "noun",
+"def": "The quality of being honest and having strong moral principles."
+},
+"28": {
+"word": "honesty",
+"pos": "noun",
+"def": "The quality of being truthful, sincere, and free of deceit."
+},
+"29": {
+"word": "loving",
+"pos": "adjective",
+"def": "Feeling or showing love and affection."
+},
+"30": {
+"word": "gentle",
+"pos": "adjective",
+"def": "Mild, kind, or tender in manner or effect."
+},
+"31": {
+"word": "calm",
+"pos": "adjective",
+"def": "Not showing or feeling nervousness, anger, or excitement."
+},
+"32": {
+"word": "bright",
+"pos": "adjective",
+"def": "Giving out much light; cheerful, lively, and full of promise."
+},
+"33": {
+"word": "radiant",
+"pos": "adjective",
+"def": "Sending out light; shining brightly, often with joy or love."
+},
+"34": {
+"word": "sincere",
+"pos": "adjective",
+"def": "Free from pretense or deceit; genuine and heartfelt."
+},
+"35": {
+"word": "warmth",
+"pos": "noun",
+"def": "Enthusiasm, affection, or kindness in manner or feeling."
+},
+"36": {
+"word": "cheer",
+"pos": "noun",
+"def": "A feeling or mood of happiness and optimism."
+},
+"37": {
+"word": "smile",
+"pos": "noun",
+"def": "A pleased, kind, or amused expression formed by the lips."
+},
+"38": {
+"word": "laughter",
+"pos": "noun",
+"def": "The action or sound of laughing, often a sign of joy."
+},
+"39": {
+"word": "friendship",
+"pos": "noun",
+"def": "A close relationship between people based on mutual trust and affection."
+},
+"40": {
+"word": "community",
+"pos": "noun",
+"def": "A group of people living or working together and sharing fellowship."
+},
+"41": {
+"word": "support",
+"pos": "noun",
+"def": "Help, encouragement, or comfort given to someone."
+},
+"42": {
+"word": "comfort",
+"pos": "noun",
+"def": "A state of ease and freedom from pain or worry; consolation."
+},
+"43": {
+"word": "encourage",
+"pos": "verb",
+"def": "To give support, confidence, or hope to someone."
+},
+"44": {
+"word": "inspire",
+"pos": "verb",
+"def": "To fill someone with the urge or ability to do something good or creative."
+},
+"45": {
+"word": "uplift",
+"pos": "verb",
+"def": "To raise someone's spirits or morally elevate them."
+},
+"46": {
+"word": "flourish",
+"pos": "verb",
+"def": "To grow or develop in a healthy or vigorous way; to thrive."
+},
+"47": {
+"word": "thrive",
+"pos": "verb",
+"def": "To grow, develop, and succeed vigorously."
+},
+"48": {
+"word": "blossom",
+"pos": "verb",
+"def": "To develop into something promising, beautiful, or successful."
+},
+"49": {
+"word": "bloom",
+"pos": "verb",
+"def": "To produce flowers; to flourish or thrive."
+},
+"50": {
+"word": "nurture",
+"pos": "verb",
+"def": "To care for and encourage the growth or development of someone or something."
+},
+"51": {
+"word": "cherish",
+"pos": "verb",
+"def": "To protect and care for lovingly; to hold dear."
+},
+"52": {
+"word": "treasure",
+"pos": "verb",
+"def": "To value greatly; a valuable or precious thing."
+},
+"53": {
+"word": "restore",
+"pos": "verb",
+"def": "To bring back to a former, better condition."
+},
+"54": {
+"word": "refresh",
+"pos": "verb",
+"def": "To give new strength or energy to; to revive."
+},
+"55": {
+"word": "revive",
+"pos": "verb",
+"def": "To restore to life, strength, or activity."
+},
+"56": {
+"word": "renew",
+"pos": "verb",
+"def": "To make new, fresh, or strong again."
+},
+"57": {
+"word": "rebuild",
+"pos": "verb",
+"def": "To build again after damage; to restore."
+},
+"58": {
+"word": "recover",
+"pos": "verb",
+"def": "To return to a normal state of health, mind, or strength."
+},
+"59": {
+"word": "persevere",
+"pos": "verb",
+"def": "To continue steadily in a course of action despite difficulty."
+},
+"60": {
+"word": "persist",
+"pos": "verb",
+"def": "To continue firmly in a course of action in spite of difficulty."
+},
+"61": {
+"word": "endure",
+"pos": "verb",
+"def": "To remain in existence; to tolerate hardship patiently."
+},
+"62": {
+"word": "overcome",
+"pos": "verb",
+"def": "To succeed in dealing with a problem or difficulty."
+},
+"63": {
+"word": "triumph",
+"pos": "noun",
+"def": "A great victory or achievement."
+},
+"64": {
+"word": "victory",
+"pos": "noun",
+"def": "An act of winning or achieving success."
+},
+"65": {
+"word": "achieve",
+"pos": "verb",
+"def": "To successfully reach a goal through effort or skill."
+},
+"66": {
+"word": "accomplish",
+"pos": "verb",
+"def": "To succeed in doing or completing something."
+},
+"67": {
+"word": "progress",
+"pos": "noun",
+"def": "Forward movement toward a destination or goal; improvement."
+},
+"68": {
+"word": "improve",
+"pos": "verb",
+"def": "To make or become better."
+},
+"69": {
+"word": "advance",
+"pos": "verb",
+"def": "To move forward in a purposeful way."
+},
+"70": {
+"word": "aspiring",
+"pos": "adjective",
+"def": "Directing one's hopes or ambitions toward becoming something."
+},
+"71": {
+"word": "aspiration",
+"pos": "noun",
+"def": "A hope or ambition of achieving something."
+},
+"72": {
+"word": "dream",
+"pos": "noun",
+"def": "A cherished aspiration, ambition, or ideal."
+},
+"73": {
+"word": "vision",
+"pos": "noun",
+"def": "The ability to think about or plan the future with imagination."
+},
+"74": {
+"word": "goal",
+"pos": "noun",
+"def": "The object of a person's ambition or effort; an aim."
+},
+"75": {
+"word": "determination",
+"pos": "noun",
+"def": "Firmness of purpose; resolve."
+},
+"76": {
+"word": "resolve",
+"pos": "noun",
+"def": "Firm determination to do something."
+},
+"77": {
+"word": "willpower",
+"pos": "noun",
+"def": "The ability to control one's impulses and pursue goals with determination."
+},
+"78": {
+"word": "diligence",
+"pos": "noun",
+"def": "Careful and persistent work or effort."
+},
+"79": {
+"word": "dedication",
+"pos": "noun",
+"def": "Devotion of time and effort to a purpose."
+},
+"80": {
+"word": "commitment",
+"pos": "noun",
+"def": "Dedication to a cause, activity, or relationship."
+},
+"81": {
+"word": "focus",
+"pos": "noun",
+"def": "The center of interest or activity; concentrated attention."
+},
+"82": {
+"word": "mindful",
+"pos": "adjective",
+"def": "Conscious or aware of something; attentive to the present moment."
+},
+"83": {
+"word": "mindfulness",
+"pos": "noun",
+"def": "The practice of maintaining a nonjudgmental awareness of the present moment."
+},
+"84": {
+"word": "presence",
+"pos": "noun",
+"def": "The state of being present; attentiveness to the here and now."
+},
+"85": {
+"word": "aware",
+"pos": "adjective",
+"def": "Having knowledge or perception of a situation or fact."
+},
+"86": {
+"word": "awareness",
+"pos": "noun",
+"def": "Knowledge or perception of a situation or fact."
+},
+"87": {
+"word": "reflection",
+"pos": "noun",
+"def": "Serious thought or consideration."
+},
+"88": {
+"word": "insight",
+"pos": "noun",
+"def": "The capacity to gain a clear and deep understanding."
+},
+"89": {
+"word": "understanding",
+"pos": "noun",
+"def": "The ability to comprehend; sympathetic awareness."
+},
+"90": {
+"word": "empathy",
+"pos": "noun",
+"def": "The ability to understand and share the feelings of another."
+},
+"91": {
+"word": "listen",
+"pos": "verb",
+"def": "To give attention to sound or to what someone is saying."
+},
+"92": {
+"word": "respect",
+"pos": "noun",
+"def": "A feeling of deep admiration for someone because of their abilities or qualities."
+},
+"93": {
+"word": "dignity",
+"pos": "noun",
+"def": "The state of being worthy of honor or respect."
+},
+"94": {
+"word": "worth",
+"pos": "noun",
+"def": "The value or merit of someone or something."
+},
+"95": {
+"word": "worthy",
+"pos": "adjective",
+"def": "Having merit or value; deserving respect or attention."
+},
+"96": {
+"word": "capable",
+"pos": "adjective",
+"def": "Having the ability, fitness, or quality necessary to do something."
+},
+"97": {
+"word": "able",
+"pos": "adjective",
+"def": "Having the power, skill, or means to do something."
+},
+"98": {
+"word": "confident",
+"pos": "adjective",
+"def": "Feeling or showing certainty about one's abilities or qualities."
+},
+"99": {
+"word": "confidence",
+"pos": "noun",
+"def": "A feeling of self-assurance arising from appreciation of one's abilities."
+},
+"100": {
+"word": "brave",
+"pos": "adjective",
+"def": "Ready to face and endure danger, pain, or difficulty."
+},
+"101": {
+"word": "bold",
+"pos": "adjective",
+"def": "Showing a willingness to take risks; confident and courageous."
+},
+"102": {
+"word": "valiant",
+"pos": "adjective",
+"def": "Showing courage or determination."
+},
+"103": {
+"word": "heroic",
+"pos": "adjective",
+"def": "Having the characteristics of a hero; very brave."
+},
+"104": {
+"word": "steadfast",
+"pos": "adjective",
+"def": "Resolutely firm and unwavering."
+},
+"105": {
+"word": "steady",
+"pos": "adjective",
+"def": "Firmly fixed; not shaking; constant and regular."
+},
+"106": {
+"word": "stable",
+"pos": "adjective",
+"def": "Not likely to change or fail; firmly established."
+},
+"107": {
+"word": "secure",
+"pos": "adjective",
+"def": "Fixed or fastened so as not to give way; free from fear or anxiety."
+},
+"108": {
+"word": "safety",
+"pos": "noun",
+"def": "The condition of being protected from danger or harm."
+},
+"109": {
+"word": "shelter",
+"pos": "noun",
+"def": "A place giving protection from danger or bad weather."
+},
+"110": {
+"word": "refuge",
+"pos": "noun",
+"def": "A place or state of safety from danger or trouble."
+},
+"111": {
+"word": "sanctuary",
+"pos": "noun",
+"def": "A place of refuge or safety."
+},
+"112": {
+"word": "haven",
+"pos": "noun",
+"def": "A place of safety or refuge."
+},
+"113": {
+"word": "home",
+"pos": "noun",
+"def": "The place where one lives; a place of belonging."
+},
+"114": {
+"word": "belonging",
+"pos": "noun",
+"def": "An affinity for a place or situation; acceptance as a member."
+},
+"115": {
+"word": "welcome",
+"pos": "adjective",
+"def": "Gladly received; greeted with pleasure."
+},
+"116": {
+"word": "accept",
+"pos": "verb",
+"def": "To receive willingly; to regard as proper or true."
+},
+"117": {
+"word": "acceptance",
+"pos": "noun",
+"def": "The action of consenting to receive or undertake something; agreement."
+},
+"118": {
+"word": "embrace",
+"pos": "verb",
+"def": "To accept or support willingly and enthusiastically."
+},
+"119": {
+"word": "openness",
+"pos": "noun",
+"def": "Lack of secrecy or concealment; receptiveness to new ideas."
+},
+"120": {
+"word": "curious",
+"pos": "adjective",
+"def": "Eager to know or learn something."
+},
+"121": {
+"word": "curiosity",
+"pos": "noun",
+"def": "A strong desire to know or learn something."
+},
+"122": {
+"word": "wonder",
+"pos": "noun",
+"def": "A feeling of surprise mingled with admiration, caused by something beautiful or unexpected."
+},
+"123": {
+"word": "marvel",
+"pos": "noun",
+"def": "A wonderful or astonishing person or thing."
+},
+"124": {
+"word": "amazing",
+"pos": "adjective",
+"def": "Causing great surprise or wonder; astonishing."
+},
+"125": {
+"word": "wondrous",
+"pos": "adjective",
+"def": "Inspiring a feeling of wonder or delight; marvelous."
+},
+"126": {
+"word": "beautiful",
+"pos": "adjective",
+"def": "Pleasing the senses or mind aesthetically."
+},
+"127": {
+"word": "beauty",
+"pos": "noun",
+"def": "A combination of qualities that pleases the senses or mind."
+},
+"128": {
+"word": "grace",
+"pos": "noun",
+"def": "Smoothness and elegance of movement; courteous goodwill."
+},
+"129": {
+"word": "graceful",
+"pos": "adjective",
+"def": "Having or showing grace or elegance."
+},
+"130": {
+"word": "elegant",
+"pos": "adjective",
+"def": "Graceful and stylish in appearance or manner."
+},
+"131": {
+"word": "simple",
+"pos": "adjective",
+"def": "Plain, uncomplicated, or unpretentious."
+},
+"132": {
+"word": "simplicity",
+"pos": "noun",
+"def": "The quality of being easy to understand or unadorned."
+},
+"133": {
+"word": "humble",
+"pos": "adjective",
+"def": "Having or showing a modest estimate of one's importance."
+},
+"134": {
+"word": "modest",
+"pos": "adjective",
+"def": "Unassuming in the estimation of one's abilities or achievements."
+},
+"135": {
+"word": "mild",
+"pos": "adjective",
+"def": "Gentle and not easily provoked; not harsh."
+},
+"136": {
+"word": "tender",
+"pos": "adjective",
+"def": "Gentle, caring, and affectionate."
+},
+"137": {
+"word": "caring",
+"pos": "adjective",
+"def": "Displaying kindness and concern for others."
+},
+"138": {
+"word": "thoughtful",
+"pos": "adjective",
+"def": "Showing consideration for the needs of others; considerate."
+},
+"139": {
+"word": "considerate",
+"pos": "adjective",
+"def": "Careful not to harm or inconvenience others."
+},
+"140": {
+"word": "courteous",
+"pos": "adjective",
+"def": "Polite, respectful, and considerate."
+},
+"141": {
+"word": "polite",
+"pos": "adjective",
+"def": "Having good manners; respectful."
+},
+"142": {
+"word": "gracious",
+"pos": "adjective",
+"def": "Courteous, kind, and pleasant."
+},
+"143": {
+"word": "hospitable",
+"pos": "adjective",
+"def": "Friendly and welcoming to guests or strangers."
+},
+"144": {
+"word": "helpful",
+"pos": "adjective",
+"def": "Giving or ready to give help."
+},
+"145": {
+"word": "supportive",
+"pos": "adjective",
+"def": "Providing encouragement or emotional help."
+},
+"146": {
+"word": "loyal",
+"pos": "adjective",
+"def": "Giving or showing firm and constant support."
+},
+"147": {
+"word": "loyalty",
+"pos": "noun",
+"def": "A strong feeling of support or allegiance."
+},
+"148": {
+"word": "faithful",
+"pos": "adjective",
+"def": "Loyal, constant, and steadfast."
+},
+"149": {
+"word": "devoted",
+"pos": "adjective",
+"def": "Very loving or loyal."
+},
+"150": {
+"word": "devotion",
+"pos": "noun",
+"def": "Love, loyalty, or enthusiasm for a person, activity, or cause."
+},
+"151": {
+"word": "affection",
+"pos": "noun",
+"def": "A gentle feeling of fondness or liking."
+},
+"152": {
+"word": "fondness",
+"pos": "noun",
+"def": "Affection or liking for someone or something."
+},
+"153": {
+"word": "joyous",
+"pos": "adjective",
+"def": "Full of happiness and joy."
+},
+"154": {
+"word": "joyful",
+"pos": "adjective",
+"def": "Feeling, expressing, or causing great pleasure and happiness."
+},
+"155": {
+"word": "happy",
+"pos": "adjective",
+"def": "Feeling or showing pleasure or contentment."
+},
+"156": {
+"word": "happiness",
+"pos": "noun",
+"def": "The state of being happy."
+},
+"157": {
+"word": "glad",
+"pos": "adjective",
+"def": "Pleased; delighted."
+},
+"158": {
+"word": "glee",
+"pos": "noun",
+"def": "Great delight; joy."
+},
+"159": {
+"word": "delight",
+"pos": "noun",
+"def": "Great pleasure."
+},
+"160": {
+"word": "delightful",
+"pos": "adjective",
+"def": "Causing delight; charming."
+},
+"161": {
+"word": "cheerful",
+"pos": "adjective",
+"def": "Noticeably happy and optimistic."
+},
+"162": {
+"word": "merry",
+"pos": "adjective",
+"def": "Cheerful and lively."
+},
+"163": {
+"word": "jolly",
+"pos": "adjective",
+"def": "Happy and cheerful."
+},
+"164": {
+"word": "lighthearted",
+"pos": "adjective",
+"def": "Cheerful and carefree."
+},
+"165": {
+"word": "buoyant",
+"pos": "adjective",
+"def": "Cheerful and optimistic; able to float."
+},
+"166": {
+"word": "upbeat",
+"pos": "adjective",
+"def": "Cheerful and optimistic."
+},
+"167": {
+"word": "positive",
+"pos": "adjective",
+"def": "Constructive, optimistic, or confident."
+},
+"168": {
+"word": "hopeful",
+"pos": "adjective",
+"def": "Feeling or inspiring optimism about a future event."
+},
+"169": {
+"word": "promising",
+"pos": "adjective",
+"def": "Showing signs of future success."
+},
+"170": {
+"word": "brighten",
+"pos": "verb",
+"def": "To make or become brighter or more cheerful."
+},
+"171": {
+"word": "glow",
+"pos": "verb",
+"def": "To shine with a steady light; to convey deep pleasure."
+},
+"172": {
+"word": "shine",
+"pos": "verb",
+"def": "To give out a bright light; to be outstanding."
+},
+"173": {
+"word": "gleam",
+"pos": "verb",
+"def": "To shine brightly, especially with reflected light."
+},
+"174": {
+"word": "glisten",
+"pos": "verb",
+"def": "To shine with a sparkling light."
+},
+"175": {
+"word": "sparkle",
+"pos": "verb",
+"def": "To shine with bright points of light; to be lively."
+},
+"176": {
+"word": "twinkle",
+"pos": "verb",
+"def": "To shine with a flickering light."
+},
+"177": {
+"word": "luminous",
+"pos": "adjective",
+"def": "Giving off light; bright or shining."
+},
+"178": {
+"word": "brilliant",
+"pos": "adjective",
+"def": "Very bright; exceptionally clever or talented."
+},
+"179": {
+"word": "vivid",
+"pos": "adjective",
+"def": "Producing powerful feelings or clear images in the mind."
+},
+"180": {
+"word": "vibrant",
+"pos": "adjective",
+"def": "Full of energy and enthusiasm; bright."
+},
+"181": {
+"word": "lively",
+"pos": "adjective",
+"def": "Full of life and energy; active and outgoing."
+},
+"182": {
+"word": "energetic",
+"pos": "adjective",
+"def": "Showing or involving great activity or vitality."
+},
+"183": {
+"word": "vitality",
+"pos": "noun",
+"def": "The state of being strong and active; energy."
+},
+"184": {
+"word": "energy",
+"pos": "noun",
+"def": "The strength and vitality required for activity."
+},
+"185": {
+"word": "vigor",
+"pos": "noun",
+"def": "Physical strength and good health; effort and enthusiasm."
+},
+"186": {
+"word": "robust",
+"pos": "adjective",
+"def": "Strong and healthy; vigorous."
+},
+"187": {
+"word": "healthy",
+"pos": "adjective",
+"def": "In good physical or mental condition."
+},
+"188": {
+"word": "health",
+"pos": "noun",
+"def": "The state of being free from illness or injury."
+},
+"189": {
+"word": "wellness",
+"pos": "noun",
+"def": "The state of being in good health."
+},
+"190": {
+"word": "wholeness",
+"pos": "noun",
+"def": "The state of being complete, sound, and undivided."
+},
+"191": {
+"word": "whole",
+"pos": "adjective",
+"def": "Complete; entire; in an unbroken state."
+},
+"192": {
+"word": "sound",
+"pos": "adjective",
+"def": "In good condition; free from injury or disease."
+},
+"193": {
+"word": "hearty",
+"pos": "adjective",
+"def": "Warm, friendly, and enthusiastic; strong and healthy."
+},
+"194": {
+"word": "hale",
+"pos": "adjective",
+"def": "Strong and healthy."
+},
+"195": {
+"word": "hardy",
+"pos": "adjective",
+"def": "Robust; capable of enduring difficult conditions."
+},
+"196": {
+"word": "sturdy",
+"pos": "adjective",
+"def": "Strongly and solidly built; determined."
+},
+"197": {
+"word": "firm",
+"pos": "adjective",
+"def": "Solid; stable; showing resolute determination."
+},
+"198": {
+"word": "resolute",
+"pos": "adjective",
+"def": "Admirably purposeful, determined, and unwavering."
+},
+"199": {
+"word": "unwavering",
+"pos": "adjective",
+"def": "Steady or resolute; not wavering."
+},
+"200": {
+"word": "persistent",
+"pos": "adjective",
+"def": "Continuing firmly despite difficulty or opposition."
+},
+"201": {
+"word": "perseverance",
+"pos": "noun",
+"def": "Persistence in doing something despite difficulty or delay."
+},
+"202": {
+"word": "endurance",
+"pos": "noun",
+"def": "The ability to withstand hardship or continue for a long time."
+},
+"203": {
+"word": "fortitude",
+"pos": "noun",
+"def": "Courage in pain or adversity."
+},
+"204": {
+"word": "grit",
+"pos": "noun",
+"def": "Courage and resolve; strength of character."
+},
+"205": {
+"word": "mettle",
+"pos": "noun",
+"def": "A person's ability to cope well with difficulties; spirit and resilience."
+},
+"206": {
+"word": "pluck",
+"pos": "noun",
+"def": "Spirited and determined courage."
+},
+"207": {
+"word": "spunk",
+"pos": "noun",
+"def": "Courage and determination."
+},
+"208": {
+"word": "nerve",
+"pos": "noun",
+"def": "Courage and steadiness under pressure."
+},
+"209": {
+"word": "guts",
+"pos": "noun",
+"def": "Personal courage and determination."
+},
+"210": {
+"word": "backbone",
+"pos": "noun",
+"def": "Strength of character; firmness."
+},
+"211": {
+"word": "character",
+"pos": "noun",
+"def": "The mental and moral qualities distinctive to an individual."
+},
+"212": {
+"word": "virtue",
+"pos": "noun",
+"def": "Behavior showing high moral standards."
+},
+"213": {
+"word": "goodness",
+"pos": "noun",
+"def": "The quality of being good, kind, or virtuous."
+},
+"214": {
+"word": "virtuous",
+"pos": "adjective",
+"def": "Having or showing high moral standards."
+},
+"215": {
+"word": "righteous",
+"pos": "adjective",
+"def": "Morally right or justifiable."
+},
+"216": {
+"word": "ethical",
+"pos": "adjective",
+"def": "Relating to moral principles; morally good."
+},
+"217": {
+"word": "moral",
+"pos": "adjective",
+"def": "Concerned with principles of right and wrong behavior."
+},
+"218": {
+"word": "principled",
+"pos": "adjective",
+"def": "Acting in accordance with morality; showing integrity."
+},
+"219": {
+"word": "honorable",
+"pos": "adjective",
+"def": "Bringing or deserving honor; honest and fair."
+},
+"220": {
+"word": "noble",
+"pos": "adjective",
+"def": "Having fine personal qualities or high moral principles."
+},
+"221": {
+"word": "deserving",
+"pos": "adjective",
+"def": "Worthy of being treated in a particular way."
+},
+"222": {
+"word": "valuable",
+"pos": "adjective",
+"def": "Worth a great deal; very useful or important."
+},
+"223": {
+"word": "precious",
+"pos": "adjective",
+"def": "Of great value; greatly loved."
+},
+"224": {
+"word": "priceless",
+"pos": "adjective",
+"def": "So precious that its value cannot be determined."
+},
+"225": {
+"word": "irreplaceable",
+"pos": "adjective",
+"def": "Impossible to replace if lost or damaged."
+},
+"226": {
+"word": "unique",
+"pos": "adjective",
+"def": "Being the only one of its kind; unlike anything else."
+},
+"227": {
+"word": "special",
+"pos": "adjective",
+"def": "Better, greater, or otherwise different from what is usual."
+},
+"228": {
+"word": "remarkable",
+"pos": "adjective",
+"def": "Worthy of attention; striking."
+},
+"229": {
+"word": "extraordinary",
+"pos": "adjective",
+"def": "Very unusual or remarkable."
+},
+"230": {
+"word": "wonderful",
+"pos": "adjective",
+"def": "Inspiring delight, pleasure, or admiration."
+},
+"231": {
+"word": "magnificent",
+"pos": "adjective",
+"def": "Extremely beautiful, elaborate, or impressive."
+},
+"232": {
+"word": "splendid",
+"pos": "adjective",
+"def": "Magnificent; very impressive."
+},
+"233": {
+"word": "glorious",
+"pos": "adjective",
+"def": "Having or bringing glory; beautiful and impressive."
+},
+"234": {
+"word": "grand",
+"pos": "adjective",
+"def": "Magnificent and imposing; large and ambitious in scope."
+},
+"235": {
+"word": "superb",
+"pos": "adjective",
+"def": "Excellent; impressively splendid."
+},
+"236": {
+"word": "excellent",
+"pos": "adjective",
+"def": "Extremely good; outstanding."
+},
+"237": {
+"word": "outstanding",
+"pos": "adjective",
+"def": "Exceptionally good; clearly noticeable."
+},
+"238": {
+"word": "fine",
+"pos": "adjective",
+"def": "Of high quality; very good."
+},
+"239": {
+"word": "good",
+"pos": "adjective",
+"def": "To be desired or approved of; having the right qualities."
+},
+"240": {
+"word": "better",
+"pos": "adjective",
+"def": "Of a more excellent or effective type or quality."
+},
+"241": {
+"word": "best",
+"pos": "adjective",
+"def": "Of the most excellent or desirable type or quality."
+},
+"242": {
+"word": "ideal",
+"pos": "adjective",
+"def": "Satisfying one's conception of what is perfect."
+},
+"243": {
+"word": "perfect",
+"pos": "adjective",
+"def": "Having all the required elements; free from flaws."
+},
+"244": {
+"word": "complete",
+"pos": "adjective",
+"def": "Having all the necessary parts; finished."
+},
+"245": {
+"word": "fulfill",
+"pos": "verb",
+"def": "To achieve or realize something desired or promised."
+},
+"246": {
+"word": "fulfillment",
+"pos": "noun",
+"def": "Satisfaction or happiness as a result of fully developing one's potential."
+},
+"247": {
+"word": "satisfaction",
+"pos": "noun",
+"def": "Fulfillment of one's wishes, expectations, or needs."
+},
+"248": {
+"word": "content",
+"pos": "adjective",
+"def": "In a state of peaceful happiness."
+},
+"249": {
+"word": "contentment",
+"pos": "noun",
+"def": "A state of happiness and satisfaction."
+},
+"250": {
+"word": "satisfied",
+"pos": "adjective",
+"def": "Pleased because one's wishes have been fulfilled."
+},
+"251": {
+"word": "pleased",
+"pos": "adjective",
+"def": "Feeling or showing pleasure and satisfaction."
+},
+"252": {
+"word": "pleasure",
+"pos": "noun",
+"def": "A feeling of happy satisfaction and enjoyment."
+},
+"253": {
+"word": "enjoy",
+"pos": "verb",
+"def": "To take delight or pleasure in."
+},
+"254": {
+"word": "enjoyment",
+"pos": "noun",
+"def": "The state or process of taking pleasure in something."
+},
+"255": {
+"word": "rejoice",
+"pos": "verb",
+"def": "To feel or show great joy or delight."
+},
+"256": {
+"word": "celebrate",
+"pos": "verb",
+"def": "To acknowledge a significant event with a social gathering or enjoyable activity."
+},
+"257": {
+"word": "celebration",
+"pos": "noun",
+"def": "The action of celebrating an event or occasion."
+},
+"258": {
+"word": "festive",
+"pos": "adjective",
+"def": "Cheerful and jovially celebratory."
+},
+"259": {
+"word": "jubilant",
+"pos": "adjective",
+"def": "Feeling or expressing great happiness and triumph."
+},
+"260": {
+"word": "exultant",
+"pos": "adjective",
+"def": "Triumphantly happy."
+},
+"261": {
+"word": "elated",
+"pos": "adjective",
+"def": "Ecstatically happy."
+},
+"262": {
+"word": "ecstatic",
+"pos": "adjective",
+"def": "Feeling or expressing overwhelming happiness."
+},
+"263": {
+"word": "thrilled",
+"pos": "adjective",
+"def": "Extremely pleased and excited."
+},
+"264": {
+"word": "excited",
+"pos": "adjective",
+"def": "Very enthusiastic and eager."
+},
+"265": {
+"word": "eager",
+"pos": "adjective",
+"def": "Strongly wanting to do or have something."
+},
+"266": {
+"word": "enthusiastic",
+"pos": "adjective",
+"def": "Having or showing intense enjoyment or interest."
+},
+"267": {
+"word": "enthusiasm",
+"pos": "noun",
+"def": "Intense and eager enjoyment, interest, or approval."
+},
+"268": {
+"word": "passion",
+"pos": "noun",
+"def": "Strong and barely controllable emotion; intense enthusiasm."
+},
+"269": {
+"word": "passionate",
+"pos": "adjective",
+"def": "Showing or caused by strong feelings or beliefs."
+},
+"270": {
+"word": "ardent",
+"pos": "adjective",
+"def": "Enthusiastic or passionate."
+},
+"271": {
+"word": "zeal",
+"pos": "noun",
+"def": "Great energy or enthusiasm in pursuit of a cause or objective."
+},
+"272": {
+"word": "zealous",
+"pos": "adjective",
+"def": "Having or showing zeal."
+},
+"273": {
+"word": "fervor",
+"pos": "noun",
+"def": "Intense and passionate feeling."
+},
+"274": {
+"word": "heartfelt",
+"pos": "adjective",
+"def": "Sincere; deeply and strongly felt."
+},
+"275": {
+"word": "warmly",
+"pos": "adverb",
+"def": "In a way that shows enthusiasm, affection, or kindness."
+},
+"276": {
+"word": "lovingly",
+"pos": "adverb",
+"def": "With love or affection."
+},
+"277": {
+"word": "kindly",
+"pos": "adverb",
+"def": "In a kind manner."
+},
+"278": {
+"word": "gently",
+"pos": "adverb",
+"def": "In a gentle manner."
+},
+"279": {
+"word": "patiently",
+"pos": "adverb",
+"def": "In a way that shows patience."
+},
+"280": {
+"word": "calmly",
+"pos": "adverb",
+"def": "In a calm way; without anxiety or excitement."
+},
+"281": {
+"word": "peacefully",
+"pos": "adverb",
+"def": "In a way that is free from disturbance; tranquilly."
+},
+"282": {
+"word": "tranquility",
+"pos": "noun",
+"def": "The quality or state of being tranquil; calm."
+},
+"283": {
+"word": "tranquil",
+"pos": "adjective",
+"def": "Free from disturbance; calm."
+},
+"284": {
+"word": "serene",
+"pos": "adjective",
+"def": "Calm, peaceful, and untroubled."
+},
+"285": {
+"word": "placid",
+"pos": "adjective",
+"def": "Not easily upset or excited; calm and peaceful."
+},
+"286": {
+"word": "still",
+"pos": "adjective",
+"def": "Not moving or making a sound; quiet."
+},
+"287": {
+"word": "quiet",
+"pos": "adjective",
+"def": "Making little or no noise; calm and peaceful."
+},
+"288": {
+"word": "hushed",
+"pos": "adjective",
+"def": "Made quiet or silent."
+},
+"289": {
+"word": "silent",
+"pos": "adjective",
+"def": "Not making or accompanied by any sound."
+},
+"290": {
+"word": "rest",
+"pos": "noun",
+"def": "A state of relaxation or sleep; refreshment of body or mind."
+},
+"291": {
+"word": "relax",
+"pos": "verb",
+"def": "To become less tense, anxious, or rigid."
+},
+"292": {
+"word": "relaxed",
+"pos": "adjective",
+"def": "Free from tension and anxiety; at ease."
+},
+"293": {
+"word": "restful",
+"pos": "adjective",
+"def": "Having a quiet and soothing quality."
+},
+"294": {
+"word": "soothe",
+"pos": "verb",
+"def": "To gently calm a person or their feelings."
+},
+"295": {
+"word": "soothing",
+"pos": "adjective",
+"def": "Having a gently calming effect."
+},
+"296": {
+"word": "comforting",
+"pos": "adjective",
+"def": "Serving to alleviate a person's feelings of grief or distress."
+},
+"297": {
+"word": "console",
+"pos": "verb",
+"def": "To comfort someone at a time of grief or disappointment."
+},
+"298": {
+"word": "reassure",
+"pos": "verb",
+"def": "To say or do something to remove someone's doubts or fears."
+},
+"299": {
+"word": "assuring",
+"pos": "adjective",
+"def": "Giving confidence or peace of mind."
+},
+"300": {
+"word": "hopefulness",
+"pos": "noun",
+"def": "A feeling of optimism about the future."
+},
+"301": {
+"word": "expectant",
+"pos": "adjective",
+"def": "Having or showing an excited feeling that something is about to happen."
+},
+"302": {
+"word": "anticipation",
+"pos": "noun",
+"def": "The action of looking forward to something."
+},
+"303": {
+"word": "possibility",
+"pos": "noun",
+"def": "A thing that may happen or be the case."
+},
+"304": {
+"word": "possible",
+"pos": "adjective",
+"def": "Able to be done or achieved."
+},
+"305": {
+"word": "potential",
+"pos": "noun",
+"def": "Latent qualities or abilities that may be developed."
+},
+"306": {
+"word": "promise",
+"pos": "noun",
+"def": "An indication that something good is likely; a declaration to do something."
+},
+"307": {
+"word": "opportunity",
+"pos": "noun",
+"def": "A set of circumstances that makes it possible to do something."
+},
+"308": {
+"word": "chance",
+"pos": "noun",
+"def": "A possibility of something happening; an opportunity."
+},
+"309": {
+"word": "opening",
+"pos": "noun",
+"def": "An opportunity to achieve something."
+},
+"310": {
+"word": "beginning",
+"pos": "noun",
+"def": "The point in time or space at which something starts."
+},
+"311": {
+"word": "start",
+"pos": "noun",
+"def": "The point in time or space at which something begins."
+},
+"312": {
+"word": "new",
+"pos": "adjective",
+"def": "Not existing before; recently made or discovered."
+},
+"313": {
+"word": "fresh",
+"pos": "adjective",
+"def": "Recently made or obtained; new and different."
+},
+"314": {
+"word": "novel",
+"pos": "adjective",
+"def": "New or unusual in an interesting way."
+},
+"315": {
+"word": "original",
+"pos": "adjective",
+"def": "Present or existing from the beginning; not dependent on others' ideas."
+},
+"316": {
+"word": "creative",
+"pos": "adjective",
+"def": "Relating to or involving the use of imagination to create something."
+},
+"317": {
+"word": "creativity",
+"pos": "noun",
+"def": "The use of imagination or original ideas to create something."
+},
+"318": {
+"word": "imaginative",
+"pos": "adjective",
+"def": "Having or showing creativity or inventiveness."
+},
+"319": {
+"word": "imagination",
+"pos": "noun",
+"def": "The ability to form new ideas, images, or concepts."
+},
+"320": {
+"word": "inventive",
+"pos": "adjective",
+"def": "Having the ability to create or design new things."
+},
+"321": {
+"word": "ingenuity",
+"pos": "noun",
+"def": "The quality of being clever, original, and inventive."
+},
+"322": {
+"word": "resourceful",
+"pos": "adjective",
+"def": "Having the ability to find quick and clever ways to overcome difficulties."
+},
+"323": {
+"word": "adaptable",
+"pos": "adjective",
+"def": "Able to adjust to new conditions."
+},
+"324": {
+"word": "flexible",
+"pos": "adjective",
+"def": "Able to change or be changed easily according to the situation."
+},
+"325": {
+"word": "adjust",
+"pos": "verb",
+"def": "To alter slightly to achieve a desired result."
+},
+"326": {
+"word": "adapt",
+"pos": "verb",
+"def": "To make suitable for a new use or purpose; to become adjusted."
+},
+"327": {
+"word": "change",
+"pos": "noun",
+"def": "The act or instance of making or becoming different."
+},
+"328": {
+"word": "transform",
+"pos": "verb",
+"def": "To make a thorough or dramatic change in form or appearance."
+},
+"329": {
+"word": "transformation",
+"pos": "noun",
+"def": "A thorough or dramatic change in form or appearance."
+},
+"330": {
+"word": "evolve",
+"pos": "verb",
+"def": "To develop gradually."
+},
+"331": {
+"word": "develop",
+"pos": "verb",
+"def": "To grow or cause to grow and become more mature or advanced."
+},
+"332": {
+"word": "mature",
+"pos": "verb",
+"def": "To become fully developed; fully grown or adult."
+},
+"333": {
+"word": "maturity",
+"pos": "noun",
+"def": "The state or period of being mature."
+},
+"334": {
+"word": "learn",
+"pos": "verb",
+"def": "To gain knowledge or skill by study, experience, or teaching."
+},
+"335": {
+"word": "learning",
+"pos": "noun",
+"def": "The acquisition of knowledge or skills through experience or study."
+},
+"336": {
+"word": "teach",
+"pos": "verb",
+"def": "To impart knowledge or skill to someone."
+},
+"337": {
+"word": "mentor",
+"pos": "noun",
+"def": "An experienced and trusted adviser."
+},
+"338": {
+"word": "guide",
+"pos": "verb",
+"def": "To show the way to; to direct or lead."
+},
+"339": {
+"word": "guidance",
+"pos": "noun",
+"def": "Advice or information aimed at resolving a problem or difficulty."
+},
+"340": {
+"word": "wisely",
+"pos": "adverb",
+"def": "In a wise manner."
+},
+"341": {
+"word": "prudent",
+"pos": "adjective",
+"def": "Acting with care and thought for the future."
+},
+"342": {
+"word": "discern",
+"pos": "verb",
+"def": "To perceive or recognize something."
+},
+"343": {
+"word": "discernment",
+"pos": "noun",
+"def": "The ability to judge well."
+},
+"344": {
+"word": "journey",
+"pos": "noun",
+"def": "An act of traveling from one place to another; a long process of development."
+},
+"345": {
+"word": "path",
+"pos": "noun",
+"def": "A way or track; a course of action."
+},
+"346": {
+"word": "road",
+"pos": "noun",
+"def": "A way leading from one place to another."
+},
+"347": {
+"word": "trail",
+"pos": "noun",
+"def": "A path through rough country; a series of marks left by passage."
+},
+"348": {
+"word": "step",
+"pos": "noun",
+"def": "An act of moving by lifting a foot; a stage in a process."
+},
+"349": {
+"word": "stride",
+"pos": "noun",
+"def": "A long step; progress."
+},
+"350": {
+"word": "forward",
+"pos": "adverb",
+"def": "In the direction that one is facing or traveling; toward the future."
+},
+"351": {
+"word": "ahead",
+"pos": "adverb",
+"def": "Further forward in space or time."
+},
+"352": {
+"word": "tomorrow",
+"pos": "noun",
+"def": "The day after today; the future."
+},
+"353": {
+"word": "today",
+"pos": "noun",
+"def": "This present day."
+},
+"354": {
+"word": "presently",
+"pos": "adverb",
+"def": "At the present time; soon."
+},
+"355": {
+"word": "moment",
+"pos": "noun",
+"def": "A brief period of time; a particular point in time."
+},
+"356": {
+"word": "now",
+"pos": "adverb",
+"def": "At the present time or moment."
+},
+"357": {
+"word": "daily",
+"pos": "adjective",
+"def": "Done, produced, or occurring every day."
+},
+"358": {
+"word": "dawn",
+"pos": "noun",
+"def": "The first appearance of light in the sky before sunrise; a new beginning."
+},
+"359": {
+"word": "sunrise",
+"pos": "noun",
+"def": "The time when the sun appears above the horizon."
+},
+"360": {
+"word": "sunshine",
+"pos": "noun",
+"def": "Direct sunlight; cheerfulness."
+},
+"361": {
+"word": "sunny",
+"pos": "adjective",
+"def": "Bright with sunlight; cheerful."
+},
+"362": {
+"word": "morning",
+"pos": "noun",
+"def": "The period of time from midnight to noon, especially sunrise to noon."
+},
+"363": {
+"word": "spring",
+"pos": "noun",
+"def": "The season after winter; a source of water; to jump."
+},
+"364": {
+"word": "season",
+"pos": "noun",
+"def": "Each of the four divisions of the year; a period of time."
+},
+"365": {
+"word": "harvest",
+"pos": "noun",
+"def": "The process of gathering a crop; the result of effort."
+},
+"366": {
+"word": "garden",
+"pos": "noun",
+"def": "A piece of ground used for growing flowers, fruit, or vegetables."
+}
+}
