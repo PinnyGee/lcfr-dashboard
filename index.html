@@ -827,7 +827,7 @@ function loadWeather(){
   var cached = null;
   try { cached = JSON.parse(localStorage.getItem("lcfr_wx2") || "null"); } catch (e) {}
   if (cached && cached.data) renderWeather(cached.data);
-  if (cached && cached.at && Date.now() - cached.at < 10*60*1000) return;
+  if (cached && cached.at && Date.now() - cached.at < 2*60*1000 && !window.__wxForce) return;
   fetch(WX_URL, {cache:"no-store"}).then(function(r){ return r.json(); }).then(function(d){
     if (!d || !d.current) throw new Error("bad");
     renderWeather(d);
@@ -836,8 +836,33 @@ function loadWeather(){
     if (!(cached && cached.data)) document.getElementById("wxCond").textContent = "Weather unavailable";
   });
 }
+function refreshWeatherIfStale(){
+  var c = null; try { c = JSON.parse(localStorage.getItem("lcfr_wx2") || "null"); } catch (e) {}
+  if (!c || !c.at || Date.now() - c.at > 2*60*1000) { window.__wxForce = true; loadWeather(); window.__wxForce = false; }
+}
 loadWeather();
-setInterval(loadWeather, 15*60*1000);
+setInterval(loadWeather, 5*60*1000);
+document.addEventListener("visibilitychange", function(){
+  if (document.visibilityState === "visible") refreshWeatherIfStale();
+});
+
+/* ---------- Screen Wake Lock (keep the TV/display awake) ---------- */
+var wakeLock = null;
+function requestWakeLock(){
+  try {
+    if (!("wakeLock" in navigator) || document.visibilityState !== "visible") return;
+    if (wakeLock && !wakeLock.released) return;
+    navigator.wakeLock.request("screen").then(function(lock){
+      wakeLock = lock;
+      lock.addEventListener("release", function(){ wakeLock = null; });
+    }).catch(function(){});
+  } catch (e) {}
+}
+requestWakeLock();
+document.addEventListener("visibilitychange", function(){ if (document.visibilityState === "visible") requestWakeLock(); });
+["click","touchend","pointerdown","keydown"].forEach(function(ev){
+  document.addEventListener(ev, requestWakeLock, {passive:true});
+});
 
 /* ---------- Theme & fullscreen ---------- */
 var themeBtn = document.getElementById("themeBtn");
