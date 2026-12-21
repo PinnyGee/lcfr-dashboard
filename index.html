@@ -962,12 +962,35 @@ function lsGet(k, dflt){ try { var v = JSON.parse(localStorage.getItem(k) || "nu
 function lsSet(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
 function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
 
-function getAnnouncements(){
+function getLocalAnnouncements(){
   var list = lsGet(ANN_KEY, []), now = Date.now();
   if (!Array.isArray(list)) list = [];
   var live = list.filter(function(a){ return a && a.text && (!a.expires || a.expires > now); });
   if (live.length !== list.length) lsSet(ANN_KEY, live);
   return live;
+}
+/* Remote announcements from announcements.json. Item shape:
+   { "id": "string", "text": "string", "createdAt": "ISO-8601", "expiresAt": "ISO-8601 or null" }
+   Entries with expiresAt in the past are hidden (re-checked every 30 s). */
+var REMOTE_ANN_KEY = "lcfr_remote_announcements", remoteAnn = lsGet(REMOTE_ANN_KEY, []);
+if (!Array.isArray(remoteAnn)) remoteAnn = [];
+function getRemoteAnnouncements(){
+  var now = Date.now();
+  return remoteAnn.filter(function(a){
+    if (!a || !a.text) return false;
+    if (a.expiresAt) { var x = Date.parse(a.expiresAt); if (!isNaN(x) && now > x) return false; }
+    return true;
+  }).map(function(a){
+    var x = a.expiresAt ? Date.parse(a.expiresAt) : null;
+    return { id: "r:" + a.id, text: String(a.text), expires: (x != null && !isNaN(x)) ? x : null, remote: true };
+  });
+}
+function getAnnouncements(){
+  var out = [], seen = {};
+  getRemoteAnnouncements().concat(getLocalAnnouncements()).forEach(function(a){
+    var k = String(a.id).replace(/^r:/, ""); if (seen[k]) return; seen[k] = true; out.push(a);
+  });
+  return out;
 }
 function getCustom(){
   var d = lsGet(CQ_KEY, null);
@@ -1009,8 +1032,8 @@ function remainingTxt(a){
 function renderAnnList(){
   var list = getAnnouncements(), el = document.getElementById("annList");
   el.innerHTML = list.length ? list.map(function(a){
-    return '<div class="item"><div class="tx">' + esc(a.text) + '<span class="mt">' + esc(remainingTxt(a)) + '</span></div>' +
-      '<button type="button" class="btn del" data-ann="' + esc(a.id) + '">Delete</button></div>';
+    return '<div class="item"><div class="tx">' + esc(a.text) + '<span class="mt">' + (a.remote ? "Emailed &middot; " : "") + esc(remainingTxt(a)) + '</span></div>' +
+      (a.remote ? "" : '<button type="button" class="btn del" data-ann="' + esc(a.id) + '">Delete</button>') + '</div>';
   }).join("") : '<div class="muted">No active announcements.</div>';
 }
 function renderCqList(){
@@ -1056,7 +1079,9 @@ document.getElementById("annSave").addEventListener("click", function(){
 });
 document.getElementById("annList").addEventListener("click", function(e){
   var b = e.target.closest("[data-ann]"); if (!b) return;
-  lsSet(ANN_KEY, getAnnouncements().filter(function(a){ return a.id !== b.getAttribute("data-ann"); }));
+  var delId = b.getAttribute("data-ann");
+  if (delId.indexOf("r:") === 0) return; // emailed announcements are managed via announcements.json
+  lsSet(ANN_KEY, getLocalAnnouncements().filter(function(a){ return a.id !== delId; }));
   annShownId = null; renderAnnList(); renderAnnouncements();
 });
 document.getElementById("cqSave").addEventListener("click", function(){
@@ -1084,6 +1109,103 @@ setInterval(function(){
   di = (di + 1) % drift.length;
   document.getElementById("stage").style.transform = "translate(" + drift[di][0] + "px," + drift[di][1] + "px)";
 }, 10*60*1000);
+
+/* ---------- Live data: schedule.json + announcements.json (silent refresh) ----------
+   schedule.json schema: { "days": { "0": { "name": "Sunday", "items": [ { "start": "HH:MM", "end": "HH:MM"?, "name": "...", "note": "..."?, "lightsOut": true? } ] }, ... "6": {...} } }
+     (days keys 0=Sunday ... 6=Saturday; times are 24-hour Eastern. A day may also be a plain array of items.)
+   announcements.json: [ { "id": "string", "text": "string", "createdAt": "ISO-8601", "expiresAt": "ISO-8601 or null" }, ... ]
+   The inline SCHED above is the offline fallback; the last good remote schedule is cached in localStorage. */
+var SCHED_CACHE_KEY = "lcfr_schedule_remote", schedRawKey = "";
+function hhmmToMin(v){
+  if (typeof v === "number" && isFinite(v)) return v;
+  if (typeof v !== "string") return null;
+  var m = v.trim().match(/^(\d{1,2}):(\d{2})\s*(am|pm)?$/i);
+  if (!m) return null;
+  var hh = +m[1], mm = +m[2];
+  if (m[3]) { var ap = m[3].toLowerCase(); if (ap === "pm" && hh < 12) hh += 12; if (ap === "am" && hh === 12) hh = 0; }
+  if (hh > 24 || mm > 59) return null;
+  return hh * 60 + mm;
+}
+function normalizeSchedule(data){
+  if (!data || typeof data !== "object") return null;
+  var days = data.days && typeof data.days === "object" ? data.days : data;
+  var out = {};
+  for (var d = 0; d < 7; d++) {
+    var day = days[String(d)];
+    if (day && !Array.isArray(day) && Array.isArray(day.items)) day = day.items;
+    if (!Array.isArray(day) || !day.length) return null;
+    var items = [];
+    for (var i = 0; i < day.length; i++) {
+      var it = day[i]; if (!it || typeof it !== "object") continue;
+      var s = hhmmToMin(it.start != null ? it.start : it.s);
+      var n = it.name != null ? it.name : it.n;
+      var e0 = hhmmToMin(it.end != null ? it.end : it.e);
+      if (s == null || !n) continue;
+      var o = { s: s };
+      if (e0 != null && e0 > s) o.e = e0;
+      o.n = String(n);
+      
+      if (it.note) o.note = String(it.note);
+      if (it.lightsOut || it.lights) o.lights = true;
+      items.push(o);
+    }
+    if (!items.length) return null;
+    out[d] = items;
+  }
+  return out;
+}
+function applyRemoteSchedule(data, persist){
+  var norm = normalizeSchedule(data);
+  if (!norm) return false;
+  var key = JSON.stringify(norm);
+  if (persist) lsSet(SCHED_CACHE_KEY, data);
+  if (key === schedRawKey) return true;
+  schedRawKey = key;
+  SCHED = norm;
+  lastRowsKey = "";
+  tick(); // update in place, no reload
+  return true;
+}
+(function(){
+  var cached = lsGet(SCHED_CACHE_KEY, null);
+  if (cached && applyRemoteSchedule(cached, false)) schedRawKey = JSON.stringify(normalizeSchedule(cached));
+  else schedRawKey = JSON.stringify(SCHED);
+})();
+
+function applyRemoteAnnouncements(list){
+  if (list && !Array.isArray(list) && Array.isArray(list.announcements)) list = list.announcements;
+  if (!Array.isArray(list)) return;
+  var clean = list.filter(function(a){ return a && typeof a === "object" && a.text; }).map(function(a, i){
+    return { id: a.id != null ? String(a.id) : "anon" + i, text: String(a.text), createdAt: a.createdAt || null, expiresAt: a.expiresAt || null };
+  });
+  if (JSON.stringify(clean) === JSON.stringify(remoteAnn)) { renderAnnouncements(); return; }
+  remoteAnn = clean;
+  lsSet(REMOTE_ANN_KEY, remoteAnn);
+  annShownId = null;
+  renderAnnouncements();
+  if (!document.getElementById("modalBg").hidden) renderAnnList();
+}
+
+var lastDataFetch = 0, dataFetching = false;
+function fetchLiveData(){
+  if (dataFetching || typeof fetch !== "function") return;
+  dataFetching = true; lastDataFetch = Date.now();
+  var t = Date.now(), opts = { cache: "no-store" };
+  var a = fetch("./schedule.json?t=" + t, opts).then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(d){ if (d) applyRemoteSchedule(d, true); }).catch(function(){});
+  var b = fetch("./announcements.json?t=" + t, opts).then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(d){ if (d) applyRemoteAnnouncements(d); }).catch(function(){});
+  Promise.all([a, b]).then(function(){ dataFetching = false; }, function(){ dataFetching = false; });
+}
+fetchLiveData();
+setInterval(fetchLiveData, 60*1000);
+document.addEventListener("visibilitychange", function(){
+  if (document.visibilityState === "visible" && Date.now() - lastDataFetch > 30*1000) fetchLiveData();
+});
+setInterval(function(){ // drop expired emailed announcements on time, even without a new fetch
+  renderAnnouncements();
+  if (!document.getElementById("modalBg").hidden) renderAnnList();
+}, 30*1000);
 
 tick();
 setInterval(tick, 1000);
