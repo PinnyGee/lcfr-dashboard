@@ -653,7 +653,8 @@ html[data-theme="light"] .sp-game.up .sp-tm,html[data-theme="light"] .sp-game.li
 .sp-track{display:flex;align-items:center;height:100%;width:max-content;animation:spmarquee 60s linear infinite;will-change:transform}
 .sp-set{display:flex;align-items:center;height:100%;flex:none}
 @keyframes spmarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.sp-game{flex:0 0 auto;width:22.6vw;min-width:22.6vw;margin-right:.9vw;height:10vh}
+/* Cards size to their content (never narrower than 22.6vw) so 3-digit scores + logos are never clipped */
+.sp-game{flex:0 0 auto;width:max-content;min-width:22.6vw;margin-right:.9vw;height:10vh}
 .sp-tm b{overflow:visible;text-overflow:clip;flex:none}
 @media (max-height: 800px) and (min-width: 981px) and (min-aspect-ratio: 1/1) {
   .sports{padding:.6vh .5vw}
@@ -662,7 +663,7 @@ html[data-theme="light"] .sp-game.up .sp-tm,html[data-theme="light"] .sp-game.li
 @media (max-width: 980px), (max-aspect-ratio: 1/1) {
   .sports{height:auto;padding:10px}
   .sp-view{height:80px}
-  .sp-game{width:300px;min-width:300px;height:76px}
+  .sp-game{width:max-content;min-width:300px;height:76px}
 }
 /* Forecast: 5 identical day cards, 100% never wraps, 0% shown faintly */
 .fc{grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch}
@@ -673,6 +674,12 @@ html[data-theme="light"] .sp-game.up .sp-tm,html[data-theme="light"] .sp-game.li
 .sp-match{grid-template-columns:minmax(min-content,1fr) auto minmax(min-content,1fr);gap:.6vw}
 .sp-mid{padding:0 .25vw;font-weight:700}
 .sp-tm .sc{flex:none}
+/* Sports ticker: keep both team logos and scores fully visible with 3-digit scores */
+.sp-game .sp-logo{flex:none;flex-shrink:0}
+.sp-game .sp-tm{flex-shrink:0;white-space:nowrap}
+.sp-game .sp-tm b,.sp-game .sp-tm .sc{flex-shrink:0;white-space:nowrap}
+.sp-game .sp-tm .sc{font-variant-numeric:tabular-nums;min-width:2ch;text-align:center}
+.sp-game .sp-match{min-width:max-content}
 </style>
 </head>
 <body>
