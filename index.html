@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b1219">
 <meta name="robots" content="noindex">
+<meta name="lcfr-build" content="2026-12-23-v3">
 <title>Lexington Center for Recovery · Daily Dashboard</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -653,8 +654,8 @@ html[data-theme="light"] .sp-game.up .sp-tm,html[data-theme="light"] .sp-game.li
 .sp-track{display:flex;align-items:center;height:100%;width:max-content;animation:spmarquee 60s linear infinite;will-change:transform}
 .sp-set{display:flex;align-items:center;height:100%;flex:none}
 @keyframes spmarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-/* Cards size to their content (never narrower than 22.6vw) so 3-digit scores + logos are never clipped */
-.sp-game{flex:0 0 auto;width:max-content;min-width:22.6vw;margin-right:.9vw;height:10vh}
+/* Uniform game boxes: every card is exactly the same width */
+.sp-game{flex:0 0 auto;width:22.6vw;min-width:22.6vw;margin-right:.9vw;height:10vh}
 .sp-tm b{overflow:visible;text-overflow:clip;flex:none}
 @media (max-height: 800px) and (min-width: 981px) and (min-aspect-ratio: 1/1) {
   .sports{padding:.6vh .5vw}
@@ -663,7 +664,7 @@ html[data-theme="light"] .sp-game.up .sp-tm,html[data-theme="light"] .sp-game.li
 @media (max-width: 980px), (max-aspect-ratio: 1/1) {
   .sports{height:auto;padding:10px}
   .sp-view{height:80px}
-  .sp-game{width:max-content;min-width:300px;height:76px}
+  .sp-game{width:300px;min-width:300px;height:76px}
 }
 /* Forecast: 5 identical day cards, 100% never wraps, 0% shown faintly */
 .fc{grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch}
@@ -674,12 +675,24 @@ html[data-theme="light"] .sp-game.up .sp-tm,html[data-theme="light"] .sp-game.li
 .sp-match{grid-template-columns:minmax(min-content,1fr) auto minmax(min-content,1fr);gap:.6vw}
 .sp-mid{padding:0 .25vw;font-weight:700}
 .sp-tm .sc{flex:none}
-/* Sports ticker: keep both team logos and scores fully visible with 3-digit scores */
+/* Sports ticker: uniform boxes; logos + team names always the same size and never shrink.
+   When a game has a 3-digit score (.score-3), only the score gets a bit smaller (and gaps tighten slightly) so it fits. */
 .sp-game .sp-logo{flex:none;flex-shrink:0}
-.sp-game .sp-tm{flex-shrink:0;white-space:nowrap}
-.sp-game .sp-tm b,.sp-game .sp-tm .sc{flex-shrink:0;white-space:nowrap}
-.sp-game .sp-tm .sc{font-variant-numeric:tabular-nums;min-width:2ch;text-align:center}
-.sp-game .sp-match{min-width:max-content}
+.sp-game .sp-tm b{flex:none;flex-shrink:0;white-space:nowrap}
+.sp-game .sp-tm .sc{flex:none;flex-shrink:0;white-space:nowrap;font-variant-numeric:tabular-nums}
+.sp-game.score-3 .sp-tm .sc{font-size:2.975vh}
+.sp-game.score-3 .sp-tm{gap:.25vw}
+.sp-game.score-3 .sp-match{gap:.3vw}
+.sp-game.score-3 .sp-tm.a .sc{padding-left:.1vw}
+.sp-game.score-3 .sp-tm.h .sc{padding-right:.1vw}
+@media (max-width: 980px), (max-aspect-ratio: 1/1) {
+  .sp-game.score-3 .sp-tm .sc{font-size:17px}
+  .sp-game.score-3 .sp-tm{gap:3px}
+  .sp-game.score-3 .sp-match{gap:4px}
+}
+@media (max-height: 800px) and (min-width: 981px) and (min-aspect-ratio: 1/1) {
+  .sp-game.score-3 .sp-tm .sc{font-size:3.06vh}
+}
 </style>
 </head>
 <body>
@@ -1596,7 +1609,7 @@ setInterval(tick, 1000);
     return '<div class="sp-tm ' + side + (cls ? " " + cls : "") + '">' + (side === "a" ? lg + nm + sc : sc + nm + lg) + '</div>';
   }
   function gameHtml(g){
-    var cls = "sp-game " + g.state, h = '<div class="' + cls + '">';
+    var cls = "sp-game " + g.state + (g.state !== "up" && (String(g.as).trim().length >= 3 || String(g.hs).trim().length >= 3) ? " score-3" : ""), h = '<div class="' + cls + '">';
     var st = g.state === "live" ? '<span class="sp-st lv"><i></i>' + esc(g.label) + '</span>'
            : g.state === "final" ? '<span class="sp-st fn">' + esc(g.label) + '</span>'
            : '<span class="sp-st up">' + esc(g.label) + (g.sep === "vs" && !g.tbd ? " &middot; vs" : "") + '</span>';
@@ -1772,6 +1785,24 @@ setInterval(tick, 1000);
   window.__lcfrWotd = { reload: function(){ retryAt = 0; loadLib(); show(); }, state: function(){ return { shownDate: shownDate, loaded: !!lib, count: lib ? Object.keys(lib).length : 0 }; } };
 })();
 
+})();
+</script>
+<script>
+/* Silent build check: reload the wallboard when a newer index.html is published (every 5 min) */
+(function(){
+  var meta = document.querySelector('meta[name="lcfr-build"]');
+  var current = meta ? meta.getAttribute("content") : "";
+  function checkBuild(){
+    try {
+      fetch("index.html?v=" + Date.now(), {cache: "no-store"}).then(function(r){ return r.ok ? r.text() : ""; }).then(function(t){
+        try {
+          var m = /<meta\s+name=["']lcfr-build["']\s+content=["']([^"']+)["']/i.exec(t || "");
+          if (m && m[1] && current && m[1] !== current) window.location.reload();
+        } catch (e) {}
+      }).catch(function(){});
+    } catch (e) {}
+  }
+  setInterval(checkBuild, 5*60*1000);
 })();
 </script>
 </body>
