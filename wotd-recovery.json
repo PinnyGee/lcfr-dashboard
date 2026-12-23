@@ -1,0 +1,1832 @@
+{
+ "1": {
+  "word": "Resilience",
+  "pos": "noun",
+  "def": "The strength to bounce back after hard times and keep moving forward."
+ },
+ "2": {
+  "word": "Serenity",
+  "pos": "noun",
+  "def": "A deep, steady calm that stays with you even when life gets difficult."
+ },
+ "3": {
+  "word": "Accountability",
+  "pos": "noun",
+  "def": "Owning your choices and actions, and being honest about their results."
+ },
+ "4": {
+  "word": "Boundaries",
+  "pos": "noun",
+  "def": "Healthy limits that protect your well-being and your relationships."
+ },
+ "5": {
+  "word": "Gratitude",
+  "pos": "noun",
+  "def": "Noticing and appreciating the good things, big and small, in your life."
+ },
+ "6": {
+  "word": "Acceptance",
+  "pos": "noun",
+  "def": "Making peace with what you cannot change so you can focus on what you can."
+ },
+ "7": {
+  "word": "Patience",
+  "pos": "noun",
+  "def": "Staying calm and steady while you wait for things to get better."
+ },
+ "8": {
+  "word": "Honesty",
+  "pos": "noun",
+  "def": "Being truthful with yourself and with the people who care about you."
+ },
+ "9": {
+  "word": "Courage",
+  "pos": "noun",
+  "def": "Doing what is right even when it feels scary or uncomfortable."
+ },
+ "10": {
+  "word": "Humility",
+  "pos": "noun",
+  "def": "Being open to learning, asking for help, and admitting mistakes."
+ },
+ "11": {
+  "word": "Willingness",
+  "pos": "noun",
+  "def": "Being ready to try something new, even before you feel fully ready."
+ },
+ "12": {
+  "word": "Forgiveness",
+  "pos": "noun",
+  "def": "Letting go of anger and hurt so you can move forward with peace."
+ },
+ "13": {
+  "word": "Balance",
+  "pos": "noun",
+  "def": "Giving healthy attention to your body, mind, relationships, and rest."
+ },
+ "14": {
+  "word": "Hope",
+  "pos": "noun",
+  "def": "Believing that better days are possible and worth working toward."
+ },
+ "15": {
+  "word": "Perseverance",
+  "pos": "noun",
+  "def": "Continuing to try, even when the road is long or difficult."
+ },
+ "16": {
+  "word": "Mindfulness",
+  "pos": "noun",
+  "def": "Paying gentle attention to the present moment without judging it."
+ },
+ "17": {
+  "word": "Trust",
+  "pos": "noun",
+  "def": "Believing in yourself and in the people who support your growth."
+ },
+ "18": {
+  "word": "Integrity",
+  "pos": "noun",
+  "def": "Doing the right thing and keeping your word, even when nobody is watching."
+ },
+ "19": {
+  "word": "Empathy",
+  "pos": "noun",
+  "def": "Understanding and caring about what another person is feeling."
+ },
+ "20": {
+  "word": "Clarity",
+  "pos": "noun",
+  "def": "Seeing things as they really are, with a clear and steady mind."
+ },
+ "21": {
+  "word": "Grounded",
+  "pos": "adjective",
+  "def": "Feeling calm, steady, and connected to the present moment."
+ },
+ "22": {
+  "word": "Renewal",
+  "pos": "noun",
+  "def": "A fresh start that brings new energy, hope, and direction."
+ },
+ "23": {
+  "word": "Progress",
+  "pos": "noun",
+  "def": "Moving forward step by step, even when the steps are small."
+ },
+ "24": {
+  "word": "Discipline",
+  "pos": "noun",
+  "def": "Doing what needs to be done, even when you do not feel like it."
+ },
+ "25": {
+  "word": "Self-Respect",
+  "pos": "noun",
+  "def": "Valuing yourself enough to make choices that are good for you."
+ },
+ "26": {
+  "word": "Connection",
+  "pos": "noun",
+  "def": "The bond you feel with people who understand and support you."
+ },
+ "27": {
+  "word": "Steadiness",
+  "pos": "noun",
+  "def": "Staying calm, balanced, and consistent through each day, one day at a time."
+ },
+ "28": {
+  "word": "Surrender",
+  "pos": "noun",
+  "def": "Letting go of the struggle to control everything and accepting help."
+ },
+ "29": {
+  "word": "Grace",
+  "pos": "noun",
+  "def": "Kindness and gentleness, especially toward yourself and others."
+ },
+ "30": {
+  "word": "Kindness",
+  "pos": "noun",
+  "def": "Treating yourself and others with warmth, care, and respect."
+ },
+ "31": {
+  "word": "Momentum",
+  "pos": "noun",
+  "def": "The growing energy that builds when you keep taking positive steps."
+ },
+ "32": {
+  "word": "Ownership",
+  "pos": "noun",
+  "def": "Taking responsibility for your life and the choices that shape it."
+ },
+ "33": {
+  "word": "Presence",
+  "pos": "noun",
+  "def": "Being fully here, paying attention to now instead of the past or future."
+ },
+ "34": {
+  "word": "Perspective",
+  "pos": "noun",
+  "def": "Looking at a situation from a wider, calmer point of view."
+ },
+ "35": {
+  "word": "Purpose",
+  "pos": "noun",
+  "def": "A reason that gives your days meaning and keeps you moving forward."
+ },
+ "36": {
+  "word": "Restraint",
+  "pos": "noun",
+  "def": "Pausing before you act or react, so you can choose wisely and calmly."
+ },
+ "37": {
+  "word": "Strength",
+  "pos": "noun",
+  "def": "The inner power to face challenges, ask for help, and keep going."
+ },
+ "38": {
+  "word": "Support",
+  "pos": "noun",
+  "def": "The help and encouragement that others give when you need it."
+ },
+ "39": {
+  "word": "Transparency",
+  "pos": "noun",
+  "def": "Being open and honest with others, with nothing hidden and nothing to hide."
+ },
+ "40": {
+  "word": "Consistency",
+  "pos": "noun",
+  "def": "Showing up and doing the right things again and again, even on ordinary days."
+ },
+ "41": {
+  "word": "Belonging",
+  "pos": "noun",
+  "def": "Feeling accepted, valued, and part of something bigger than yourself."
+ },
+ "42": {
+  "word": "Calm",
+  "pos": "noun",
+  "def": "A peaceful, settled feeling that helps you think clearly."
+ },
+ "43": {
+  "word": "Choice",
+  "pos": "noun",
+  "def": "The power to decide what you do next, one moment at a time."
+ },
+ "44": {
+  "word": "Commitment",
+  "pos": "noun",
+  "def": "A promise to yourself to keep going, even on hard days."
+ },
+ "45": {
+  "word": "Compassion",
+  "pos": "noun",
+  "def": "Caring deeply about suffering and wanting to help ease it."
+ },
+ "46": {
+  "word": "Confidence",
+  "pos": "noun",
+  "def": "Believing in your ability to handle what comes your way."
+ },
+ "47": {
+  "word": "Effort",
+  "pos": "noun",
+  "def": "The energy you put into trying, which matters more than being perfect."
+ },
+ "48": {
+  "word": "Endurance",
+  "pos": "noun",
+  "def": "The ability to keep going through long or difficult stretches."
+ },
+ "49": {
+  "word": "Faith",
+  "pos": "noun",
+  "def": "Trusting that things can work out, even when you cannot see how yet."
+ },
+ "50": {
+  "word": "Focus",
+  "pos": "noun",
+  "def": "Keeping your attention on what matters most right now and letting go of distractions."
+ },
+ "51": {
+  "word": "Freedom",
+  "pos": "noun",
+  "def": "Living without being controlled by old habits or fears."
+ },
+ "52": {
+  "word": "Growth",
+  "pos": "noun",
+  "def": "Becoming stronger, wiser, and healthier over time through steady effort."
+ },
+ "53": {
+  "word": "Healing",
+  "pos": "noun",
+  "def": "The gradual process of getting better in body, mind, and spirit."
+ },
+ "54": {
+  "word": "Listening",
+  "pos": "noun",
+  "def": "Giving someone your full attention so they feel heard, understood, and valued."
+ },
+ "55": {
+  "word": "Meaning",
+  "pos": "noun",
+  "def": "The sense that your life, your choices, and your actions truly matter."
+ },
+ "56": {
+  "word": "Peace",
+  "pos": "noun",
+  "def": "A quiet, settled feeling inside, free from worry and conflict."
+ },
+ "57": {
+  "word": "Pride",
+  "pos": "noun",
+  "def": "A healthy good feeling about the progress you have worked hard for."
+ },
+ "58": {
+  "word": "Recovery",
+  "pos": "noun",
+  "def": "The journey of healing and building a healthier, happier life."
+ },
+ "59": {
+  "word": "Relief",
+  "pos": "noun",
+  "def": "The easing of stress or worry when a burden is finally lifted from your shoulders."
+ },
+ "60": {
+  "word": "Respect",
+  "pos": "noun",
+  "def": "Treating yourself and others with dignity, patience, and care."
+ },
+ "61": {
+  "word": "Responsibility",
+  "pos": "noun",
+  "def": "Doing what you are trusted to do and owning the outcome."
+ },
+ "62": {
+  "word": "Routine",
+  "pos": "noun",
+  "def": "A regular pattern of healthy habits that keeps your days steady."
+ },
+ "63": {
+  "word": "Safety",
+  "pos": "noun",
+  "def": "Feeling secure, protected, and free from harm, both inside and around you."
+ },
+ "64": {
+  "word": "Simplicity",
+  "pos": "noun",
+  "def": "Keeping life easy, clear, and manageable instead of complicated and rushed."
+ },
+ "65": {
+  "word": "Sincerity",
+  "pos": "noun",
+  "def": "Being genuine and honest in what you say, what you do, and how you treat people."
+ },
+ "66": {
+  "word": "Stability",
+  "pos": "noun",
+  "def": "Feeling steady and secure, with a solid foundation under you."
+ },
+ "67": {
+  "word": "Tolerance",
+  "pos": "noun",
+  "def": "Accepting differences in others with patience and understanding."
+ },
+ "68": {
+  "word": "Understanding",
+  "pos": "noun",
+  "def": "Seeing why people feel or act the way they do, and responding with patience."
+ },
+ "69": {
+  "word": "Value",
+  "pos": "noun",
+  "def": "Knowing that you and your life are worth caring for and protecting."
+ },
+ "70": {
+  "word": "Wisdom",
+  "pos": "noun",
+  "def": "Good judgment that comes from experience and reflection."
+ },
+ "71": {
+  "word": "Awareness",
+  "pos": "noun",
+  "def": "Noticing your thoughts, feelings, and surroundings clearly and without judgment."
+ },
+ "72": {
+  "word": "Bravery",
+  "pos": "noun",
+  "def": "Facing your fears and doing the hard, healthy thing anyway, even when it is scary."
+ },
+ "73": {
+  "word": "Care",
+  "pos": "noun",
+  "def": "Giving kind attention to yourself and the people around you."
+ },
+ "74": {
+  "word": "Community",
+  "pos": "noun",
+  "def": "A group of people who support and encourage each other."
+ },
+ "75": {
+  "word": "Determination",
+  "pos": "noun",
+  "def": "A firm decision to keep going toward your goals, no matter how long it takes."
+ },
+ "76": {
+  "word": "Encouragement",
+  "pos": "noun",
+  "def": "Words or actions that give someone hope and confidence."
+ },
+ "77": {
+  "word": "Generosity",
+  "pos": "noun",
+  "def": "Giving your time, help, or kindness freely to others without expecting anything back."
+ },
+ "78": {
+  "word": "Gentleness",
+  "pos": "noun",
+  "def": "Being soft and kind, especially with yourself on hard days."
+ },
+ "79": {
+  "word": "Harmony",
+  "pos": "noun",
+  "def": "A sense of balance and peace between different parts of life."
+ },
+ "80": {
+  "word": "Joy",
+  "pos": "noun",
+  "def": "A warm feeling of happiness that comes from good moments."
+ },
+ "81": {
+  "word": "Love",
+  "pos": "noun",
+  "def": "Deep care and affection for yourself and others, shown through patient kindness."
+ },
+ "82": {
+  "word": "Loyalty",
+  "pos": "noun",
+  "def": "Standing by the people and values that matter to you, through good days and hard ones."
+ },
+ "83": {
+  "word": "Optimism",
+  "pos": "noun",
+  "def": "Expecting good things ahead and looking for the bright side of each day."
+ },
+ "84": {
+  "word": "Openness",
+  "pos": "noun",
+  "def": "Being willing to share honestly, hear new ideas, and accept support."
+ },
+ "85": {
+  "word": "Positivity",
+  "pos": "noun",
+  "def": "Choosing hopeful thoughts and a can-do attitude, even when things feel hard."
+ },
+ "86": {
+  "word": "Reliability",
+  "pos": "noun",
+  "def": "Being someone others can count on, day after day, because you follow through."
+ },
+ "87": {
+  "word": "Rest",
+  "pos": "noun",
+  "def": "Giving your body and mind time to recharge and recover."
+ },
+ "88": {
+  "word": "Self-Care",
+  "pos": "noun",
+  "def": "Doing things that keep your body, mind, and spirit healthy."
+ },
+ "89": {
+  "word": "Self-Control",
+  "pos": "noun",
+  "def": "Managing your impulses so you can act in line with your goals."
+ },
+ "90": {
+  "word": "Spirit",
+  "pos": "noun",
+  "def": "The inner energy, courage, and heart that keeps you going through hard times."
+ },
+ "91": {
+  "word": "Teamwork",
+  "pos": "noun",
+  "def": "Working together with others toward a shared goal and supporting one another."
+ },
+ "92": {
+  "word": "Thankfulness",
+  "pos": "noun",
+  "def": "Feeling and showing appreciation for the people and good things in your life."
+ },
+ "93": {
+  "word": "Truth",
+  "pos": "noun",
+  "def": "What is real and honest, even when it is hard to face or say out loud."
+ },
+ "94": {
+  "word": "Unity",
+  "pos": "noun",
+  "def": "Coming together and supporting one another as a team with a shared purpose."
+ },
+ "95": {
+  "word": "Wellness",
+  "pos": "noun",
+  "def": "Being healthy in body, mind, and spirit, and caring for all three every day."
+ },
+ "96": {
+  "word": "Willpower",
+  "pos": "noun",
+  "def": "The inner strength to resist temptation and stick to your goals."
+ },
+ "97": {
+  "word": "Affection",
+  "pos": "noun",
+  "def": "Warm, caring feelings shown toward the people you love and trust."
+ },
+ "98": {
+  "word": "Awakening",
+  "pos": "noun",
+  "def": "Seeing your life more clearly and choosing a new direction."
+ },
+ "99": {
+  "word": "Breakthrough",
+  "pos": "noun",
+  "def": "A sudden step forward or moment of clarity after a period of struggle."
+ },
+ "100": {
+  "word": "Calmness",
+  "pos": "noun",
+  "def": "A quiet, relaxed state of mind that helps you handle stress with patience."
+ },
+ "101": {
+  "word": "Caring",
+  "pos": "adjective",
+  "def": "Showing kindness, patience, and concern for others and for yourself."
+ },
+ "102": {
+  "word": "Cheerfulness",
+  "pos": "noun",
+  "def": "A bright, pleasant attitude that lifts the mood around you."
+ },
+ "103": {
+  "word": "Comfort",
+  "pos": "noun",
+  "def": "A feeling of ease, warmth, and safety that soothes worry and brings peace."
+ },
+ "104": {
+  "word": "Dedication",
+  "pos": "noun",
+  "def": "Putting steady effort into something you believe in, day after day."
+ },
+ "105": {
+  "word": "Devotion",
+  "pos": "noun",
+  "def": "Strong, loyal commitment to the people and goals you care about."
+ },
+ "106": {
+  "word": "Dignity",
+  "pos": "noun",
+  "def": "The respect and worth every person deserves, including yourself."
+ },
+ "107": {
+  "word": "Drive",
+  "pos": "noun",
+  "def": "The inner push that keeps you working toward your goals."
+ },
+ "108": {
+  "word": "Ease",
+  "pos": "noun",
+  "def": "A relaxed, comfortable feeling, free from strain, worry, or pressure."
+ },
+ "109": {
+  "word": "Energy",
+  "pos": "noun",
+  "def": "The strength and vitality you have to live, grow, and take positive action."
+ },
+ "110": {
+  "word": "Enthusiasm",
+  "pos": "noun",
+  "def": "Excited interest and eagerness to take part in life and try new things."
+ },
+ "111": {
+  "word": "Equality",
+  "pos": "noun",
+  "def": "Treating every person as equally important, worthy, and deserving of respect."
+ },
+ "112": {
+  "word": "Excellence",
+  "pos": "noun",
+  "def": "Doing your best and taking healthy pride in the effort you put in."
+ },
+ "113": {
+  "word": "Fairness",
+  "pos": "noun",
+  "def": "Treating people justly, kindly, and without favoritism or judgment."
+ },
+ "114": {
+  "word": "Flexibility",
+  "pos": "noun",
+  "def": "Being able to adjust when plans or circumstances change."
+ },
+ "115": {
+  "word": "Friendship",
+  "pos": "noun",
+  "def": "A caring bond between people who trust and support each other."
+ },
+ "116": {
+  "word": "Fulfillment",
+  "pos": "noun",
+  "def": "The deep satisfaction of living in a way that matters to you."
+ },
+ "117": {
+  "word": "Goodness",
+  "pos": "noun",
+  "def": "The quality of being kind, honest, and caring toward yourself and others."
+ },
+ "118": {
+  "word": "Guidance",
+  "pos": "noun",
+  "def": "Helpful advice or direction from someone you trust who wants the best for you."
+ },
+ "119": {
+  "word": "Happiness",
+  "pos": "noun",
+  "def": "A feeling of joy, contentment, and well-being that grows from healthy living."
+ },
+ "120": {
+  "word": "Health",
+  "pos": "noun",
+  "def": "The well-being of your body and mind, built through good habits and care."
+ },
+ "121": {
+  "word": "Helpfulness",
+  "pos": "noun",
+  "def": "Being ready and willing to lend a hand to others when they need it."
+ },
+ "122": {
+  "word": "Honor",
+  "pos": "noun",
+  "def": "Living by strong values and earning respect through your actions."
+ },
+ "123": {
+  "word": "Inspiration",
+  "pos": "noun",
+  "def": "Something that fills you with the desire to do or become better."
+ },
+ "124": {
+  "word": "Intention",
+  "pos": "noun",
+  "def": "A clear plan or purpose behind what you choose to do each day."
+ },
+ "125": {
+  "word": "Justice",
+  "pos": "noun",
+  "def": "Fair treatment and doing what is right for everyone, including yourself."
+ },
+ "126": {
+  "word": "Laughter",
+  "pos": "noun",
+  "def": "The joyful sound of amusement that lightens the heart and brings people together."
+ },
+ "127": {
+  "word": "Leadership",
+  "pos": "noun",
+  "def": "Guiding others by example, with courage, honesty, and care."
+ },
+ "128": {
+  "word": "Learning",
+  "pos": "noun",
+  "def": "Gaining new knowledge, skills, and understanding from experience."
+ },
+ "129": {
+  "word": "Light",
+  "pos": "noun",
+  "def": "Hope and clarity that help you see the way forward, even on dark days."
+ },
+ "130": {
+  "word": "Mercy",
+  "pos": "noun",
+  "def": "Showing kindness and compassion instead of harsh judgment."
+ },
+ "131": {
+  "word": "Motivation",
+  "pos": "noun",
+  "def": "The reason or drive that gets you moving toward a goal."
+ },
+ "132": {
+  "word": "Nurturing",
+  "pos": "adjective",
+  "def": "Giving gentle care and encouragement that helps someone grow and heal."
+ },
+ "133": {
+  "word": "Open-Mindedness",
+  "pos": "noun",
+  "def": "Being willing to consider new ideas, viewpoints, and healthier ways of living."
+ },
+ "134": {
+  "word": "Opportunity",
+  "pos": "noun",
+  "def": "A chance to do something good or make a positive change."
+ },
+ "135": {
+  "word": "Passion",
+  "pos": "noun",
+  "def": "Strong enthusiasm and energy for something that matters deeply to you."
+ },
+ "136": {
+  "word": "Peacefulness",
+  "pos": "noun",
+  "def": "A calm, quiet state of mind and heart, free from conflict and worry."
+ },
+ "137": {
+  "word": "Persistence",
+  "pos": "noun",
+  "def": "Continuing firmly toward your goals, despite difficulty, delay, or setbacks."
+ },
+ "138": {
+  "word": "Playfulness",
+  "pos": "noun",
+  "def": "A light, fun spirit that brings joy and laughter to everyday life."
+ },
+ "139": {
+  "word": "Potential",
+  "pos": "noun",
+  "def": "The ability to grow and become more than you are today."
+ },
+ "140": {
+  "word": "Power",
+  "pos": "noun",
+  "def": "The ability to make healthy choices and take positive action in your own life."
+ },
+ "141": {
+  "word": "Promise",
+  "pos": "noun",
+  "def": "A commitment to do something, including promises to yourself."
+ },
+ "142": {
+  "word": "Protection",
+  "pos": "noun",
+  "def": "Keeping yourself and others safe from harm by making healthy choices."
+ },
+ "143": {
+  "word": "Reflection",
+  "pos": "noun",
+  "def": "Thinking carefully about your experiences and what they teach you."
+ },
+ "144": {
+  "word": "Refresh",
+  "pos": "verb",
+  "def": "To restore energy and a fresh outlook after rest or a break."
+ },
+ "145": {
+  "word": "Rejoice",
+  "pos": "verb",
+  "def": "To feel or show great joy and happiness about the good things in life."
+ },
+ "146": {
+  "word": "Relaxation",
+  "pos": "noun",
+  "def": "Resting the body and mind so tension can melt away and calm can return."
+ },
+ "147": {
+  "word": "Release",
+  "pos": "noun",
+  "def": "Letting go of stress, worry, resentment, or old burdens that weigh you down."
+ },
+ "148": {
+  "word": "Repair",
+  "pos": "noun",
+  "def": "Fixing what was damaged so it can become strong and whole again."
+ },
+ "149": {
+  "word": "Resolve",
+  "pos": "noun",
+  "def": "Firm determination to follow through on what you have decided to do."
+ },
+ "150": {
+  "word": "Resourcefulness",
+  "pos": "noun",
+  "def": "Finding creative ways to solve problems and meet challenges."
+ },
+ "151": {
+  "word": "Restoration",
+  "pos": "noun",
+  "def": "Bringing back health, strength, hope, and well-being after a hard time."
+ },
+ "152": {
+  "word": "Revival",
+  "pos": "noun",
+  "def": "Coming back to life, energy, and hope after feeling worn down."
+ },
+ "153": {
+  "word": "Reward",
+  "pos": "noun",
+  "def": "Something good that comes from effort and healthy choices."
+ },
+ "154": {
+  "word": "Sacrifice",
+  "pos": "noun",
+  "def": "Giving up something now for a greater good and a healthier future later."
+ },
+ "155": {
+  "word": "Satisfaction",
+  "pos": "noun",
+  "def": "The content, proud feeling of having done something well or made progress."
+ },
+ "156": {
+  "word": "Security",
+  "pos": "noun",
+  "def": "Feeling safe, stable, and free from fear, in yourself and your surroundings."
+ },
+ "157": {
+  "word": "Self-Acceptance",
+  "pos": "noun",
+  "def": "Embracing who you are, including your imperfections, with kindness."
+ },
+ "158": {
+  "word": "Self-Awareness",
+  "pos": "noun",
+  "def": "Understanding your own thoughts, feelings, habits, and patterns honestly."
+ },
+ "159": {
+  "word": "Self-Compassion",
+  "pos": "noun",
+  "def": "Treating yourself with the same kindness you would offer a friend."
+ },
+ "160": {
+  "word": "Self-Discipline",
+  "pos": "noun",
+  "def": "Guiding yourself to follow through on healthy choices, even when it is hard."
+ },
+ "161": {
+  "word": "Self-Esteem",
+  "pos": "noun",
+  "def": "A healthy sense of your own worth, value, and ability to grow."
+ },
+ "162": {
+  "word": "Selflessness",
+  "pos": "noun",
+  "def": "Caring about others' needs as well as your own, and helping without expecting reward."
+ },
+ "163": {
+  "word": "Service",
+  "pos": "noun",
+  "def": "Helping others through kind, useful actions and giving back to your community."
+ },
+ "164": {
+  "word": "Sharing",
+  "pos": "noun",
+  "def": "Giving part of what you have, including your story, with others."
+ },
+ "165": {
+  "word": "Sobriety",
+  "pos": "noun",
+  "def": "Living free from substances and building a clear, healthy life."
+ },
+ "166": {
+  "word": "Solidarity",
+  "pos": "noun",
+  "def": "Standing together with others who share your goals and supporting each other."
+ },
+ "167": {
+  "word": "Stillness",
+  "pos": "noun",
+  "def": "A quiet calm that lets you slow down and hear your own thoughts clearly."
+ },
+ "168": {
+  "word": "Strengthening",
+  "pos": "noun",
+  "def": "Becoming stronger through practice, support, patience, and time."
+ },
+ "169": {
+  "word": "Success",
+  "pos": "noun",
+  "def": "Reaching goals through steady effort and healthy choices."
+ },
+ "170": {
+  "word": "Supportiveness",
+  "pos": "noun",
+  "def": "Being there for others with encouragement, patience, and care."
+ },
+ "171": {
+  "word": "Tenderness",
+  "pos": "noun",
+  "def": "Gentle kindness, softness, and warmth shown toward others."
+ },
+ "172": {
+  "word": "Thoughtfulness",
+  "pos": "noun",
+  "def": "Considering other people's feelings and needs with care before you act."
+ },
+ "173": {
+  "word": "Thriving",
+  "pos": "adjective",
+  "def": "Growing well, feeling healthy, and doing better than just getting by."
+ },
+ "174": {
+  "word": "Togetherness",
+  "pos": "noun",
+  "def": "The warm feeling of being united, connected, and supported by others."
+ },
+ "175": {
+  "word": "Transformation",
+  "pos": "noun",
+  "def": "A deep, positive change in how you live and see yourself."
+ },
+ "176": {
+  "word": "Triumph",
+  "pos": "noun",
+  "def": "A victory won through courage, patience, and persistence."
+ },
+ "177": {
+  "word": "Trustworthiness",
+  "pos": "noun",
+  "def": "Being honest and reliable so that others can depend on you."
+ },
+ "178": {
+  "word": "Uplift",
+  "pos": "verb",
+  "def": "To raise someone's spirits, encourage them, and give them hope."
+ },
+ "179": {
+  "word": "Virtue",
+  "pos": "noun",
+  "def": "A good quality of character, such as honesty, kindness, or courage."
+ },
+ "180": {
+  "word": "Vitality",
+  "pos": "noun",
+  "def": "Lively energy, health, and strength for living well each day."
+ },
+ "181": {
+  "word": "Warmth",
+  "pos": "noun",
+  "def": "Friendly kindness and care that makes others feel welcome and safe."
+ },
+ "182": {
+  "word": "Welcoming",
+  "pos": "adjective",
+  "def": "Making others feel accepted, safe, and glad to be there."
+ },
+ "183": {
+  "word": "Wholeness",
+  "pos": "noun",
+  "def": "Feeling complete and at peace with all parts of yourself."
+ },
+ "184": {
+  "word": "Wonder",
+  "pos": "noun",
+  "def": "A feeling of amazement at the good and beautiful in life."
+ },
+ "185": {
+  "word": "Worth",
+  "pos": "noun",
+  "def": "The value and dignity every person has, no matter their past."
+ },
+ "186": {
+  "word": "Abundance",
+  "pos": "noun",
+  "def": "Having more than enough goodness, support, and possibility."
+ },
+ "187": {
+  "word": "Achievement",
+  "pos": "noun",
+  "def": "Something meaningful reached through effort, patience, and persistence."
+ },
+ "188": {
+  "word": "Adaptability",
+  "pos": "noun",
+  "def": "Adjusting well and staying steady when life brings unexpected change."
+ },
+ "189": {
+  "word": "Adventure",
+  "pos": "noun",
+  "def": "Trying new experiences and healthy activities with curiosity and courage."
+ },
+ "190": {
+  "word": "Affirmation",
+  "pos": "noun",
+  "def": "Positive words that remind you of your worth and strength."
+ },
+ "191": {
+  "word": "Alertness",
+  "pos": "noun",
+  "def": "Being attentive and aware of what is happening around you."
+ },
+ "192": {
+  "word": "Ambition",
+  "pos": "noun",
+  "def": "A strong desire to grow, improve, and reach meaningful goals."
+ },
+ "193": {
+  "word": "Appreciation",
+  "pos": "noun",
+  "def": "Recognizing the value of people, moments, and progress."
+ },
+ "194": {
+  "word": "Aspiration",
+  "pos": "noun",
+  "def": "A hopeful goal or dream for the person you want to become."
+ },
+ "195": {
+  "word": "Assurance",
+  "pos": "noun",
+  "def": "A confident, settled feeling that you are supported, safe, and on the right path."
+ },
+ "196": {
+  "word": "Attentiveness",
+  "pos": "noun",
+  "def": "Paying close, caring attention to the people and moments around you."
+ },
+ "197": {
+  "word": "Authenticity",
+  "pos": "noun",
+  "def": "Being true to yourself and honest about who you are with others."
+ },
+ "198": {
+  "word": "Benevolence",
+  "pos": "noun",
+  "def": "A genuine, caring wish to do good and be kind to other people."
+ },
+ "199": {
+  "word": "Blessing",
+  "pos": "noun",
+  "def": "Something good in your life that brings gratitude, joy, and hope."
+ },
+ "200": {
+  "word": "Boldness",
+  "pos": "noun",
+  "def": "Acting with confidence and courage when facing something new or difficult."
+ },
+ "201": {
+  "word": "Bond",
+  "pos": "noun",
+  "def": "A close connection between people built on trust, honesty, and care."
+ },
+ "202": {
+  "word": "Brightness",
+  "pos": "noun",
+  "def": "A cheerful, hopeful quality that brings light to a day."
+ },
+ "203": {
+  "word": "Brotherhood",
+  "pos": "noun",
+  "def": "A supportive bond among people who look out for each other."
+ },
+ "204": {
+  "word": "Capability",
+  "pos": "noun",
+  "def": "The ability and inner strength to do what is needed and handle life well."
+ },
+ "205": {
+  "word": "Celebration",
+  "pos": "noun",
+  "def": "Honoring progress, milestones, and good moments, no matter how small."
+ },
+ "206": {
+  "word": "Certainty",
+  "pos": "noun",
+  "def": "A steady confidence in what you know, value, and believe."
+ },
+ "207": {
+  "word": "Change",
+  "pos": "noun",
+  "def": "Becoming different over time, often in a healthier, better way."
+ },
+ "208": {
+  "word": "Charity",
+  "pos": "noun",
+  "def": "Kindness, generosity, and compassion toward people in need."
+ },
+ "209": {
+  "word": "Cherish",
+  "pos": "verb",
+  "def": "To hold someone or something dear and treat it with care."
+ },
+ "210": {
+  "word": "Cleanliness",
+  "pos": "noun",
+  "def": "Keeping your space and habits fresh, healthy, and orderly."
+ },
+ "211": {
+  "word": "Clear-Headed",
+  "pos": "adjective",
+  "def": "Thinking clearly, calmly, and wisely, without confusion or fog."
+ },
+ "212": {
+  "word": "Closeness",
+  "pos": "noun",
+  "def": "A feeling of being emotionally near to someone you trust."
+ },
+ "213": {
+  "word": "Comforting",
+  "pos": "adjective",
+  "def": "Bringing ease, warmth, and relief to someone who is struggling."
+ },
+ "214": {
+  "word": "Communication",
+  "pos": "noun",
+  "def": "Sharing thoughts and feelings openly so others can understand you."
+ },
+ "215": {
+  "word": "Companionship",
+  "pos": "noun",
+  "def": "The comfort of spending time with people who care about you."
+ },
+ "216": {
+  "word": "Competence",
+  "pos": "noun",
+  "def": "Having the skill and ability to handle what life asks of you."
+ },
+ "217": {
+  "word": "Composure",
+  "pos": "noun",
+  "def": "Staying calm, steady, and collected, even under pressure."
+ },
+ "218": {
+  "word": "Consideration",
+  "pos": "noun",
+  "def": "Thinking about how your words and actions affect other people."
+ },
+ "219": {
+  "word": "Contentment",
+  "pos": "noun",
+  "def": "Feeling satisfied, grateful, and at peace with what you have."
+ },
+ "220": {
+  "word": "Contribution",
+  "pos": "noun",
+  "def": "The good you add to other people's lives through your actions."
+ },
+ "221": {
+  "word": "Conviction",
+  "pos": "noun",
+  "def": "A firm, sincere belief that guides you to do what is right."
+ },
+ "222": {
+  "word": "Cooperation",
+  "pos": "noun",
+  "def": "Working together willingly and kindly to reach a shared goal."
+ },
+ "223": {
+  "word": "Coping",
+  "pos": "noun",
+  "def": "Using healthy ways to handle stress and difficult feelings."
+ },
+ "224": {
+  "word": "Creativity",
+  "pos": "noun",
+  "def": "Finding new ideas and fresh, healthy ways to express yourself."
+ },
+ "225": {
+  "word": "Credibility",
+  "pos": "noun",
+  "def": "Being believed and trusted by others because of your honesty."
+ },
+ "226": {
+  "word": "Curiosity",
+  "pos": "noun",
+  "def": "A healthy interest in learning, growing, and understanding more."
+ },
+ "227": {
+  "word": "Decency",
+  "pos": "noun",
+  "def": "Behaving in a fair, respectful, and honorable way toward others."
+ },
+ "228": {
+  "word": "Decisiveness",
+  "pos": "noun",
+  "def": "Making clear, healthy choices and following through on them."
+ },
+ "229": {
+  "word": "Delight",
+  "pos": "noun",
+  "def": "A feeling of great pleasure, joy, and happiness in everyday moments."
+ },
+ "230": {
+  "word": "Dependability",
+  "pos": "noun",
+  "def": "Being someone others can always count on to follow through."
+ },
+ "231": {
+  "word": "Diligence",
+  "pos": "noun",
+  "def": "Careful, steady, and dedicated effort in everything you do."
+ },
+ "232": {
+  "word": "Discernment",
+  "pos": "noun",
+  "def": "Good judgment in knowing what is healthy, wise, and right for you."
+ },
+ "233": {
+  "word": "Discovery",
+  "pos": "noun",
+  "def": "Finding something new and meaningful about yourself or the world."
+ },
+ "234": {
+  "word": "Dream",
+  "pos": "noun",
+  "def": "A hopeful picture of the future you want to build for yourself."
+ },
+ "235": {
+  "word": "Eagerness",
+  "pos": "noun",
+  "def": "Keen excitement and readiness to begin something good and new."
+ },
+ "236": {
+  "word": "Effectiveness",
+  "pos": "noun",
+  "def": "Doing things in a way that actually works and brings good results."
+ },
+ "237": {
+  "word": "Efficiency",
+  "pos": "noun",
+  "def": "Getting things done well and calmly, without wasting energy."
+ },
+ "238": {
+  "word": "Embrace",
+  "pos": "verb",
+  "def": "To welcome something openly, with acceptance and warmth."
+ },
+ "239": {
+  "word": "Empowerment",
+  "pos": "noun",
+  "def": "Gaining the confidence and strength to take charge of your life."
+ },
+ "240": {
+  "word": "Endeavor",
+  "pos": "noun",
+  "def": "A sincere, determined effort to achieve something worthwhile."
+ },
+ "241": {
+  "word": "Engagement",
+  "pos": "noun",
+  "def": "Taking part fully and with interest in life and people."
+ },
+ "242": {
+  "word": "Enjoyment",
+  "pos": "noun",
+  "def": "The pleasure and happiness you get from things you like doing."
+ },
+ "243": {
+  "word": "Enrichment",
+  "pos": "noun",
+  "def": "Making life fuller, deeper, and more meaningful through growth."
+ },
+ "244": {
+  "word": "Esteem",
+  "pos": "noun",
+  "def": "Respect, admiration, and regard for yourself or for others."
+ },
+ "245": {
+  "word": "Ethics",
+  "pos": "noun",
+  "def": "The values and principles that guide you to do what is right."
+ },
+ "246": {
+  "word": "Evolution",
+  "pos": "noun",
+  "def": "Gradual change that helps you grow into a better version of yourself."
+ },
+ "247": {
+  "word": "Faithfulness",
+  "pos": "noun",
+  "def": "Staying loyal and true to your promises, values, and loved ones."
+ },
+ "248": {
+  "word": "Fellowship",
+  "pos": "noun",
+  "def": "Friendly companionship among people who share a journey."
+ },
+ "249": {
+  "word": "Flourishing",
+  "pos": "adjective",
+  "def": "Growing strongly, living well, and becoming healthier every day."
+ },
+ "250": {
+  "word": "Fortitude",
+  "pos": "noun",
+  "def": "Courage, patience, and strength that help you endure hardship."
+ },
+ "251": {
+  "word": "Foundation",
+  "pos": "noun",
+  "def": "The solid base of habits and values you build your life on."
+ },
+ "252": {
+  "word": "Freshness",
+  "pos": "noun",
+  "def": "A new, clean, hopeful feeling that comes with a fresh start."
+ },
+ "253": {
+  "word": "Friendliness",
+  "pos": "noun",
+  "def": "Being warm, kind, and welcoming to the people around you."
+ },
+ "254": {
+  "word": "Genuineness",
+  "pos": "noun",
+  "def": "Being real, honest, and sincere with others, without pretending."
+ },
+ "255": {
+  "word": "Gifts",
+  "pos": "noun",
+  "def": "Talents and good things you have to share with the world."
+ },
+ "256": {
+  "word": "Giving",
+  "pos": "noun",
+  "def": "Offering your time, care, support, or help to others with an open heart."
+ },
+ "257": {
+  "word": "Gladness",
+  "pos": "noun",
+  "def": "A happy, pleased feeling that comes from good news or good moments."
+ },
+ "258": {
+  "word": "Glow",
+  "pos": "noun",
+  "def": "A warm, happy feeling that shows on your face and lifts those around you."
+ },
+ "259": {
+  "word": "Goal",
+  "pos": "noun",
+  "def": "Something you aim to achieve through steady effort and patience."
+ },
+ "260": {
+  "word": "Goodwill",
+  "pos": "noun",
+  "def": "Friendly, helpful, and kind feelings toward other people."
+ },
+ "261": {
+  "word": "Graceful",
+  "pos": "adjective",
+  "def": "Moving through life with ease, kindness, patience, and dignity."
+ },
+ "262": {
+  "word": "Grit",
+  "pos": "noun",
+  "def": "Courage and determination to keep going through tough times."
+ },
+ "263": {
+  "word": "Grounding",
+  "pos": "noun",
+  "def": "Simple practices that bring you back to calm and the present moment."
+ },
+ "264": {
+  "word": "Harmonious",
+  "pos": "adjective",
+  "def": "Peaceful and balanced, with parts working well together."
+ },
+ "265": {
+  "word": "Heart",
+  "pos": "noun",
+  "def": "The center of your courage, kindness, love, and feelings."
+ },
+ "266": {
+  "word": "Heartfelt",
+  "pos": "adjective",
+  "def": "Sincere, genuine, and deeply felt, coming straight from the heart."
+ },
+ "267": {
+  "word": "Helpful",
+  "pos": "adjective",
+  "def": "Ready and willing to give support, encouragement, or a hand to others."
+ },
+ "268": {
+  "word": "Heroism",
+  "pos": "noun",
+  "def": "Great bravery shown in helping others or facing something frightening."
+ },
+ "269": {
+  "word": "Home",
+  "pos": "noun",
+  "def": "A place or feeling of safety, comfort, warmth, and belonging."
+ },
+ "270": {
+  "word": "Hopeful",
+  "pos": "adjective",
+  "def": "Feeling that good things are possible and better days are ahead."
+ },
+ "271": {
+  "word": "Hospitality",
+  "pos": "noun",
+  "def": "Welcoming others warmly and making them feel comfortable and at home."
+ },
+ "272": {
+  "word": "Humanity",
+  "pos": "noun",
+  "def": "Kindness, compassion, and care for fellow people, including yourself."
+ },
+ "273": {
+  "word": "Humor",
+  "pos": "noun",
+  "def": "The ability to see the funny side of life, laugh, and lighten the mood."
+ },
+ "274": {
+  "word": "Idealism",
+  "pos": "noun",
+  "def": "Believing in and working toward a better life and a better world."
+ },
+ "275": {
+  "word": "Imagination",
+  "pos": "noun",
+  "def": "The ability to picture new possibilities and a brighter future."
+ },
+ "276": {
+  "word": "Improvement",
+  "pos": "noun",
+  "def": "Becoming better than before, little by little, through steady effort."
+ },
+ "277": {
+  "word": "Inclusion",
+  "pos": "noun",
+  "def": "Making sure everyone feels welcome, accepted, and valued."
+ },
+ "278": {
+  "word": "Independence",
+  "pos": "noun",
+  "def": "Being able to stand on your own and make your own choices."
+ },
+ "279": {
+  "word": "Initiative",
+  "pos": "noun",
+  "def": "Taking the first step toward something good without waiting to be told."
+ },
+ "280": {
+  "word": "Inner-Peace",
+  "pos": "noun",
+  "def": "A calm, settled, content feeling of peace deep inside yourself."
+ },
+ "281": {
+  "word": "Insight",
+  "pos": "noun",
+  "def": "A clear understanding of yourself, your feelings, or a situation."
+ },
+ "282": {
+  "word": "Interest",
+  "pos": "noun",
+  "def": "Curiosity, attention, and care about people, ideas, or healthy activities."
+ },
+ "283": {
+  "word": "Intuition",
+  "pos": "noun",
+  "def": "A gut feeling or inner sense that can guide wise, healthy choices."
+ },
+ "284": {
+  "word": "Inventiveness",
+  "pos": "noun",
+  "def": "The ability to come up with new, creative, and useful ideas."
+ },
+ "285": {
+  "word": "Journaling",
+  "pos": "noun",
+  "def": "Writing down thoughts and feelings to understand them better."
+ },
+ "286": {
+  "word": "Jubilant",
+  "pos": "adjective",
+  "def": "Feeling or showing great joy, excitement, and a sense of triumph."
+ },
+ "287": {
+  "word": "Kindhearted",
+  "pos": "adjective",
+  "def": "Having a kind, gentle, and caring nature toward others."
+ },
+ "288": {
+  "word": "Knowledge",
+  "pos": "noun",
+  "def": "Understanding and wisdom gained through learning and experience."
+ },
+ "289": {
+  "word": "Liveliness",
+  "pos": "noun",
+  "def": "Being full of energy, spirit, cheerfulness, and enthusiasm."
+ },
+ "290": {
+  "word": "Loving",
+  "pos": "adjective",
+  "def": "Showing deep care, patience, and affection toward others."
+ },
+ "291": {
+  "word": "Loyal",
+  "pos": "adjective",
+  "def": "Faithful, dependable, and supportive to people and values."
+ },
+ "292": {
+  "word": "Mastery",
+  "pos": "noun",
+  "def": "Growing skill, confidence, and control through steady practice."
+ },
+ "293": {
+  "word": "Maturity",
+  "pos": "noun",
+  "def": "Handling life with good judgment, patience, and responsibility."
+ },
+ "294": {
+  "word": "Meditation",
+  "pos": "noun",
+  "def": "A quiet practice that calms the mind, eases stress, and builds focus."
+ },
+ "295": {
+  "word": "Mellow",
+  "pos": "adjective",
+  "def": "Calm, relaxed, gentle, and easygoing in mood and manner."
+ },
+ "296": {
+  "word": "Mend",
+  "pos": "verb",
+  "def": "To heal, repair, or make whole something that was hurt or broken."
+ },
+ "297": {
+  "word": "Mentorship",
+  "pos": "noun",
+  "def": "Guidance and support from someone with more experience."
+ },
+ "298": {
+  "word": "Miracle",
+  "pos": "noun",
+  "def": "Something wonderful and unexpected that fills you with hope and awe."
+ },
+ "299": {
+  "word": "Moderation",
+  "pos": "noun",
+  "def": "Keeping balance in life and avoiding unhealthy extremes."
+ },
+ "300": {
+  "word": "Modesty",
+  "pos": "noun",
+  "def": "Being humble, respectful, and not boastful about yourself."
+ },
+ "301": {
+  "word": "Morale",
+  "pos": "noun",
+  "def": "The confidence, hope, and good spirits of a person or group."
+ },
+ "302": {
+  "word": "Neighborhood",
+  "pos": "noun",
+  "def": "The community of people who live, work, and care around you."
+ },
+ "303": {
+  "word": "Newness",
+  "pos": "noun",
+  "def": "The fresh, hopeful feeling that comes with a new beginning."
+ },
+ "304": {
+  "word": "Nourishment",
+  "pos": "noun",
+  "def": "Healthy food, rest, and care that help your body and mind grow strong."
+ },
+ "305": {
+  "word": "Nurture",
+  "pos": "verb",
+  "def": "To care for and encourage growth in yourself or others."
+ },
+ "306": {
+  "word": "Openhearted",
+  "pos": "adjective",
+  "def": "Kind, generous, trusting, and willing to care for others."
+ },
+ "307": {
+  "word": "Order",
+  "pos": "noun",
+  "def": "A calm, organized, and steady way of living that reduces stress."
+ },
+ "308": {
+  "word": "Organization",
+  "pos": "noun",
+  "def": "Planning and arranging things so life runs more smoothly."
+ },
+ "309": {
+  "word": "Outlook",
+  "pos": "noun",
+  "def": "The way you see life and what lies ahead, which you can choose to make hopeful."
+ },
+ "310": {
+  "word": "Outreach",
+  "pos": "noun",
+  "def": "Reaching out to others to offer help, support, friendship, or connection."
+ },
+ "311": {
+  "word": "Overcoming",
+  "pos": "noun",
+  "def": "Getting past obstacles, fears, and difficulties with courage and patience."
+ },
+ "312": {
+  "word": "Partnership",
+  "pos": "noun",
+  "def": "Working closely and supportively with others toward shared goals."
+ },
+ "313": {
+  "word": "Persevering",
+  "pos": "adjective",
+  "def": "Continuing steadily toward your goals despite difficulties or setbacks."
+ },
+ "314": {
+  "word": "Pleasantness",
+  "pos": "noun",
+  "def": "A friendly, agreeable quality that makes others comfortable."
+ },
+ "315": {
+  "word": "Poise",
+  "pos": "noun",
+  "def": "Calm confidence, balance, and grace, even under pressure."
+ },
+ "316": {
+  "word": "Politeness",
+  "pos": "noun",
+  "def": "Showing good manners, kindness, patience, and respect to other people."
+ },
+ "317": {
+  "word": "Practicality",
+  "pos": "noun",
+  "def": "Focusing on what is useful, realistic, and works in everyday life."
+ },
+ "318": {
+  "word": "Praise",
+  "pos": "noun",
+  "def": "Kind, encouraging words that recognize effort and good qualities."
+ },
+ "319": {
+  "word": "Prayer",
+  "pos": "noun",
+  "def": "Quiet reflection or asking for strength, guidance, and peace."
+ },
+ "320": {
+  "word": "Preparedness",
+  "pos": "noun",
+  "def": "Being ready ahead of time for challenges or changes that may come."
+ },
+ "321": {
+  "word": "Principle",
+  "pos": "noun",
+  "def": "A basic belief or value that guides how you live and make choices."
+ },
+ "322": {
+  "word": "Priority",
+  "pos": "noun",
+  "def": "Something you choose to put first because it matters most."
+ },
+ "323": {
+  "word": "Productive",
+  "pos": "adjective",
+  "def": "Using your time and energy well to create good, meaningful results."
+ },
+ "324": {
+  "word": "Punctuality",
+  "pos": "noun",
+  "def": "Being on time, keeping your word, and respecting other people's time."
+ },
+ "325": {
+  "word": "Radiance",
+  "pos": "noun",
+  "def": "A bright, joyful glow that comes from within and shines on others."
+ },
+ "326": {
+  "word": "Readiness",
+  "pos": "noun",
+  "def": "Being prepared, willing, and open to take the next healthy step."
+ },
+ "327": {
+  "word": "Realism",
+  "pos": "noun",
+  "def": "Seeing things as they are while still holding onto hope."
+ },
+ "328": {
+  "word": "Reason",
+  "pos": "noun",
+  "def": "Clear, calm thinking that helps you make wise and healthy choices."
+ },
+ "329": {
+  "word": "Reassurance",
+  "pos": "noun",
+  "def": "Words or actions that ease worry and restore confidence."
+ },
+ "330": {
+  "word": "Rebirth",
+  "pos": "noun",
+  "def": "Starting again with new hope, new habits, and a new way of living."
+ },
+ "331": {
+  "word": "Reconciliation",
+  "pos": "noun",
+  "def": "Making peace and restoring a relationship after conflict."
+ },
+ "332": {
+  "word": "Recreation",
+  "pos": "noun",
+  "def": "Enjoyable, healthy activities that refresh your body and mind."
+ },
+ "333": {
+  "word": "Redemption",
+  "pos": "noun",
+  "def": "Being restored, forgiven, and given a fresh chance to do better."
+ },
+ "334": {
+  "word": "Reflective",
+  "pos": "adjective",
+  "def": "Thoughtful and self-aware, taking time to consider your experiences."
+ },
+ "335": {
+  "word": "Refuge",
+  "pos": "noun",
+  "def": "A safe place or person where you can feel protected, calm, and supported."
+ },
+ "336": {
+  "word": "Rehabilitation",
+  "pos": "noun",
+  "def": "The process of restoring health and rebuilding a good life."
+ },
+ "337": {
+  "word": "Relax",
+  "pos": "verb",
+  "def": "To become calm, breathe slowly, and let go of tension and worry."
+ },
+ "338": {
+  "word": "Renew",
+  "pos": "verb",
+  "def": "To make fresh again and restore your energy, hope, and strength."
+ },
+ "339": {
+  "word": "Resolute",
+  "pos": "adjective",
+  "def": "Firmly determined, steady, and not easily discouraged from your goals."
+ },
+ "340": {
+  "word": "Respectful",
+  "pos": "adjective",
+  "def": "Showing consideration, kindness, and regard for others and yourself."
+ },
+ "341": {
+  "word": "Restful",
+  "pos": "adjective",
+  "def": "Bringing calm, quiet, comfort, and deep relaxation to body and mind."
+ },
+ "342": {
+  "word": "Restore",
+  "pos": "verb",
+  "def": "To bring back health, strength, hope, or peace after a difficult time."
+ },
+ "343": {
+  "word": "Reverence",
+  "pos": "noun",
+  "def": "Deep respect and appreciation for what is good, meaningful, and sacred."
+ },
+ "344": {
+  "word": "Robust",
+  "pos": "adjective",
+  "def": "Strong, healthy, steady, and full of energy in body and spirit."
+ },
+ "345": {
+  "word": "Rootedness",
+  "pos": "noun",
+  "def": "Feeling firmly connected to your values, your support, and the present."
+ },
+ "346": {
+  "word": "Safeguard",
+  "pos": "verb",
+  "def": "To protect something valuable, like your health and recovery, from harm."
+ },
+ "347": {
+  "word": "Sanity",
+  "pos": "noun",
+  "def": "A clear, healthy, balanced state of mind that helps you make good choices."
+ },
+ "348": {
+  "word": "Self-Belief",
+  "pos": "noun",
+  "def": "Trusting in your own ability to grow, change, and succeed."
+ },
+ "349": {
+  "word": "Self-Improvement",
+  "pos": "noun",
+  "def": "Working to become a healthier, better version of yourself."
+ },
+ "350": {
+  "word": "Self-Knowledge",
+  "pos": "noun",
+  "def": "Understanding your own strengths, feelings, habits, and needs."
+ },
+ "351": {
+  "word": "Self-Reliance",
+  "pos": "noun",
+  "def": "Trusting yourself to handle life while still accepting help."
+ },
+ "352": {
+  "word": "Self-Worth",
+  "pos": "noun",
+  "def": "Knowing deep down that you matter and deserve care, respect, and love."
+ },
+ "353": {
+  "word": "Sense",
+  "pos": "noun",
+  "def": "Good judgment, clear understanding, and practical wisdom in everyday life."
+ },
+ "354": {
+  "word": "Serene",
+  "pos": "adjective",
+  "def": "Calm, peaceful, untroubled, and at ease within yourself."
+ },
+ "355": {
+  "word": "Shelter",
+  "pos": "noun",
+  "def": "A safe place or caring person that protects you and helps you feel secure."
+ },
+ "356": {
+  "word": "Shine",
+  "pos": "verb",
+  "def": "To show your best qualities and bring light, hope, and kindness to others."
+ },
+ "357": {
+  "word": "Significance",
+  "pos": "noun",
+  "def": "The importance, value, and meaning that something holds in your life."
+ },
+ "358": {
+  "word": "Skill",
+  "pos": "noun",
+  "def": "An ability developed through practice, patience, and steady effort."
+ },
+ "359": {
+  "word": "Smile",
+  "pos": "noun",
+  "def": "A warm, friendly expression that shares kindness, hope, and joy."
+ },
+ "360": {
+  "word": "Sociability",
+  "pos": "noun",
+  "def": "Enjoying the company of others in a friendly, open, and positive way."
+ },
+ "361": {
+  "word": "Softness",
+  "pos": "noun",
+  "def": "Gentleness and kindness in how you speak and treat yourself and others."
+ },
+ "362": {
+  "word": "Solace",
+  "pos": "noun",
+  "def": "Comfort and peace that eases sadness, loneliness, or worry."
+ },
+ "363": {
+  "word": "Spark",
+  "pos": "noun",
+  "def": "A small burst of energy or inspiration that starts something good."
+ },
+ "364": {
+  "word": "Spirituality",
+  "pos": "noun",
+  "def": "A sense of connection to something greater than yourself."
+ },
+ "365": {
+  "word": "Sportsmanship",
+  "pos": "noun",
+  "def": "Playing fairly, handling wins and losses well, and treating others with respect."
+ },
+ "366": {
+  "word": "Stamina",
+  "pos": "noun",
+  "def": "The energy and endurance to keep going for a long time."
+ }
+}

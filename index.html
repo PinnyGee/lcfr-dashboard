@@ -417,11 +417,11 @@ body.night #dim{opacity:.12}
 #stage{grid-template-rows:auto minmax(0,1fr) auto;gap:16px}
 #stage.has-announce{grid-template-rows:auto auto minmax(0,1fr) auto}
 .sports{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:1.1vw;
-  height:7.4vh;padding:0 1.2vw;border-radius:16px;overflow:hidden}
+  height:13.6vh;padding:.9vh 1.2vw;border-radius:18px;overflow:hidden}
 .sports[hidden]{display:none}
-.sp-head{display:flex;align-items:center;gap:.6vw;padding-right:1.1vw;border-right:1px solid var(--line);height:60%}
-.sp-ico{font-size:2.3vh;line-height:1}
-.sp-title{font-size:1.55vh;font-weight:800;letter-spacing:.3vh;color:var(--teal2);white-space:nowrap}
+.sp-head{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5vh;padding-right:1.1vw;border-right:1px solid var(--line);height:70%;text-align:center}
+.sp-ico{font-size:3.2vh;line-height:1}
+.sp-title{font-size:1.7vh;font-weight:800;letter-spacing:.3vh;line-height:1.25;color:var(--teal2);white-space:normal;max-width:9vh}
 .sp-live{display:inline-flex;align-items:center;gap:.3vw;font-size:1.25vh;font-weight:800;letter-spacing:.2vh;color:#ff6b6b}
 .sp-live[hidden]{display:none}
 .sp-live i{width:.9vh;height:.9vh;border-radius:50%;background:#ff5252;animation:sppulse 1.6s infinite}
@@ -430,17 +430,34 @@ body.night #dim{opacity:.12}
 .sp-page{position:absolute;inset:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7vw;align-items:center;
   opacity:0;transform:translateY(.6vh);transition:opacity .6s ease, transform .6s ease;pointer-events:none}
 .sp-page.on{opacity:1;transform:none}
-.sp-game{display:flex;align-items:center;gap:.55vw;min-width:0;height:5.2vh;padding:0 .7vw;border-radius:12px;
-  background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08);white-space:nowrap;overflow:hidden}
+.sp-game{display:flex;flex-direction:column;justify-content:center;gap:.55vh;min-width:0;height:11.4vh;padding:.7vh .8vw;border-radius:14px;
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);white-space:nowrap;overflow:hidden}
 html[data-theme="light"] .sp-game{background:rgba(15,23,42,.035);border-color:rgba(15,23,42,.08)}
 .sp-game.live{border-color:rgba(255,82,82,.38);background:linear-gradient(90deg,rgba(255,82,82,.10),rgba(255,255,255,.04))}
-.sp-lg{flex:none;font-size:1.2vh;font-weight:800;letter-spacing:.12vh;padding:.25vh .42vw;border-radius:6px;
+.sp-top{display:flex;align-items:center;justify-content:space-between;gap:.5vw;min-width:0}
+.sp-lg{flex:none;font-size:1.45vh;font-weight:800;letter-spacing:.14vh;padding:.2vh .45vw;border-radius:6px;line-height:1.3;
   background:rgba(96,165,250,.16);color:#93c5fd;border:1px solid rgba(96,165,250,.32)}
 .sp-lg.NFL{background:rgba(45,212,191,.14);color:var(--teal2);border-color:rgba(45,212,191,.35)}
 .sp-lg.NHL{background:rgba(148,163,184,.16);color:#cbd5e1;border-color:rgba(148,163,184,.32)}
 .sp-lg.MLB{background:rgba(251,191,36,.14);color:var(--gold2);border-color:rgba(251,191,36,.35)}
 html[data-theme="light"] .sp-lg{color:#1d4ed8}
 html[data-theme="light"] .sp-lg.NHL{color:#475569}
+.sp-lines{display:flex;flex-direction:column;gap:.35vh;min-width:0}
+.sp-tr{display:flex;align-items:center;gap:.55vw;min-width:0;font-size:2.75vh;line-height:1.1;font-weight:700;color:var(--soft)}
+.sp-tr b{font-weight:800;letter-spacing:.04vh;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.sp-tr .sc{margin-left:auto;padding-left:.5vw;font-weight:800;font-variant-numeric:tabular-nums;font-size:3vh}
+.sp-logo{flex:none;width:3.3vh;height:3.3vh;object-fit:contain;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+.sp-tr.lose{color:var(--muted);font-weight:600}
+.sp-tr.lose b{font-weight:600}
+.sp-tr.lose .sc{font-weight:600}
+.sp-tr.lose .sp-logo{opacity:.6}
+.sp-tr.win{color:var(--text)}
+.sp-tr.win .sc{color:var(--teal2)}
+.sp-game.live .sp-tr{color:var(--text)}
+.sp-game.live .sp-tr .sc{color:#fff}
+html[data-theme="light"] .sp-game.live .sp-tr .sc{color:var(--text)}
+.sp-game.up .sp-tr{color:var(--text)}
+.sp-vs{display:none}
 .sp-t{display:inline-flex;align-items:baseline;gap:.3vw;font-size:2.05vh;font-weight:600;color:var(--soft);min-width:0}
 .sp-t b{font-weight:700;letter-spacing:.02vh}
 .sp-t .sc{font-weight:600;font-variant-numeric:tabular-nums}
@@ -450,8 +467,8 @@ html[data-theme="light"] .sp-lg.NHL{color:#475569}
 .sp-game.live .sp-t{color:var(--text)}
 .sp-game.live .sp-t .sc{font-weight:800}
 .sp-sep{color:var(--muted);font-weight:500;font-size:1.8vh;opacity:.8}
-.sp-st{margin-left:auto;flex:none;font-size:1.45vh;font-weight:700;letter-spacing:.06vh;color:var(--muted);padding-left:.3vw}
-.sp-st.up{color:var(--gold2);font-weight:600;letter-spacing:0}
+.sp-st{flex:none;font-size:1.7vh;font-weight:800;letter-spacing:.08vh;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:70%}
+.sp-st.up{color:var(--gold2);font-weight:700;letter-spacing:0}
 .sp-st.lv{color:#ff7b7b;display:inline-flex;align-items:center;gap:.3vw}
 .sp-st.lv i{width:.8vh;height:.8vh;border-radius:50%;background:#ff5252;animation:sppulse 1.6s infinite}
 .sp-st.fn{color:var(--soft)}
@@ -463,7 +480,10 @@ html[data-theme="light"] .sp-dots i.on{background:var(--teal)}
 #plusBtn{bottom:.5vh;left:.35vw}
 @media (max-width: 980px), (max-aspect-ratio: 1/1) {
   .sports{height:auto;grid-template-columns:1fr;padding:12px;gap:10px}
-  .sp-head{border-right:0;padding:0;height:auto}
+  .sp-head{border-right:0;padding:0;height:auto;flex-direction:row}
+  .sp-title br{display:none}.sp-title{max-width:none}
+  .sp-game{height:auto;min-height:84px;padding:8px 10px;gap:6px}
+  .sp-tr{font-size:17px}.sp-tr .sc{font-size:18px}.sp-logo{width:24px;height:24px}.sp-lg,.sp-st{font-size:12px}
   .sp-view{height:auto}
   .sp-page{position:static;display:none;grid-template-columns:1fr 1fr;gap:8px}
   .sp-page.on{display:grid}
@@ -472,33 +492,187 @@ html[data-theme="light"] .sp-dots i.on{background:var(--teal)}
   .sp-dots{justify-content:center}
 }
 @media (max-width:560px){ .sp-page{grid-template-columns:1fr} }
-/* ===================== Word of the Day strip ===================== */
-.left{grid-template-rows:minmax(0,1fr) auto auto auto}
-.wotd{display:flex;align-items:center;gap:.75vw;padding:.75vh 1.1vw;min-width:0;overflow:hidden;white-space:nowrap;
-  background:linear-gradient(90deg,rgba(63,193,176,.10),rgba(255,255,255,.04) 45%,rgba(226,185,106,.06))}
-html[data-theme="light"] .wotd{background:linear-gradient(90deg,rgba(15,138,123,.10),rgba(255,255,255,.7) 45%,rgba(168,116,26,.06))}
-.wotd .wl{display:inline-flex;align-items:center;gap:.4vw;flex:none;font-size:1.35vh;font-weight:800;letter-spacing:.28vh;color:var(--gold);text-transform:uppercase}
-.wotd .wl .wi{font-size:1.9vh;line-height:1;letter-spacing:0}
-.wotd .ww{flex:none;font-family:Georgia,"Times New Roman",serif;font-size:2.5vh;font-weight:700;color:var(--teal2);letter-spacing:.02vh;text-transform:capitalize}
-.wotd .wp{flex:none;font-size:1.7vh;font-style:italic;color:var(--muted)}
-.wotd .wsep{flex:none;width:1px;height:2.4vh;background:var(--line);margin:0 .15vw}
-.wotd .wd{flex:1 1 auto;min-width:0;font-size:1.85vh;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* ===================== Recovery Word of the Day (bigger, full definition, never cut off) ===================== */
+.wotd{display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:1.2vw;padding:1.15vh 1.4vw;min-width:0;overflow:hidden;
+  white-space:normal;border-left:.45vh solid rgba(251,191,36,.55);
+  background:linear-gradient(90deg,rgba(251,191,36,.09),rgba(63,193,176,.07) 40%,rgba(255,255,255,.035))}
+html[data-theme="light"] .wotd{background:linear-gradient(90deg,rgba(180,83,9,.08),rgba(15,138,123,.08) 45%,rgba(255,255,255,.7))}
+.wotd .wl{display:flex;align-items:center;gap:.55vw;flex:none;padding-right:1.2vw;border-right:1px solid var(--line);
+  font-size:1.5vh;line-height:1.3;font-weight:800;letter-spacing:.26vh;color:var(--gold);text-transform:uppercase}
+.wotd .wl .wi{font-size:3vh;line-height:1;letter-spacing:0}
+.wotd .wtop{display:flex;flex-direction:column;align-items:flex-start;gap:.2vh;min-width:0;padding-right:1.2vw;border-right:1px solid var(--line)}
+.wotd .ww{font-size:3.6vh;line-height:1.1;font-weight:800;color:var(--teal2);letter-spacing:-.02vh;white-space:nowrap}
+.wotd .wp{font-size:1.8vh;font-style:italic;color:var(--muted)}
+.wotd .wd{font-size:2.45vh;line-height:1.32;color:var(--text);white-space:normal;overflow:visible;text-overflow:clip;
+  overflow-wrap:break-word;text-wrap:pretty}
 @media (max-width: 980px), (max-aspect-ratio: 1/1) {
-  .wotd{flex-wrap:wrap;white-space:normal;gap:6px 10px;padding:10px 14px}
-  .wotd .wl{font-size:11px}.wotd .ww{font-size:20px}.wotd .wp{font-size:13px}
-  .wotd .wd{font-size:14px;flex-basis:100%;white-space:normal}
-  .wotd .wsep{display:none}
+  .wotd{grid-template-columns:1fr;gap:6px;padding:12px 14px}
+  .wotd .wtop{flex-direction:row;align-items:baseline;gap:8px;border-right:0;padding-right:0}
+  .wotd .wl{border-right:0;padding-right:0;font-size:11px}.wotd .wl br{display:none}
+  .wotd .ww{font-size:24px}.wotd .wp{font-size:14px}.wotd .wd{font-size:17px}
 }
 /* Short TV screens (e.g. 1280x720): tighten spacing so the quote card keeps its room */
 @media (max-height: 800px) and (min-width: 981px) and (min-aspect-ratio: 1/1) {
   #stage{gap:10px;padding:14px 22px 12px}
   .left{gap:10px}
   .weather{padding:1vh 1.2vw}
-  .weekend{padding:.9vh 1vw}
-  .wotd{padding:.45vh 1vw}
-  .sports{height:6.8vh}
-  .sched{gap:.8vh;padding:1.2vh 1.3vw 1vh}
+  .weekend{padding:.8vh 1vw}
+  .wotd{padding:.9vh 1.2vw}
+  .sports{height:13.4vh;padding:.7vh 1vw}
+  .sp-game{height:11.6vh;padding:.55vh .7vw;gap:.4vh}
+  .sp-lines{gap:.25vh}
+  .sp-logo{width:3.4vh;height:3.4vh}
+  .wotd .ww{font-size:3.3vh}
+  .wotd .wd{font-size:2.35vh}
 }
+/* ===================== Broadcast-style US Sports scoreboard ===================== */
+.sports{position:relative;isolation:isolate;
+  background:linear-gradient(180deg,#14233a 0%,#0c1626 55%,#0a1220 100%);
+  border:1px solid rgba(94,234,212,.30);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10), 0 12px 34px rgba(0,0,0,.45), 0 0 0 1px rgba(45,212,191,.06), 0 0 28px rgba(45,212,191,.08)}
+.sports::before{content:"";position:absolute;top:0;left:6%;right:6%;height:3px;border-radius:0 0 4px 4px;
+  background:linear-gradient(90deg,transparent,#2dd4bf 25%,#60a5fa 55%,#fbbf24 80%,transparent);opacity:.95;z-index:2}
+html[data-theme="light"] .sports{background:linear-gradient(180deg,#ffffff,#eef4f8);border-color:rgba(13,148,136,.30)}
+.sp-head{align-self:stretch;height:auto;margin:.2vh 0;padding:0 1vw 0 .2vw;border-right:1px solid rgba(94,234,212,.22);gap:.6vh}
+.sp-ico{font-size:3.4vh;filter:drop-shadow(0 0 8px rgba(251,191,36,.45))}
+.sp-title{font-size:1.75vh;letter-spacing:.34vh;color:#5eead4;text-shadow:0 0 12px rgba(45,212,191,.35)}
+.sp-page{gap:.9vw;padding:.15vh .1vw}
+.sp-game{position:relative;gap:.5vh;padding:.65vh .85vw .7vh 1vw;border-radius:14px;overflow:hidden;
+  background:linear-gradient(180deg,rgba(255,255,255,.105) 0%,rgba(255,255,255,.045) 100%);
+  border:1px solid rgba(255,255,255,.15);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14), 0 6px 16px rgba(0,0,0,.38)}
+.sp-game::before{content:"";position:absolute;left:0;top:0;bottom:0;width:.5vh;background:#60a5fa}
+.sp-game:has(.sp-lg.NFL)::before{background:#2dd4bf}
+.sp-game:has(.sp-lg.NHL)::before{background:#cbd5e1}
+.sp-game:has(.sp-lg.MLB)::before{background:#fbbf24}
+.sp-game.live{border-color:rgba(255,82,82,.65);
+  background:linear-gradient(180deg,rgba(255,82,82,.20) 0%,rgba(255,82,82,.06) 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14), 0 0 0 1px rgba(255,82,82,.25), 0 0 22px rgba(255,82,82,.30)}
+.sp-game.live::before{background:#ff5252;box-shadow:0 0 10px rgba(255,82,82,.8)}
+html[data-theme="light"] .sp-game{background:linear-gradient(180deg,#ffffff,#f1f5f9);border-color:rgba(15,23,42,.14);box-shadow:0 4px 12px rgba(15,23,42,.10)}
+.sp-lg{font-size:1.5vh;font-weight:900;letter-spacing:.16vh;padding:.28vh .5vw;border-radius:6px;border:0;color:#06121f}
+.sp-lg.NBA{background:#60a5fa;color:#06121f}
+.sp-lg.NFL{background:#2dd4bf;color:#04201c}
+.sp-lg.NHL{background:#e2e8f0;color:#0f172a}
+.sp-lg.MLB{background:#fbbf24;color:#231803}
+html[data-theme="light"] .sp-lg.NBA{color:#06121f}
+html[data-theme="light"] .sp-lg.NHL{color:#0f172a}
+.sp-st{font-size:1.6vh;font-weight:800;letter-spacing:.1vh;padding:.22vh .45vw;border-radius:6px;line-height:1.3}
+.sp-st.fn{color:#e2e8f0;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.14)}
+.sp-st.up{color:#fcd34d;background:rgba(251,191,36,.14);border:1px solid rgba(251,191,36,.40);font-weight:800;font-size:1.65vh}
+.sp-st.lv{color:#fff;background:#e11d48;border:1px solid rgba(255,255,255,.25);box-shadow:0 0 12px rgba(255,82,82,.55)}
+.sp-st.lv i{background:#fff}
+html[data-theme="light"] .sp-st.fn{color:#334155;background:rgba(15,23,42,.07)}
+.sp-lines{gap:.3vh}
+.sp-tr{gap:.6vw;font-size:2.9vh;font-weight:700;color:#dbe4ee}
+.sp-tr b{font-weight:800;letter-spacing:.05vh}
+.sp-tr .sc{font-size:3.3vh;font-weight:900;letter-spacing:-.02vh}
+.sp-logo{width:3vh;height:3vh;filter:drop-shadow(0 2px 3px rgba(0,0,0,.55))}
+.sp-tr.win{color:#ffffff}
+.sp-tr.win b{font-weight:900}
+.sp-tr.win .sc{color:#5eead4;text-shadow:0 0 14px rgba(45,212,191,.35)}
+.sp-tr.lose{color:#8b9bb0}
+.sp-tr.lose b{font-weight:700}
+.sp-tr.lose .sc{color:#94a3b8;font-weight:700}
+.sp-tr.lose .sp-logo{opacity:.7}
+.sp-game.live .sp-tr{color:#ffffff}
+.sp-game.live .sp-tr .sc{color:#ffffff}
+.sp-game.up .sp-tr{color:#f1f5f9}
+html[data-theme="light"] .sp-tr.win{color:#0f172a}
+html[data-theme="light"] .sp-tr.win .sc{color:#0f766e;text-shadow:none}
+html[data-theme="light"] .sp-game.up .sp-tr,html[data-theme="light"] .sp-game.live .sp-tr{color:#0f172a}
+@media (max-height: 800px) and (min-width: 981px) and (min-aspect-ratio: 1/1) {
+  .sp-logo{width:3.3vh;height:3.3vh}
+  .sp-tr{font-size:2.95vh}
+  .sp-tr .sc{font-size:3.3vh}
+}
+/* Announcement showing: the quote card gets shorter, so trim its padding and author spacing (text stays clear of the kicker) */
+#stage.has-announce .quote{padding-top:1.4vh;padding-bottom:1.4vh}
+#stage.has-announce .qauthor{margin-top:1vh}
+#stage.has-announce .left{gap:14px}
+@media (max-height: 800px) and (min-width: 981px) and (min-aspect-ratio: 1/1) {
+  #stage.has-announce .quote{padding-top:1vh;padding-bottom:1vh}
+  #stage.has-announce .qauthor{margin-top:.7vh}
+  #stage.has-announce .left{gap:8px}
+}
+/* Announcement showing at 1080p: slightly slimmer sports bar + tighter left-column gaps give the quote card its room */
+@media (min-height: 801px) and (min-width: 981px) and (min-aspect-ratio: 1/1) {
+  #stage.has-announce .sports{height:11.4vh;padding:.6vh 1.2vw}
+  #stage.has-announce .sp-game{height:10vh}
+  #stage.has-announce .left{gap:10px}
+}
+/* Horizontal broadcast matchup layout */
+.sports{height:11.8vh;padding:.75vh 1.2vw}
+.sp-head{flex-direction:row;gap:.55vw;padding-right:1vw}
+.sp-title{white-space:nowrap;max-width:none;font-size:1.8vh}
+.sp-title br{display:none}
+.sp-game{height:10vh;gap:.45vh;padding:.55vh .8vw .6vh 1vw;justify-content:center}
+.sp-match{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:.45vw;min-width:0}
+.sp-tm{display:flex;align-items:center;gap:.45vw;min-width:0;font-size:2.9vh;line-height:1;font-weight:800;color:#e2e8f0}
+.sp-tm.a{justify-content:flex-start}
+.sp-tm.h{justify-content:flex-end}
+.sp-tm b{font-weight:800;letter-spacing:.04vh;overflow:hidden;text-overflow:ellipsis}
+.sp-tm .sc{font-size:3.5vh;font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:-.03vh}
+.sp-tm.a .sc{margin-left:auto;padding-left:.3vw}
+.sp-tm.h .sc{margin-right:auto;padding-right:.3vw}
+.sp-mid{font-size:2.2vh;font-weight:600;color:#7c8ba1;padding:0 .1vw}
+.sp-logo{width:3.1vh;height:3.1vh}
+.sp-tm.win{color:#ffffff}
+.sp-tm.win b{font-weight:900}
+.sp-tm.win .sc{color:#5eead4;text-shadow:0 0 14px rgba(45,212,191,.4)}
+.sp-tm.lose{color:#8b9bb0}
+.sp-tm.lose b{font-weight:700}
+.sp-tm.lose .sc{color:#94a3b8;font-weight:700}
+.sp-tm.lose .sp-logo{opacity:.7}
+.sp-game.live .sp-tm{color:#ffffff}
+.sp-game.live .sp-tm .sc{color:#ffffff}
+.sp-game.up .sp-tm{color:#f8fafc}
+html[data-theme="light"] .sp-tm.win{color:#0f172a}
+html[data-theme="light"] .sp-tm.win .sc{color:#0f766e;text-shadow:none}
+html[data-theme="light"] .sp-game.up .sp-tm,html[data-theme="light"] .sp-game.live .sp-tm{color:#0f172a}
+@media (max-width: 980px), (max-aspect-ratio: 1/1) {
+  .sp-game{height:auto;min-height:76px}
+  .sp-tm{font-size:17px}.sp-tm .sc{font-size:20px}.sp-logo{width:26px;height:26px}
+}
+@media (max-height: 800px) and (min-width: 981px) and (min-aspect-ratio: 1/1) {
+  .sports{height:12.2vh;padding:.6vh 1vw}
+  .sp-game{height:10.6vh;padding:.45vh .7vw .5vh .9vw;gap:.35vh}
+  .sp-logo{width:3.6vh;height:3.6vh}
+  .sp-tm{font-size:3vh}
+  .sp-tm .sc{font-size:3.6vh}
+}
+@media (min-height: 801px) and (min-width: 981px) and (min-aspect-ratio: 1/1) {
+  #stage.has-announce .sports{height:11vh;padding:.55vh 1.2vw}
+  #stage.has-announce .sp-game{height:9.6vh}
+}
+/* ===================== Full-width continuous sports ticker ===================== */
+.sports{display:block;padding:.75vh .6vw;grid-template-columns:none}
+.sp-view{height:100%;width:100%;overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 2.5%,#000 97.5%,transparent 100%);
+  mask-image:linear-gradient(90deg,transparent 0,#000 2.5%,#000 97.5%,transparent 100%)}
+.sp-track{display:flex;align-items:center;height:100%;width:max-content;animation:spmarquee 60s linear infinite;will-change:transform}
+.sp-set{display:flex;align-items:center;height:100%;flex:none}
+@keyframes spmarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.sp-game{flex:0 0 auto;width:22.6vw;min-width:22.6vw;margin-right:.9vw;height:10vh}
+.sp-tm b{overflow:visible;text-overflow:clip;flex:none}
+@media (max-height: 800px) and (min-width: 981px) and (min-aspect-ratio: 1/1) {
+  .sports{padding:.6vh .5vw}
+  .sp-game{height:10.6vh}
+}
+@media (max-width: 980px), (max-aspect-ratio: 1/1) {
+  .sports{height:auto;padding:10px}
+  .sp-view{height:80px}
+  .sp-game{width:300px;min-width:300px;height:76px}
+}
+/* Forecast: 5 identical day cards, 100% never wraps, 0% shown faintly */
+.fc{grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch}
+.fc > div{display:flex;flex-direction:column;justify-content:center}
+.fc .p{white-space:nowrap;font-variant-numeric:tabular-nums;font-size:1.3vh}
+.fc .p .p0{opacity:.45}
+/* Ticker scores: keep 3-digit scores from spilling into the dash */
+.sp-match{grid-template-columns:minmax(min-content,1fr) auto minmax(min-content,1fr);gap:.6vw}
+.sp-mid{padding:0 .25vw;font-weight:700}
+.sp-tm .sc{flex:none}
 </style>
 </head>
 <body>
@@ -559,19 +733,18 @@ html[data-theme="light"] .wotd{background:linear-gradient(90deg,rgba(15,138,123,
         <div class="fc" id="fc"></div>
       </div>
 
+      <div class="card wotd" id="wotd" aria-label="Word of the day">
+        <div class="wl"><span class="wi">&#128214;</span><span>Word of<br>the Day</span></div>
+        <div class="wtop"><span class="ww" id="wotdWord">&nbsp;</span><span class="wp" id="wotdPos"></span></div>
+        <div class="wd" id="wotdDef"></div>
+      </div>
+
       <div class="card weekend">
         <div class="it"><span class="ic">&#128222;</span><span><b>Weekend Phones:</b> Sat &amp; Sun <span class="t">12:00 PM &ndash; 4:00 PM</span></span></div>
         <div class="sep"></div>
         <div class="it"><span class="ic">&#129309;</span><span><b>Weekend Visits:</b> Sat &amp; Sun <span class="t">1:00 PM &ndash; 4:00 PM</span></span></div>
       </div>
 
-      <div class="card wotd" id="wotd" aria-label="Word of the day">
-        <span class="wl"><span class="wi">&#128214;</span>Word of the Day</span>
-        <span class="ww" id="wotdWord">&nbsp;</span>
-        <span class="wp" id="wotdPos"></span>
-        <span class="wsep" id="wotdSep" hidden></span>
-        <span class="wd" id="wotdDef"></span>
-      </div>
     </section>
 
     <aside class="card sched">
@@ -585,9 +758,7 @@ html[data-theme="light"] .wotd{background:linear-gradient(90deg,rgba(15,138,123,
     </aside>
   </main>
   <section class="card sports" id="sportsBar" aria-label="US sports scores and upcoming games" hidden>
-    <div class="sp-head"><span class="sp-ico">&#127942;</span><span class="sp-title">US SPORTS</span><span class="sp-live" id="spLive" hidden><i></i>LIVE</span></div>
     <div class="sp-view" id="spView"></div>
-    <div class="sp-dots" id="spDots"></div>
   </section>
 </div>
 <div id="dim"></div>
@@ -968,7 +1139,7 @@ function renderWeather(d){
       var p = dl.precipitation_probability_max ? dl.precipitation_probability_max[i] : null;
       h += '<div><div class="d">' + name + '</div><div class="i" title="' + ww[1] + '">' + ww[0] + '</div><div class="t">' +
         Math.round(dl.temperature_2m_max[i]) + "\u00b0<span>" + Math.round(dl.temperature_2m_min[i]) + "\u00b0</span></div>" +
-        '<div class="p">' + (p != null && p > 0 ? "\uD83D\uDCA7 " + p + "%" : "") + "</div></div>";
+        '<div class="p">' + (p != null && p > 0 ? "\uD83D\uDCA7 " + p + "%" : '<span class="p0">\uD83D\uDCA7 0%</span>') + "</div></div>";
     }
     document.getElementById("fc").innerHTML = h;
   } catch (e) {}
@@ -1289,7 +1460,7 @@ setInterval(tick, 1000);
 
 /* ---------- US Sports: live scores, recent finals & upcoming games (ESPN public scoreboard) ---------- */
 (function(){
-  var SPORTS_KEY = "lcfr_sports_v1";
+  var SPORTS_KEY = "lcfr_sports_v2"; // v2 adds team logo URLs
   var LEAGUES = [
     {id:"NFL", path:"football/nfl"},
     {id:"NBA", path:"basketball/nba"},
@@ -1303,7 +1474,7 @@ setInterval(tick, 1000);
   };
   var PER_PAGE = 4, PAGE_MS = 9000;
   var bar = document.getElementById("sportsBar"), view = document.getElementById("spView"),
-      dots = document.getElementById("spDots"), liveTag = document.getElementById("spLive");
+      dots = null, liveTag = null;
   var barWasHidden = true;
   var games = [], pages = [], pageIdx = 0, pageTimer = null, lastSig = "", fetchedAt = 0, anyLive = false, loading = false, refreshTimer = null;
 
@@ -1313,6 +1484,12 @@ setInterval(tick, 1000);
   function etYmd(d){ return ymdFmt.format(d).replace(/-/g,""); }
   function etDayNum(d){ var s = ymdFmt.format(d); return Date.UTC(+s.slice(0,4), +s.slice(5,7)-1, +s.slice(8,10)) / 86400000; }
 
+  function logoOf(team){
+    team = team || {};
+    var u = team.logo || (team.logos && team.logos[0] && (team.logos[0].href || team.logos[0])) || "";
+    u = typeof u === "string" ? u : "";
+    return /^https:\/\//.test(u) ? u : "";
+  }
   function abbr(lg, a){ a = String(a || ""); return (ABBR[lg] && ABBR[lg][a]) || a; }
 
   function ordPeriod(lg, p){
@@ -1365,7 +1542,8 @@ setInterval(tick, 1000);
         id: lg + ":" + e.id, lg: lg, state: state, ts: Date.parse(e.date),
         a: abbr(lg, away.team && away.team.abbreviation), h: abbr(lg, home.team && home.team.abbreviation),
         as: away.score != null ? String(away.score) : "", hs: home.score != null ? String(home.score) : "",
-        aw: !!away.winner, hw: !!home.winner, sep: neutral ? "vs" : "@"
+        aw: !!away.winner, hw: !!home.winner, sep: neutral ? "vs" : "@",
+        al: logoOf(away.team), hl: logoOf(home.team)
       };
       if (state === "final") {
         if (!g.aw && !g.hw && g.as !== "" && g.hs !== "") { g.aw = +g.as > +g.hs; g.hw = +g.hs > +g.as; }
@@ -1403,19 +1581,28 @@ setInterval(tick, 1000);
     return out;
   }
 
+  function logoImg(u){
+    return u ? '<img class="sp-logo" src="' + esc(u) + '" alt="" loading="eager" decoding="async" onerror="this.style.display=\'none\'">' : '<span class="sp-logo"></span>';
+  }
+  function teamSide(logo, ab, score, cls, side){
+    var lg = logoImg(logo), nm = '<b>' + esc(ab) + '</b>', sc = score != null ? '<span class="sc">' + esc(score) + '</span>' : '';
+    return '<div class="sp-tm ' + side + (cls ? " " + cls : "") + '">' + (side === "a" ? lg + nm + sc : sc + nm + lg) + '</div>';
+  }
   function gameHtml(g){
     var cls = "sp-game " + g.state, h = '<div class="' + cls + '">';
-    h += '<span class="sp-lg ' + g.lg + '">' + g.lg + '</span>';
+    var st = g.state === "live" ? '<span class="sp-st lv"><i></i>' + esc(g.label) + '</span>'
+           : g.state === "final" ? '<span class="sp-st fn">' + esc(g.label) + '</span>'
+           : '<span class="sp-st up">' + esc(g.label) + (g.sep === "vs" && !g.tbd ? " &middot; vs" : "") + '</span>';
+    h += '<div class="sp-top"><span class="sp-lg ' + g.lg + '">' + g.lg + '</span>' + st + '</div><div class="sp-match">';
     if (g.state === "up") {
-      h += '<span class="sp-t"><b>' + esc(g.a) + '</b></span><span class="sp-sep">' + g.sep + '</span><span class="sp-t"><b>' + esc(g.h) + '</b></span>';
-      h += '<span class="sp-st up">' + esc(g.label) + '</span>';
+      h += teamSide(g.al, g.a, null, "", "a") + '<span class="sp-mid">' + g.sep + '</span>' + teamSide(g.hl, g.h, null, "", "h");
     } else {
-      h += '<span class="sp-t' + (g.aw ? " win" : "") + '"><b>' + esc(g.a) + '</b><span class="sc">' + esc(g.as) + '</span></span>';
-      h += '<span class="sp-sep">&ndash;</span>';
-      h += '<span class="sp-t' + (g.hw ? " win" : "") + '"><span class="sc">' + esc(g.hs) + '</span><b>' + esc(g.h) + '</b></span>';
-      h += g.state === "live" ? '<span class="sp-st lv"><i></i>' + esc(g.label) + '</span>' : '<span class="sp-st fn">' + esc(g.label) + '</span>';
+      var fin = g.state === "final";
+      h += teamSide(g.al, g.a, g.as, g.aw ? "win" : (fin && g.hw ? "lose" : ""), "a");
+      h += '<span class="sp-mid">&ndash;</span>';
+      h += teamSide(g.hl, g.h, g.hs, g.hw ? "win" : (fin && g.aw ? "lose" : ""), "h");
     }
-    return h + '</div>';
+    return h + '</div></div>';
   }
 
   function perPage(){
@@ -1423,63 +1610,33 @@ setInterval(tick, 1000);
     return window.innerWidth < 1500 ? 3 : 4;
   }
 
-  function buildPages(){
-    var n = perPage(); pages = [];
-    // keep pages balanced (avoid a lone game on the last page)
-    var count = Math.ceil(games.length / n) || 0;
-    var base = count ? Math.floor(games.length / count) : 0, extra = count ? games.length % count : 0, k = 0;
-    for (var p = 0; p < count; p++) { var size = base + (p < extra ? 1 : 0); pages.push(games.slice(k, k + size)); k += size; }
-    if (pageIdx >= pages.length) pageIdx = 0;
-  }
-
-  function renderDots(){
-    if (pages.length <= 1) { dots.innerHTML = ""; return; }
-    var h = ""; for (var i = 0; i < pages.length; i++) h += '<i class="' + (i === pageIdx ? "on" : "") + '"></i>';
-    dots.innerHTML = h;
-  }
-
-  function showPage(idx, animate){
-    pageIdx = idx;
-    var olds = Array.prototype.slice.call(view.querySelectorAll(".sp-page.on"));
-    var el = document.createElement("div");
-    el.className = "sp-page";
-    var pg = pages[idx] || [];
-    el.style.gridTemplateColumns = "repeat(" + Math.max(pg.length, 1) + ",minmax(0,1fr))";
-    el.innerHTML = pg.map(gameHtml).join("");
-    view.appendChild(el);
-    void el.offsetWidth;
-    el.classList.add("on");
-    olds.forEach(function(o){
-      o.classList.remove("on");
-      if (!animate) { o.remove(); return; }
-      setTimeout(function(){ if (o.parentNode) o.parentNode.removeChild(o); }, 700);
-    });
-    // safety: never leave stray pages behind
-    Array.prototype.slice.call(view.querySelectorAll(".sp-page")).forEach(function(p){ if (p !== el && olds.indexOf(p) < 0) p.remove(); });
-    renderDots();
-  }
-
-  function startPaging(){
-    clearInterval(pageTimer);
-    if (pages.length > 1) pageTimer = setInterval(function(){ if (document.hidden) return; showPage((pageIdx + 1) % pages.length, true); }, PAGE_MS);
+  /* Continuous horizontal ticker: one track with the games repeated enough times to
+     fill the bar, duplicated once, animated by exactly one copy width (seamless loop). */
+  var SPEED = 45; // px per second
+  function renderTicker(){
+    var one = games.map(gameHtml).join("");
+    view.innerHTML = '<div class="sp-track"><div class="sp-set">' + one + '</div></div>';
+    var track = view.querySelector(".sp-track"), set = view.querySelector(".sp-set");
+    var vw = view.clientWidth || window.innerWidth;
+    var guard = 0;
+    while (set.scrollWidth < vw + 40 && guard++ < 6) set.insertAdjacentHTML("beforeend", one);
+    var copy = set.cloneNode(true);
+    copy.setAttribute("aria-hidden", "true");
+    track.appendChild(copy);
+    var w = set.getBoundingClientRect().width;
+    track.style.animationDuration = Math.max(10, w / SPEED).toFixed(2) + "s";
   }
 
   function render(list){
-    var sig = JSON.stringify(list.map(function(g){ return [g.id, g.state, g.as, g.hs, g.aw, g.hw, g.label]; })) + "|" + perPage();
+    var sig = JSON.stringify(list.map(function(g){ return [g.id, g.state, g.as, g.hs, g.aw, g.hw, g.label, g.al, g.hl]; }));
     games = list;
     anyLive = games.some(function(g){ return g.state === "live"; });
-    liveTag.hidden = !anyLive;
     if (!games.length) { if (!bar.hidden) { bar.hidden = true; document.body.classList.remove("has-sports"); barWasHidden = true; setTimeout(fitQuote, 30); } return; }
     bar.hidden = false; document.body.classList.add("has-sports");
     if (barWasHidden) { barWasHidden = false; setTimeout(fitQuote, 30); }
-    if (sig === lastSig) return;
-    // remember which game was first on the current page so a refresh doesn't jump the rotation
-    var curFirst = pages[pageIdx] && pages[pageIdx][0] ? pages[pageIdx][0].id : null;
+    if (sig === lastSig && view.querySelector(".sp-track")) return;
     lastSig = sig;
-    buildPages();
-    if (curFirst) { for (var i = 0; i < pages.length; i++) { if (pages[i].some(function(g){ return g.id === curFirst; })) { pageIdx = i; break; } } }
-    showPage(pageIdx, true);
-    startPaging();
+    renderTicker();
   }
 
   function scheduleNext(){
@@ -1539,138 +1696,73 @@ setInterval(tick, 1000);
   var rz = null, lastPP = perPage();
   window.addEventListener("resize", function(){
     clearTimeout(rz);
-    rz = setTimeout(function(){ if (perPage() !== lastPP) { lastPP = perPage(); lastSig = ""; render(games.slice()); } }, 250);
+    rz = setTimeout(function(){ lastSig = ""; if (games.length) render(games.slice()); }, 250);
   });
-  window.__lcfrSports = { reload: loadSports, next: function(){ if (pages.length > 1) showPage((pageIdx + 1) % pages.length, true); }, games: function(){ return games; } };
+  window.__lcfrSports = { reload: loadSports, next: function(){}, games: function(){ return games; } };
 })();
 
-/* ---------- Word of the Day (changes daily at midnight Eastern) ----------
-   Live source: Merriam-Webster's official Word of the Day RSS
-   (https://www.merriam-webster.com/wotd/feed/rss2), read through rss2json because the
-   MW feed itself sends no CORS headers. Secondary live source: Wordsmith.org "A Word a Day" RSS.
-   Offline fallback: wotd-fallback.json (366 curated words keyed by Eastern day-of-year).
-   Cached in localStorage under the Eastern date (YYYY-MM-DD). */
+/* ---------- Recovery Word of the Day (changes daily at midnight Eastern) ----------
+   Source: wotd-recovery.json, a curated library of 366 relatable, recovery-friendly
+   everyday words with short plain-English definitions, keyed by Eastern day-of-year
+   (1-366). No external dictionary feed is used. If the file cannot be loaded, a
+   small built-in list keeps the card filled. */
 (function(){
-  var WOTD_KEY = "lcfr_wotd";
-  var MW_FEED = "https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent("https://www.merriam-webster.com/wotd/feed/rss2");
-  var WS_FEED = "https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent("https://wordsmith.org/awad/rss1.xml");
-  var fallback = null, shownDate = "", shownLive = false, busy = false, retryAt = 0;
+  var LIB_URL = "wotd-recovery.json";
+  var BUILTIN = [
+    {word:"Resilience", pos:"noun", def:"The strength to bounce back after hard times and keep moving forward."},
+    {word:"Serenity", pos:"noun", def:"A deep, steady calm that stays with you even when life gets difficult."},
+    {word:"Gratitude", pos:"noun", def:"Noticing and appreciating the good things, big and small, in your life."},
+    {word:"Hope", pos:"noun", def:"Believing that better days are possible and worth working toward."},
+    {word:"Courage", pos:"noun", def:"Doing what is right even when it feels scary or uncomfortable."},
+    {word:"Progress", pos:"noun", def:"Moving forward step by step, even when the steps are small."},
+    {word:"Patience", pos:"noun", def:"Staying calm and steady while you wait for things to get better."}
+  ];
+  var lib = null, shownDate = "", loading = false, retryAt = 0;
 
   function dayOfYear(iso){
     var y = +iso.slice(0,4), m = +iso.slice(5,7), d = +iso.slice(8,10);
     return Math.round((Date.UTC(y, m-1, d) - Date.UTC(y, 0, 1)) / 86400000) + 1;
   }
-  function clean(s){
-    var el = document.createElement("div");
-    el.innerHTML = String(s || "");
-    return (el.textContent || "").replace(/[\u0095\u2027\u00b7]/g, "\u2022").replace(/[\u00a0\u0096\u0097]/g, " ").replace(/\s+/g, " ").trim();
-  }
-  function shorten(def){
-    def = def.replace(/\s+/g, " ").trim();
-    // keep the first sentence when the definition runs long
-    if (def.length > 150) {
-      var m = def.match(/^(.{40,150}?[.!?])(\s|$)/);
-      if (m) def = m[1];
-    }
-    if (def.length > 190) def = def.slice(0, 187).replace(/\s+\S*$/, "") + "\u2026";
-    return def;
-  }
   function render(w){
     if (!w || !w.word) return;
     document.getElementById("wotdWord").textContent = w.word;
     document.getElementById("wotdPos").textContent = w.pos ? "(" + w.pos + ")" : "";
-    var d = document.getElementById("wotdDef");
-    d.textContent = w.def || "";
-    d.title = w.def || "";
-    document.getElementById("wotdSep").hidden = !w.def;
-    fitWotd();
+    document.getElementById("wotdDef").textContent = w.def || "";
   }
-  function fitWotd(){
-    var d = document.getElementById("wotdDef"), vh = window.innerHeight / 100;
-    var size = 1.85 * vh; d.style.fontSize = size + "px";
-    var g = 0;
-    while (g++ < 12 && d.scrollWidth > d.clientWidth && size > 1.35 * vh) { size *= 0.95; d.style.fontSize = size + "px"; }
-  }
-  window.addEventListener("resize", fitWotd);
-
-  // Merriam-Webster item: "... Word of the Day for December 21, 2026 is: propitiate \u2022 \\pron\\ \u2022 verb Definition... // example"
-  function parseMW(item, today){
-    var link = String(item.link || "");
-    var dm = link.match(/(\d{4}-\d{2}-\d{2})$/);
-    if (!dm || dm[1] !== today) return null;
-    var word = clean(item.title);
-    var txt = clean(item.description || item.content);
-    var re = /\u2022\s*([^\u2022]*?)\s*\u2022\s*((?:noun|verb|adjective|adverb|pronoun|preposition|conjunction|interjection|combining form|prefix|suffix|phrase)(?:\s+(?:phrase|or|noun|verb|adjective|adverb))*)\s+/i;
-    var m = txt.match(re), pos = "", def = "";
-    if (m) { pos = m[2].trim(); def = txt.slice(m.index + m[0].length); }
-    else {
-      var k = txt.toLowerCase().indexOf(" is: ");
-      def = k >= 0 ? txt.slice(k + 5) : txt;
+  function pick(today){
+    var doy = dayOfYear(today);
+    if (lib) {
+      var w = lib[String(doy)] || lib[String(doy - 1)] || lib["365"];
+      if (w && w.word) return w;
     }
-    def = def.split(" // ")[0].split(" See the entry")[0].trim();
-    if (!word || !def) return null;
-    return { date: today, word: word, pos: pos.toLowerCase(), def: shorten(def), src: "merriam-webster", live: true };
+    return BUILTIN[(doy - 1) % BUILTIN.length];
   }
-  function parseWS(item, today){
-    var pd = new Date(String(item.pubDate || "").replace(" ", "T") + "Z");
-    if (isNaN(pd.getTime())) return null;
-    var p = {};
-    new Intl.DateTimeFormat("en-US",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(pd).forEach(function(x){p[x.type]=x.value;});
-    if (p.year + "-" + p.month + "-" + p.day !== today) return null;
-    var word = clean(item.title), txt = clean(item.description || item.content);
-    var m = txt.match(/^([a-z]+(?:\s+(?:tr|intr|&|or)\.?)*(?:\s+[a-z]+\.)?)\s*:\s*(.+)$/i);
-    var pos = m ? m[1].replace(/\b(tr|intr)\.?/gi, "").replace(/\s+/g, " ").trim() : "";
-    var def = m ? m[2] : txt;
-    def = def.replace(/^\d+\.\s*/, "").split(/\s+\d+\.\s+/)[0];
-    if (!word || !def) return null;
-    return { date: today, word: word, pos: pos.toLowerCase(), def: shorten(def), src: "wordsmith", live: true };
-  }
-  function fetchFeed(url, parser, today){
-    return fetch(url, {cache:"no-store"}).then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-      .then(function(j){
-        if (!j || j.status !== "ok" || !Array.isArray(j.items)) throw new Error("bad feed");
-        for (var i = 0; i < j.items.length; i++) { var w = parser(j.items[i], today); if (w) return w; }
-        throw new Error("no item for today");
-      });
-  }
-  function useFallback(today){
-    var apply = function(fb){
-      if (!fb || shownLive && shownDate === today) return;
-      var w = fb[String(dayOfYear(today))] || fb["365"];
-      if (w) { shownDate = today; shownLive = false; render({ word: w.word, pos: w.pos, def: w.def }); }
-    };
-    if (fallback) { apply(fallback); return; }
-    fetch("wotd-fallback.json", {cache:"no-cache"}).then(function(r){ return r.json(); }).then(function(fb){ fallback = fb; apply(fb); }).catch(function(){});
-  }
-  function loadWotd(force){
+  function show(){
     var today = etDateISO();
-    if (busy) return;
-    var c = lsGetSafe(WOTD_KEY);
-    if (c && c.date === today && c.word) {
-      if (shownDate !== today || (!shownLive && c.live)) { shownDate = today; shownLive = !!c.live; render(c); }
-      if (c.live || (!force && Date.now() < retryAt)) return;
-    } else if (shownDate !== today) {
-      useFallback(today);
-    }
-    busy = true;
-    fetchFeed(MW_FEED, parseMW, today).catch(function(){ return fetchFeed(WS_FEED, parseWS, today); })
-      .then(function(w){
-        busy = false;
-        if (w.date !== etDateISO()) return;
-        lsSetSafe(WOTD_KEY, w);
-        shownDate = w.date; shownLive = true; render(w);
-      })
-      .catch(function(){
-        busy = false;
-        retryAt = Date.now() + 15*60*1000; // try the live feed again later
-        if (!(c && c.date === today && c.word)) useFallback(today);
-      });
+    render(pick(today));
+    shownDate = today;
   }
-  loadWotd(true);
-  // roll over at midnight Eastern (checked every 30 s) and refresh on wake
-  setInterval(function(){ if (etDateISO() !== shownDate || !shownLive) loadWotd(false); }, 30*1000);
-  document.addEventListener("visibilitychange", function(){ if (document.visibilityState === "visible") loadWotd(false); });
-  window.__lcfrWotd = { reload: function(){ loadWotd(true); }, state: function(){ return { shownDate: shownDate, live: shownLive, cache: lsGetSafe(WOTD_KEY) }; } };
+  function loadLib(){
+    if (loading || lib) return;
+    if (Date.now() < retryAt) return;
+    loading = true;
+    fetch(LIB_URL, {cache:"no-cache"}).then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function(j){
+        loading = false;
+        if (!j || typeof j !== "object") throw new Error("bad library");
+        lib = j; show();
+      })
+      .catch(function(){ loading = false; retryAt = Date.now() + 5*60*1000; });
+  }
+  // Drop the old dictionary-feed cache so a stale Merriam-Webster word can never reappear
+  try { localStorage.removeItem("lcfr_wotd"); } catch (e) {}
+  show();
+  loadLib();
+  // roll over at midnight Eastern (checked every 30 s), retry the library if needed, and refresh on wake
+  setInterval(function(){ if (!lib) loadLib(); if (etDateISO() !== shownDate) show(); }, 30*1000);
+  document.addEventListener("visibilitychange", function(){ if (document.visibilityState === "visible") { if (!lib) loadLib(); show(); } });
+  window.addEventListener("online", function(){ if (!lib) { retryAt = 0; loadLib(); } });
+  window.__lcfrWotd = { reload: function(){ retryAt = 0; loadLib(); show(); }, state: function(){ return { shownDate: shownDate, loaded: !!lib, count: lib ? Object.keys(lib).length : 0 }; } };
 })();
 
 })();
