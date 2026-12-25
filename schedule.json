@@ -1,7 +1,7 @@
 {
-  "_readme": "Weekly schedule for lcfr.gtecus.com. days keys: 0=Sunday ... 6=Saturday. Times are 24-hour HH:MM Eastern (start required; end optional; note optional; lightsOut marks 'Rooms / Lights Out').",
+  "_readme": "Weekly schedule for lcfr.gtecus.com. days keys: 0=Sunday ... 6=Saturday. Times are 24-hour HH:MM Eastern (start required; end optional; note optional; lightsOut marks 'Rooms / Lights Out'). Optional \"dates\" overrides (YYYY-MM-DD, Eastern) replace that calendar day's items; optional \"callout\" sets the day banner (empty string hides it). Optional item \"timeLabel\" replaces the displayed time.",
   "version": 1,
-  "updatedAt": "2026-12-21T20:05:17.138Z",
+  "updatedAt": "2026-12-25T22:48:46.000Z",
   "days": {
     "0": {
       "name": "Sunday",
@@ -492,6 +492,418 @@
           "start": "17:00",
           "end": "18:00",
           "name": "Dinner"
+        },
+        {
+          "start": "19:30",
+          "end": "20:30",
+          "name": "Evening Meds"
+        },
+        {
+          "start": "20:30",
+          "end": "21:00",
+          "name": "Snacks"
+        },
+        {
+          "start": "23:30",
+          "name": "Rooms / Lights Out",
+          "lightsOut": true
+        }
+      ]
+    }
+  },
+  "dates": {
+    "2026-12-28": {
+      "name": "Monday",
+      "items": [
+        {
+          "start": "06:45",
+          "name": "Wakeup"
+        },
+        {
+          "start": "07:00",
+          "end": "08:00",
+          "name": "Breakfast"
+        },
+        {
+          "start": "07:30",
+          "end": "09:00",
+          "name": "Morning Meds",
+          "note": "7:30 Reint. · 8:00 MAT · 8:30 All others"
+        },
+        {
+          "start": "08:30",
+          "end": "09:30",
+          "name": "Unit/Room Chores"
+        },
+        {
+          "start": "09:30",
+          "name": "Comm Mtg",
+          "note": "Alexis"
+        },
+        {
+          "start": "10:30",
+          "name": "Relapse Prevention",
+          "note": "Myesha"
+        },
+        {
+          "start": "12:00",
+          "name": "Lunch"
+        },
+        {
+          "start": "13:00",
+          "name": "Meds"
+        },
+        {
+          "start": "13:45",
+          "name": "Life Skills",
+          "note": "Myesha"
+        },
+        {
+          "start": "15:00",
+          "name": "Caseload",
+          "note": "George or Myesha"
+        },
+        {
+          "start": "16:00",
+          "end": "17:00",
+          "name": "Structured Rec Time"
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "name": "Dinner"
+        },
+        {
+          "start": "18:30",
+          "name": "Mindfulness",
+          "note": "Eugene"
+        },
+        {
+          "start": "19:30",
+          "end": "20:30",
+          "name": "Evening Meds"
+        },
+        {
+          "start": "20:30",
+          "end": "21:00",
+          "name": "Snacks"
+        },
+        {
+          "start": "22:30",
+          "name": "Rooms / Lights Out",
+          "lightsOut": true
+        }
+      ]
+    },
+    "2026-12-29": {
+      "name": "Tuesday",
+      "items": [
+        {
+          "start": "06:45",
+          "name": "Wakeup"
+        },
+        {
+          "start": "07:00",
+          "end": "08:00",
+          "name": "Breakfast"
+        },
+        {
+          "start": "07:30",
+          "end": "09:00",
+          "name": "Morning Meds",
+          "note": "7:30 Reint. · 8:00 MAT · 8:30 All others"
+        },
+        {
+          "start": "08:30",
+          "end": "09:30",
+          "name": "Unit/Room Chores"
+        },
+        {
+          "start": "09:30",
+          "name": "Comm Mtg",
+          "note": "Coleenia"
+        },
+        {
+          "start": "10:30",
+          "name": "Relapse Prevention",
+          "note": "Myesha"
+        },
+        {
+          "start": "12:00",
+          "name": "Lunch"
+        },
+        {
+          "start": "13:00",
+          "name": "Meds"
+        },
+        {
+          "start": "14:00",
+          "name": "Anger Management (Session 4)",
+          "note": "George"
+        },
+        {
+          "start": "15:15",
+          "name": "Therapeutic Rec.",
+          "note": "Jackie L."
+        },
+        {
+          "start": "16:00",
+          "end": "17:00",
+          "name": "Structured Rec Time"
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "name": "Dinner"
+        },
+        {
+          "start": "19:00",
+          "name": "AA",
+          "note": "H & I · Alternate assignment available"
+        },
+        {
+          "start": "19:30",
+          "end": "20:30",
+          "name": "Evening Meds"
+        },
+        {
+          "start": "20:30",
+          "end": "21:00",
+          "name": "Snacks"
+        },
+        {
+          "start": "22:30",
+          "name": "Rooms / Lights Out",
+          "lightsOut": true
+        }
+      ]
+    },
+    "2026-12-30": {
+      "name": "Wednesday",
+      "callout": "★ Case Conf / Room Upkeep with DSPs",
+      "items": [
+        {
+          "start": "06:45",
+          "name": "Wakeup"
+        },
+        {
+          "start": "07:00",
+          "end": "08:00",
+          "name": "Breakfast"
+        },
+        {
+          "start": "07:30",
+          "end": "09:00",
+          "name": "Morning Meds",
+          "note": "7:30 Reint. · 8:00 MAT · 8:30 All others"
+        },
+        {
+          "start": "08:30",
+          "end": "09:30",
+          "name": "Unit/Room Chores"
+        },
+        {
+          "start": "09:30",
+          "name": "Comm Mtg",
+          "note": "Alexis"
+        },
+        {
+          "start": "10:30",
+          "name": "Coping Skills",
+          "note": "Dan"
+        },
+        {
+          "start": "12:00",
+          "name": "Lunch"
+        },
+        {
+          "start": "13:00",
+          "name": "Meds"
+        },
+        {
+          "start": "13:45",
+          "name": "Case Conf / Room Upkeep",
+          "note": "with DSPs"
+        },
+        {
+          "start": "15:00",
+          "name": "Anger Management (Session 5)",
+          "note": "George"
+        },
+        {
+          "start": "16:00",
+          "end": "17:00",
+          "name": "Structured Rec Time"
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "name": "Dinner"
+        },
+        {
+          "start": "19:00",
+          "name": "AA",
+          "note": "H & I"
+        },
+        {
+          "start": "19:30",
+          "end": "20:30",
+          "name": "Evening Meds"
+        },
+        {
+          "start": "20:30",
+          "end": "21:00",
+          "name": "Snacks"
+        },
+        {
+          "start": "22:30",
+          "name": "Rooms / Lights Out",
+          "lightsOut": true
+        }
+      ]
+    },
+    "2026-12-31": {
+      "name": "Thursday",
+      "callout": "★ New Year's Eve · Phones 7–10 PM · Lights Off 12 AM",
+      "items": [
+        {
+          "start": "06:45",
+          "name": "Wakeup"
+        },
+        {
+          "start": "07:00",
+          "end": "08:00",
+          "name": "Breakfast"
+        },
+        {
+          "start": "07:30",
+          "end": "09:00",
+          "name": "Morning Meds",
+          "note": "7:30 Reint. · 8:00 MAT · 8:30 All others"
+        },
+        {
+          "start": "08:30",
+          "end": "09:30",
+          "name": "Unit/Room Chores"
+        },
+        {
+          "start": "09:30",
+          "name": "Comm Mtg",
+          "note": "Dan"
+        },
+        {
+          "start": "10:30",
+          "name": "New Year's Activities",
+          "note": "Dan"
+        },
+        {
+          "start": "12:00",
+          "name": "Lunch"
+        },
+        {
+          "start": "13:00",
+          "name": "Meds"
+        },
+        {
+          "start": "14:00",
+          "name": "Medical Group",
+          "note": "Nursing"
+        },
+        {
+          "start": "16:00",
+          "end": "17:00",
+          "name": "Structured Rec Time"
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "name": "Dinner"
+        },
+        {
+          "start": "18:30",
+          "name": "New Year's Activity",
+          "note": "Eugene",
+          "timeLabel": "Evening"
+        },
+        {
+          "start": "19:00",
+          "end": "22:00",
+          "name": "Phones"
+        },
+        {
+          "start": "19:30",
+          "end": "20:30",
+          "name": "Evening Meds"
+        },
+        {
+          "start": "20:30",
+          "end": "21:00",
+          "name": "Snacks"
+        },
+        {
+          "start": "24:00",
+          "name": "Lights Off",
+          "lightsOut": true,
+          "timeLabel": "12 AM"
+        }
+      ]
+    },
+    "2027-01-01": {
+      "name": "Friday",
+      "callout": "★ New Year's Day",
+      "items": [
+        {
+          "start": "06:45",
+          "name": "Wakeup"
+        },
+        {
+          "start": "07:00",
+          "end": "08:00",
+          "name": "Breakfast"
+        },
+        {
+          "start": "07:30",
+          "end": "09:00",
+          "name": "Morning Meds",
+          "note": "7:30 Reint. · 8:00 MAT · 8:30 All others"
+        },
+        {
+          "start": "08:30",
+          "end": "09:30",
+          "name": "Unit/Room Chores"
+        },
+        {
+          "start": "10:00",
+          "name": "Morning Meeting",
+          "note": "Jackie & Dan"
+        },
+        {
+          "start": "12:00",
+          "name": "Lunch"
+        },
+        {
+          "start": "12:00",
+          "end": "16:00",
+          "name": "Phones"
+        },
+        {
+          "start": "13:00",
+          "name": "Meds"
+        },
+        {
+          "start": "16:00",
+          "end": "17:00",
+          "name": "Structured Rec Time"
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "name": "Dinner"
+        },
+        {
+          "start": "19:00",
+          "name": "AA",
+          "note": "H & I"
         },
         {
           "start": "19:30",

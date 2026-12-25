@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b1219">
 <meta name="robots" content="noindex">
-<meta name="lcfr-build" content="2026-12-23-v3">
+<meta name="lcfr-build" content="2026-12-25-v1">
 <title>Lexington Center for Recovery · Daily Dashboard</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -138,6 +138,8 @@ html[data-theme="light"] .fc .p{color:#2b6cb0}
 .row .nm small{display:block;font-size:1.45vh;color:var(--muted);font-weight:400;margin-top:.1vh}
 .row .tag{font-size:1.25vh;font-weight:800;letter-spacing:.2vh;padding:.25vh .55vw;border-radius:2vh;visibility:hidden}
 .row.past{opacity:.38}
+.sched-done{justify-content:center;text-align:center}
+.sched-done .nm{white-space:normal}
 .row.past .nm{text-decoration:line-through;text-decoration-color:rgba(160,170,180,.5)}
 .row.now{background:var(--nowbg);border-color:rgba(63,193,176,.45);opacity:1}
 .row.now .nm{font-weight:700;color:var(--teal2)}
@@ -693,6 +695,13 @@ html[data-theme="light"] .sp-game.up .sp-tm,html[data-theme="light"] .sp-game.li
 @media (max-height: 800px) and (min-width: 981px) and (min-aspect-ratio: 1/1) {
   .sp-game.score-3 .sp-tm .sc{font-size:3.06vh}
 }
+
+/* Keep schedule rows at the full-day compact height; let the card shrink upward as completed items drop off. */
+@media (min-width: 981px) and (min-aspect-ratio: 1/1) {
+  .sched{align-self:start;height:auto;grid-template-rows:auto auto auto;}
+  .rows{flex:0 0 auto;}
+  .row{flex:0 0 auto;height:3.51vh;}
+}
 </style>
 </head>
 <body>
@@ -901,11 +910,26 @@ var SCHED = {
     {s:1410, n:"Rooms / Lights Out", lights:true}
   ]
 };
+var SCHED_DATES = {"2026-12-28": {"items": [{"s": 405, "n": "Wakeup"}, {"s": 420, "e": 480, "n": "Breakfast"}, {"s": 450, "e": 540, "n": "Morning Meds", "note": "7:30 Reint. · 8:00 MAT · 8:30 All others"}, {"s": 510, "e": 570, "n": "Unit/Room Chores"}, {"s": 570, "n": "Comm Mtg", "note": "Alexis"}, {"s": 630, "n": "Relapse Prevention", "note": "Myesha"}, {"s": 720, "n": "Lunch"}, {"s": 780, "n": "Meds"}, {"s": 825, "n": "Life Skills", "note": "Myesha"}, {"s": 900, "n": "Caseload", "note": "George or Myesha"}, {"s": 960, "e": 1020, "n": "Structured Rec Time"}, {"s": 1020, "e": 1080, "n": "Dinner"}, {"s": 1110, "n": "Mindfulness", "note": "Eugene"}, {"s": 1170, "e": 1230, "n": "Evening Meds"}, {"s": 1230, "e": 1260, "n": "Snacks"}, {"s": 1350, "n": "Rooms / Lights Out", "lights": true}]}, "2026-12-29": {"items": [{"s": 405, "n": "Wakeup"}, {"s": 420, "e": 480, "n": "Breakfast"}, {"s": 450, "e": 540, "n": "Morning Meds", "note": "7:30 Reint. · 8:00 MAT · 8:30 All others"}, {"s": 510, "e": 570, "n": "Unit/Room Chores"}, {"s": 570, "n": "Comm Mtg", "note": "Coleenia"}, {"s": 630, "n": "Relapse Prevention", "note": "Myesha"}, {"s": 720, "n": "Lunch"}, {"s": 780, "n": "Meds"}, {"s": 840, "n": "Anger Management (Session 4)", "note": "George"}, {"s": 915, "n": "Therapeutic Rec.", "note": "Jackie L."}, {"s": 960, "e": 1020, "n": "Structured Rec Time"}, {"s": 1020, "e": 1080, "n": "Dinner"}, {"s": 1140, "n": "AA", "note": "H & I · Alternate assignment available"}, {"s": 1170, "e": 1230, "n": "Evening Meds"}, {"s": 1230, "e": 1260, "n": "Snacks"}, {"s": 1350, "n": "Rooms / Lights Out", "lights": true}]}, "2026-12-30": {"items": [{"s": 405, "n": "Wakeup"}, {"s": 420, "e": 480, "n": "Breakfast"}, {"s": 450, "e": 540, "n": "Morning Meds", "note": "7:30 Reint. · 8:00 MAT · 8:30 All others"}, {"s": 510, "e": 570, "n": "Unit/Room Chores"}, {"s": 570, "n": "Comm Mtg", "note": "Alexis"}, {"s": 630, "n": "Coping Skills", "note": "Dan"}, {"s": 720, "n": "Lunch"}, {"s": 780, "n": "Meds"}, {"s": 825, "n": "Case Conf / Room Upkeep", "note": "with DSPs"}, {"s": 900, "n": "Anger Management (Session 5)", "note": "George"}, {"s": 960, "e": 1020, "n": "Structured Rec Time"}, {"s": 1020, "e": 1080, "n": "Dinner"}, {"s": 1140, "n": "AA", "note": "H & I"}, {"s": 1170, "e": 1230, "n": "Evening Meds"}, {"s": 1230, "e": 1260, "n": "Snacks"}, {"s": 1350, "n": "Rooms / Lights Out", "lights": true}], "callout": "★ Case Conf / Room Upkeep with DSPs"}, "2026-12-31": {"items": [{"s": 405, "n": "Wakeup"}, {"s": 420, "e": 480, "n": "Breakfast"}, {"s": 450, "e": 540, "n": "Morning Meds", "note": "7:30 Reint. · 8:00 MAT · 8:30 All others"}, {"s": 510, "e": 570, "n": "Unit/Room Chores"}, {"s": 570, "n": "Comm Mtg", "note": "Dan"}, {"s": 630, "n": "New Year's Activities", "note": "Dan"}, {"s": 720, "n": "Lunch"}, {"s": 780, "n": "Meds"}, {"s": 840, "n": "Medical Group", "note": "Nursing"}, {"s": 960, "e": 1020, "n": "Structured Rec Time"}, {"s": 1020, "e": 1080, "n": "Dinner"}, {"s": 1110, "n": "New Year's Activity", "note": "Eugene", "tl": "Evening"}, {"s": 1140, "e": 1320, "n": "Phones"}, {"s": 1170, "e": 1230, "n": "Evening Meds"}, {"s": 1230, "e": 1260, "n": "Snacks"}, {"s": 1440, "n": "Lights Off", "lights": true, "tl": "12 AM"}], "callout": "★ New Year's Eve · Phones 7–10 PM · Lights Off 12 AM"}, "2027-01-01": {"items": [{"s": 405, "n": "Wakeup"}, {"s": 420, "e": 480, "n": "Breakfast"}, {"s": 450, "e": 540, "n": "Morning Meds", "note": "7:30 Reint. · 8:00 MAT · 8:30 All others"}, {"s": 510, "e": 570, "n": "Unit/Room Chores"}, {"s": 600, "n": "Morning Meeting", "note": "Jackie & Dan"}, {"s": 720, "n": "Lunch"}, {"s": 720, "e": 960, "n": "Phones"}, {"s": 780, "n": "Meds"}, {"s": 960, "e": 1020, "n": "Structured Rec Time"}, {"s": 1020, "e": 1080, "n": "Dinner"}, {"s": 1140, "n": "AA", "note": "H & I"}, {"s": 1170, "e": 1230, "n": "Evening Meds"}, {"s": 1230, "e": 1260, "n": "Snacks"}, {"s": 1410, "n": "Rooms / Lights Out", "lights": true}], "callout": "★ New Year's Day"}};
+
+var etIsoFmt = new Intl.DateTimeFormat('en-CA', {timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit'});
+function etISO(d){ return etIsoFmt.format(d); }
+function addDaysISO(iso, n){
+  var p = iso.split('-').map(Number);
+  var dt = new Date(Date.UTC(p[0], p[1]-1, p[2] + n, 12, 0, 0));
+  return dt.getUTCFullYear() + '-' + String(dt.getUTCMonth()+1).padStart(2,'0') + '-' + String(dt.getUTCDate()).padStart(2,'0');
+}
+function itemsForDate(iso, weekday){
+  var ov = SCHED_DATES[iso];
+  if (ov && ov.items && ov.items.length) return ov.items;
+  return SCHED[weekday];
+}
 function rangeLabel(it){ return fmtT(it.s) + (it.e ? " \u2013 " + fmtT(it.e) : ""); }
 
 var lastRowsKey = "";
 function renderSchedule(t){
-  var items = SCHED[t.weekday].slice().sort(function(a,b){ return a.s - b.s; });
+  var todayISO = etISO(new Date());
+  var items = itemsForDate(todayISO, t.weekday).slice().sort(function(a,b){ return a.s - b.s; });
   var now = t.mins + t.s/60;
   // Determine end of each item: explicit end, else until next distinct start (max 60 min), lights out runs to end of day
   var starts = [];
@@ -950,7 +974,7 @@ function renderSchedule(t){
   } else if (now < first.s) {
     uL.textContent = "UNTIL NEXT"; uB.innerHTML = "<b>" + durTxt(first.s - now) + "</b>"; uS.textContent = fmtT(first.s) + " " + first.n;
   } else {
-    var tm2 = SCHED[(t.weekday + 1) % 7].slice().sort(function(a,b){ return a.s - b.s; })[0];
+    var tm2 = itemsForDate(addDaysISO(todayISO, 1), (t.weekday + 1) % 7).slice().sort(function(a,b){ return a.s - b.s; })[0];
     uL.textContent = "UNTIL NEXT"; uB.innerHTML = "<b>" + durTxt(1440 - now + tm2.s) + "</b>"; uS.textContent = fmtT(tm2.s) + " " + tm2.n + " tomorrow";
   }
 
@@ -960,7 +984,7 @@ function renderSchedule(t){
     var left = minsLeft >= 60 ? Math.floor(minsLeft/60) + "h " + (minsLeft%60) + "m" : minsLeft + " min";
     nextTm.textContent = fmtT(nextStart) + " \u00b7 in " + left;
   } else {
-    var tmw = SCHED[(t.weekday + 1) % 7].slice().sort(function(a,b){ return a.s - b.s; })[0];
+    var tmw = itemsForDate(addDaysISO(todayISO, 1), (t.weekday + 1) % 7).slice().sort(function(a,b){ return a.s - b.s; })[0];
     nextNm.textContent = tmw.n + " (tomorrow)";
     nextTm.textContent = fmtT(tmw.s);
   }
@@ -968,25 +992,34 @@ function renderSchedule(t){
   document.getElementById("schedDay").textContent = DAYS[t.weekday];
   var CALLOUT = {0:"\u2605 Optional Game Night tonight", 3:"\u2605 Case Conference & Unit Cleaning", 5:"\u2605 Room Cleaning \u00b7 11:30 PM Lights Out", 6:"\u2605 Optional Menu Prep"};
   var co = document.getElementById("dayCallout");
-  if (CALLOUT[t.weekday]) { co.hidden = false; co.textContent = CALLOUT[t.weekday]; } else { co.hidden = true; }
-  var key = t.weekday + "|" + Math.floor(now);
+  var callout = CALLOUT[t.weekday];
+  var dov = SCHED_DATES[todayISO];
+  if (dov && Object.prototype.hasOwnProperty.call(dov, "callout")) callout = dov.callout;
+  if (callout) { co.hidden = false; co.textContent = callout; } else { co.hidden = true; }
+  var key = t.weekday + "|" + todayISO + "|" + Math.floor(now);
   if (key === lastRowsKey) return;
   lastRowsKey = key;
   var html = "";
+  var shown = 0;
   items.forEach(function(it){
     var cls = "row";
     var isActive = active.indexOf(it) >= 0;
     var isNext = nextItems.indexOf(it) >= 0 || (now < first.s && it === first);
+    // Hide an item only after its end time has passed, so the active NOW item stays at the top until it finishes.
+    if (!isActive && now >= it._end) return;
+    shown++;
     if (isActive) cls += (it === active[0]) ? " now" : " now overlap";
     else if (isNext) cls += " next";
-    else if (now >= it._end) cls += " past";
     var special = /Case Conference|Room Cleaning|Optional Menu Prep|Optional Game Night/.test(it.n) || (it.lights && it.s === 1410 && t.weekday === 5);
     if (special) cls += " special";
-    var tm = fmtShort(it.s) + (it.e ? "\u2013" + fmtShort(it.e) : "");
+    var tm = it.tl ? it.tl : (fmtShort(it.s) + (it.e ? "\u2013" + fmtShort(it.e) : ""));
     html += '<div class="' + cls + '"><div class="tm">' + tm + '</div><div class="nm">' + (special ? '<span class="star">\u2605</span>' : "") + it.n +
       (it.note ? "<small>" + it.note + "</small>" : "") + '</div><div class="tag">' +
       (isActive ? "NOW" : "NEXT") + "</div></div>";
   });
+  if (!shown) {
+    html = '<div class="row sched-done"><div class="nm">All of today\u2019s scheduled items are finished.<small>The next day\u2019s schedule starts after midnight.</small></div></div>';
+  }
   document.getElementById("rows").innerHTML = html;
 }
 
@@ -996,6 +1029,10 @@ function isNight(t){
   // Evening portion uses today's lights out; morning portion uses the previous night's schedule
   var eveLate = (d === 5 || d === 6);           // Fri, Sat -> 11:30 PM
   var mornLate = (d === 6 || d === 0);          // Sat, Sun morning (after Fri/Sat night) -> 7:00 AM
+  var isoNight = etISO(new Date());
+  var dovNight = SCHED_DATES[isoNight];
+  var lateLights = dovNight && dovNight.items && dovNight.items.some(function(it){ return it.lights && it.s >= 1440; });
+  if (lateLights) { if (m < (mornLate ? 420 : 390)) return true; return false; }
   if (m >= (eveLate ? 1410 : 1350)) return true;
   if (m < (mornLate ? 420 : 390)) return true;
   return false;
@@ -1415,6 +1452,7 @@ function normalizeSchedule(data){
       
       if (it.note) o.note = String(it.note);
       if (it.lightsOut || it.lights) o.lights = true;
+      if (it.timeLabel || it.tl) o.tl = String(it.timeLabel || it.tl);
       items.push(o);
     }
     if (!items.length) return null;
@@ -1422,22 +1460,59 @@ function normalizeSchedule(data){
   }
   return out;
 }
+
+function normalizeDayItems(day){
+  if (day && !Array.isArray(day) && Array.isArray(day.items)) day = day.items;
+  if (!Array.isArray(day) || !day.length) return null;
+  var items = [];
+  for (var i = 0; i < day.length; i++) {
+    var it = day[i]; if (!it || typeof it !== 'object') continue;
+    var s = hhmmToMin(it.start != null ? it.start : it.s);
+    var n = it.name != null ? it.name : it.n;
+    var e0 = hhmmToMin(it.end != null ? it.end : it.e);
+    if (s == null || !n) continue;
+    var o = { s: s };
+    if (e0 != null && e0 > s) o.e = e0;
+    o.n = String(n);
+    if (it.note) o.note = String(it.note);
+    if (it.lightsOut || it.lights) o.lights = true;
+    if (it.timeLabel || it.tl) o.tl = String(it.timeLabel || it.tl);
+    items.push(o);
+  }
+  return items.length ? items : null;
+}
+function normalizeDateOverrides(data){
+  var out = {};
+  if (!data || typeof data !== 'object' || !data.dates || typeof data.dates !== 'object') return null;
+  Object.keys(data.dates).forEach(function(k){
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(k)) return;
+    var day = data.dates[k];
+    var items = normalizeDayItems(day);
+    if (!items) return;
+    var entry = { items: items };
+    if (day && !Array.isArray(day) && Object.prototype.hasOwnProperty.call(day, 'callout')) entry.callout = day.callout == null ? '' : String(day.callout);
+    out[k] = entry;
+  });
+  return out;
+}
 function applyRemoteSchedule(data, persist){
   var norm = normalizeSchedule(data);
   if (!norm) return false;
-  var key = JSON.stringify(norm);
+  var datesNorm = normalizeDateOverrides(data);
+  var key = JSON.stringify(norm) + "|" + JSON.stringify(datesNorm);
   if (persist) lsSet(SCHED_CACHE_KEY, data);
   if (key === schedRawKey) return true;
   schedRawKey = key;
   SCHED = norm;
+  if (datesNorm) SCHED_DATES = datesNorm;
   lastRowsKey = "";
   tick(); // update in place, no reload
   return true;
 }
 (function(){
   var cached = lsGet(SCHED_CACHE_KEY, null);
-  if (cached && applyRemoteSchedule(cached, false)) schedRawKey = JSON.stringify(normalizeSchedule(cached));
-  else schedRawKey = JSON.stringify(SCHED);
+  if (cached && applyRemoteSchedule(cached, false)) schedRawKey = JSON.stringify(normalizeSchedule(cached)) + "|" + JSON.stringify(normalizeDateOverrides(cached));
+  else schedRawKey = JSON.stringify(SCHED) + "|" + JSON.stringify(SCHED_DATES);
 })();
 
 function applyRemoteAnnouncements(list){
